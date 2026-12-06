@@ -1,0 +1,2631 @@
+data(0x41,0x69,0x6D,0x20,0x26,0x20,0x46,0x69,0x72,0x65,0x00,0x41,0x6E,0x79,0x20,0x46,0x69,0x72,0x65,0x00,0x48,0x69,0x70,0x20,0x46,0x69,0x72,0x65,0x00,0x41,0x69,0x6D,0x20,0x41,0x73,0x73,0x69,0x73,0x74,0x00,0x41,0x69,0x6D,0x20,0x52,0x61,0x64,0x69,0x75,0x73,0x00,0x41,0x69,0x6D,0x20,0x53,0x70,0x65,0x65,0x64,0x00,0x46,0x69,0x72,0x65,0x20,0x52,0x61,0x64,0x69,0x75,0x73,0x00,0x46,0x69,0x72,0x65,0x20,0x53,0x70,0x65,0x65,0x64,0x00,0x41,0x6E,0x74,0x69,0x20,0x52,0x65,0x63,0x6F,0x69,0x6C,0x00,0x56,0x65,0x72,0x74,0x69,0x63,0x61,0x6C,0x00,0x48,0x6F,0x72,0x69,0x7A,0x6F,0x6E,0x74,0x61,0x6C,0x00,0x57,0x65,0x61,0x70,0x6F,0x6E,0x00,0x56,0x65,0x72,0x74,0x69,0x63,0x61,0x6C,0x00,0x48,0x6F,0x72,0x69,0x7A,0x6F,0x6E,0x74,0x61,0x6C,0x00,0x4F,0x66,0x66,0x00,0x42,0x61,0x73,0x69,0x63,0x00,0x57,0x65,0x61,0x70,0x6F,0x6E,0x00,0x4E,0x6F,0x20,0x43,0x68,0x61,0x6E,0x67,0x65,0x00,0x50,0x53,0x00,0x53,0x68,0x61,0x72,0x65,0x00,0x4F,0x70,0x74,0x69,0x6F,0x6E,0x73,0x00,0x52,0x31,0x00,0x52,0x32,0x00,0x52,0x33,0x00,0x4C,0x31,0x00,0x4C,
+0x32,0x00,0x4C,0x33,0x00,0x52,0x58,0x00,0x52,0x59,0x00,0x4C,0x58,0x00,0x4C,0x59,0x00,0x55,0x70,0x00,0x44,0x6F,0x77,0x6E,0x00,0x4C,0x65,0x66,0x74,0x00,0x52,0x69,0x67,0x68,0x74,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x54,0x6F,0x75,0x63,0x68,0x00,0x00,0x00,0x46,0x69,0x6E,0x67,0x65,0x72,0x31,0x00,0x00,0x00,0x46,0x69,0x6E,0x67,0x65,0x72,0x32,0x00,0x00,0x00,0x00,0x00,0x58,0x62,0x6F,0x78,0x00,0x56,0x69,0x65,0x77,0x00,0x4D,0x65,0x6E,0x75,0x00,0x52,0x42,0x00,0x52,0x54,0x00,0x52,0x53,0x00,0x4C,0x42,0x00,0x4C,0x54,0x00,0x4C,0x53,0x00,0x52,0x58,0x00,0x52,0x59,0x00,0x4C,0x58,0x00,0x4C,0x59,0x00,0x55,0x70,0x00,0x44,0x6F,0x77,0x6E,0x00,0x4C,0x65,0x66,0x74,0x00,0x52,0x69,0x67,0x68,0x74,0x00,0x59,0x00,0x42,0x00,0x41,0x00,0x58,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x53,0x79,0x6E,0x63,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x50,0x52,0x31,0x00,0x50,0x52,0x32,0x00,0x50,0x4C,0x31,0x00,0x50,0x4C,0x32,0x00,0x43,0x72,0x6F,0x75,0x63,0x68,0x20,0x6F,0x6E,0x20,0x41,0x69,0x6D,0x00,0x43,0x72,0x6F,0x75,0x63,
+0x68,0x20,0x53,0x68,0x6F,0x74,0x00,0x53,0x70,0x72,0x69,0x6E,0x74,0x20,0x53,0x6C,0x69,0x64,0x65,0x00,0x20,0x43,0x68,0x61,0x6E,0x67,0x65,0x20,0x50,0x72,0x6F,0x66,0x69,0x6C,0x65,0x00,0x4D,0x65,0x6E,0x75,0x3A,0x20,0x00,0x50,0x72,0x6F,0x66,0x69,0x6C,0x65,0x3A,0x20,0x00,0x52,0x65,0x63,0x6F,0x69,0x6C,0x3A,0x20,0x00,0x20,0x53,0x61,0x76,0x65,0x20,0x26,0x20,0x45,0x78,0x69,0x74,0x00,0x20,0x74,0x6F,0x20,0x45,0x64,0x69,0x74,0x00,0x20,0x74,0x6F,0x20,0x47,0x6F,0x20,0x42,0x61,0x63,0x6B,0x00,0x20,0x74,0x6F,0x20,0x53,0x63,0x72,0x6F,0x6C,0x6C,0x00,0x20,0x74,0x6F,0x20,0x53,0x65,0x74,0x75,0x70,0x00,0x48,0x6F,0x6C,0x64,0x20,0x00,0x50,0x72,0x65,0x73,0x73,0x20,0x00,0x52,0x61,0x69,0x64,0x65,0x72,0x73,0x00,0x5A,0x65,0x6E,0x4D,0x61,0x73,0x74,0x65,0x72,0x00,0x56,0x65,0x72,0x73,0x69,0x6F,0x6E,0x20,0x00,0x52,0x61,0x6D,0x70,0x61,0x67,0x65,0x20,0x52,0x61,0x69,0x64,0x65,0x72,0x73,0x00,0x41,0x69,0x6D,0x20,0x41,0x73,0x73,0x69,0x73,0x74,0x00,0x41,0x6E,0x74,0x69,0x20,0x52,0x65,0x63,0x6F,0x69,0x6C,0x00,0x4D,0x6F,0x76,0x65,
+0x6D,0x65,0x6E,0x74,0x00,0x4F,0x70,0x74,0x69,0x6F,0x6E,0x73,0x00,0x53,0x65,0x74,0x74,0x69,0x6E,0x67,0x73,0x00,0x41,0x75,0x74,0x6F,0x20,0x50,0x69,0x6E,0x67,0x00,0x41,0x75,0x74,0x6F,0x20,0x52,0x75,0x6E,0x00,0x48,0x61,0x69,0x72,0x20,0x54,0x72,0x69,0x67,0x67,0x65,0x72,0x73,0x00,0x49,0x6E,0x76,0x65,0x72,0x74,0x65,0x64,0x20,0x59,0x00,0x50,0x72,0x6F,0x66,0x69,0x6C,0x65,0x20,0x53,0x77,0x69,0x74,0x63,0x68,0x69,0x6E,0x67,0x00,0x46,0x6C,0x61,0x73,0x68,0x20,0x53,0x70,0x61,0x6D,0x00,0x52,0x6F,0x6C,0x6C,0x20,0x53,0x70,0x61,0x6D,0x00,0x50,0x72,0x69,0x6D,0x61,0x72,0x79,0x00,0x53,0x65,0x63,0x6F,0x6E,0x64,0x61,0x72,0x79,0x00,0x41,0x75,0x74,0x6F,0x6D,0x61,0x74,0x69,0x63,0x00,0x4D,0x61,0x6E,0x75,0x61,0x6C,0x00,0x44,0x65,0x61,0x64,0x7A,0x6F,0x6E,0x65,0x20,0x52,0x69,0x67,0x68,0x74,0x00,0x44,0x65,0x76,0x69,0x63,0x65,0x20,0x56,0x4D,0x20,0x53,0x70,0x65,0x65,0x64,0x00,0x52,0x65,0x73,0x65,0x74,0x20,0x53,0x63,0x72,0x69,0x70,0x74,0x00,0x4F,0x66,0x66,0x00,0x4F,0x6E,0x00,0x34,0x6D,0x73,0x00,0x38,0x6D,0x73,0x00,0x31,
+0x30,0x6D,0x73,0x00,0x41,0x75,0x74,0x6F,0x6D,0x61,0x74,0x69,0x63,0x00,0x41,0x6E,0x76,0x69,0x6C,0x20,0x49,0x00,0x41,0x6E,0x76,0x69,0x6C,0x20,0x49,0x49,0x00,0x41,0x6E,0x76,0x69,0x6C,0x20,0x49,0x49,0x49,0x00,0x41,0x6E,0x76,0x69,0x6C,0x20,0x49,0x56,0x00,0x41,0x70,0x68,0x65,0x6C,0x69,0x6F,0x6E,0x00,0x41,0x72,0x70,0x65,0x67,0x67,0x69,0x6F,0x00,0x42,0x65,0x74,0x74,0x69,0x6E,0x61,0x20,0x49,0x00,0x42,0x65,0x74,0x74,0x69,0x6E,0x61,0x20,0x49,0x49,0x00,0x42,0x65,0x74,0x74,0x69,0x6E,0x61,0x20,0x49,0x49,0x49,0x00,0x42,0x65,0x74,0x74,0x69,0x6E,0x61,0x20,0x49,0x56,0x00,0x42,0x6F,0x62,0x63,0x61,0x74,0x00,0x42,0x75,0x72,0x6C,0x65,0x74,0x74,0x61,0x00,0x43,0x61,0x6E,0x74,0x6F,0x20,0x49,0x00,0x43,0x61,0x6E,0x74,0x6F,0x20,0x49,0x49,0x00,0x43,0x61,0x6E,0x74,0x6F,0x20,0x49,0x49,0x49,0x00,0x43,0x61,0x6E,0x74,0x6F,0x20,0x49,0x56,0x00,0x44,0x6F,0x6C,0x61,0x62,0x72,0x61,0x00,0x45,0x71,0x75,0x61,0x6C,0x69,0x7A,0x65,0x72,0x00,0x46,0x65,0x72,0x72,0x6F,0x00,0x48,0x61,0x69,0x72,0x70,0x69,0x6E,0x20,0x49,0x00,0x48,0x61,
+0x69,0x72,0x70,0x69,0x6E,0x20,0x49,0x49,0x00,0x48,0x61,0x69,0x72,0x70,0x69,0x6E,0x20,0x49,0x49,0x49,0x00,0x48,0x61,0x69,0x72,0x70,0x69,0x6E,0x20,0x49,0x56,0x00,0x48,0x75,0x6C,0x6C,0x63,0x72,0x61,0x63,0x6B,0x65,0x72,0x00,0x49,0x6C,0x20,0x54,0x6F,0x72,0x72,0x6F,0x20,0x49,0x00,0x49,0x6C,0x20,0x54,0x6F,0x72,0x72,0x6F,0x20,0x49,0x49,0x00,0x49,0x6C,0x20,0x54,0x6F,0x72,0x72,0x6F,0x20,0x49,0x49,0x49,0x00,0x49,0x6C,0x20,0x54,0x6F,0x72,0x72,0x6F,0x20,0x49,0x56,0x00,0x4A,0x75,0x70,0x69,0x74,0x65,0x72,0x00,0x4B,0x65,0x74,0x74,0x6C,0x65,0x00,0x4F,0x73,0x70,0x72,0x65,0x79,0x00,0x52,0x61,0x74,0x74,0x6C,0x65,0x72,0x00,0x52,0x65,0x6E,0x65,0x67,0x61,0x64,0x65,0x20,0x49,0x00,0x52,0x65,0x6E,0x65,0x67,0x61,0x64,0x65,0x20,0x49,0x49,0x00,0x52,0x65,0x6E,0x65,0x67,0x61,0x64,0x65,0x20,0x49,0x49,0x49,0x00,0x52,0x65,0x6E,0x65,0x67,0x61,0x64,0x65,0x20,0x49,0x56,0x00,0x53,0x74,0x69,0x74,0x63,0x68,0x65,0x72,0x00,0x54,0x65,0x6D,0x70,0x65,0x73,0x74,0x00,0x54,0x6F,0x72,0x72,0x65,0x6E,0x74,0x65,0x00,0x56,0x65,0x6E,0x61,
+0x74,0x6F,0x72,0x20,0x49,0x00,0x56,0x65,0x6E,0x61,0x74,0x6F,0x72,0x20,0x49,0x49,0x00,0x56,0x65,0x6E,0x61,0x74,0x6F,0x72,0x20,0x49,0x49,0x49,0x00,0x56,0x65,0x6E,0x61,0x74,0x6F,0x72,0x20,0x49,0x56,0x00,0x56,0x75,0x6C,0x63,0x61,0x6E,0x6F,0x00);
+function RAMPAGERAIDERS_09(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x0;
+        }
+        case 0x1: {
+           return 0xB;
+        }
+        case 0x2: {
+           return 0x14;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_011(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x1D;
+        }
+        case 0x1: {
+           return 0x28;
+        }
+        case 0x2: {
+           return 0x33;
+        }
+        case 0x3: {
+           return 0x3D;
+        }
+        case 0x4: {
+           return 0x49;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_013(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x54;
+        }
+        case 0x1: {
+           return 0x60;
+        }
+        case 0x2: {
+           return 0x69;
+        }
+        case 0x3: {
+           return 0x74;
+        }
+        case 0x4: {
+           return 0x7B;
+        }
+        case 0x5: {
+           return 0x84;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_015(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x8F;
+        }
+        case 0x1: {
+           return 0x93;
+        }
+        case 0x2: {
+           return 0x99;
+        }
+        case 0x3: {
+           return 0xA0;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_017(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0xAA;
+        }
+        case 0x1: {
+           return 0xAD;
+        }
+        case 0x2: {
+           return 0xB3;
+        }
+        case 0x3: {
+           return 0xBB;
+        }
+        case 0x4: {
+           return 0xBE;
+        }
+        case 0x5: {
+           return 0xC1;
+        }
+        case 0x6: {
+           return 0xC4;
+        }
+        case 0x7: {
+           return 0xC7;
+        }
+        case 0x8: {
+           return 0xCA;
+        }
+        case 0x9: {
+           return 0xCD;
+        }
+        case 0xA: {
+           return 0xD0;
+        }
+        case 0xB: {
+           return 0xD3;
+        }
+        case 0xC: {
+           return 0xD6;
+        }
+        case 0xD: {
+           return 0xD9;
+        }
+        case 0xE: {
+           return 0xDC;
+        }
+        case 0xF: {
+           return 0xE1;
+        }
+        case 0x10: {
+           return 0xE6;
+        }
+        case 0x11: {
+           return 0xEC;
+        }
+        case 0x12: {
+           return 0xED;
+        }
+        case 0x13: {
+           return 0xEE;
+        }
+        case 0x14: {
+           return 0xEF;
+        }
+        case 0x15: {
+           return 0xF0;
+        }
+        case 0x16: {
+           return 0xF1;
+        }
+        case 0x17: {
+           return 0xF2;
+        }
+        case 0x18: {
+           return 0xF3;
+        }
+        case 0x19: {
+           return 0xF4;
+        }
+        case 0x1A: {
+           return 0xF5;
+        }
+        case 0x1B: {
+           return 0xF6;
+        }
+        case 0x1C: {
+           return 0xFC;
+        }
+        case 0x1D: {
+           return 0xFD;
+        }
+        case 0x1E: {
+           return 0xFE;
+        }
+        case 0x1F: {
+           return 0x106;
+        }
+        case 0x20: {
+           return 0x107;
+        }
+        case 0x21: {
+           return 0x108;
+        }
+        case 0x22: {
+           return 0x110;
+        }
+        case 0x23: {
+           return 0x111;
+        }
+        case 0x24: {
+           return 0x112;
+        }
+        case 0x25: {
+           return 0x113;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_019(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x114;
+        }
+        case 0x1: {
+           return 0x119;
+        }
+        case 0x2: {
+           return 0x11E;
+        }
+        case 0x3: {
+           return 0x123;
+        }
+        case 0x4: {
+           return 0x126;
+        }
+        case 0x5: {
+           return 0x129;
+        }
+        case 0x6: {
+           return 0x12C;
+        }
+        case 0x7: {
+           return 0x12F;
+        }
+        case 0x8: {
+           return 0x132;
+        }
+        case 0x9: {
+           return 0x135;
+        }
+        case 0xA: {
+           return 0x138;
+        }
+        case 0xB: {
+           return 0x13B;
+        }
+        case 0xC: {
+           return 0x13E;
+        }
+        case 0xD: {
+           return 0x141;
+        }
+        case 0xE: {
+           return 0x144;
+        }
+        case 0xF: {
+           return 0x149;
+        }
+        case 0x10: {
+           return 0x14E;
+        }
+        case 0x11: {
+           return 0x154;
+        }
+        case 0x12: {
+           return 0x156;
+        }
+        case 0x13: {
+           return 0x158;
+        }
+        case 0x14: {
+           return 0x15A;
+        }
+        case 0x15: {
+           return 0x15C;
+        }
+        case 0x16: {
+           return 0x15D;
+        }
+        case 0x17: {
+           return 0x15E;
+        }
+        case 0x18: {
+           return 0x15F;
+        }
+        case 0x19: {
+           return 0x160;
+        }
+        case 0x1A: {
+           return 0x161;
+        }
+        case 0x1B: {
+           return 0x162;
+        }
+        case 0x1C: {
+           return 0x167;
+        }
+        case 0x1D: {
+           return 0x168;
+        }
+        case 0x1E: {
+           return 0x169;
+        }
+        case 0x1F: {
+           return 0x16A;
+        }
+        case 0x20: {
+           return 0x16B;
+        }
+        case 0x21: {
+           return 0x16C;
+        }
+        case 0x22: {
+           return 0x16D;
+        }
+        case 0x23: {
+           return 0x171;
+        }
+        case 0x24: {
+           return 0x175;
+        }
+        case 0x25: {
+           return 0x179;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_021(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x17D;
+        }
+        case 0x1: {
+           return 0x18B;
+        }
+        case 0x2: {
+           return 0x197;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_023(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x1A4;
+        }
+        case 0x1: {
+           return 0x1B4;
+        }
+        case 0x2: {
+           return 0x1BB;
+        }
+        case 0x3: {
+           return 0x1C5;
+        }
+        case 0x4: {
+           return 0x1CE;
+        }
+        case 0x5: {
+           return 0x1DB;
+        }
+        case 0x6: {
+           return 0x1E4;
+        }
+        case 0x7: {
+           return 0x1F0;
+        }
+        case 0x8: {
+           return 0x1FB;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_025(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x205;
+        }
+        case 0x1: {
+           return 0x20B;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_027(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x212;
+        }
+        case 0x1: {
+           return 0x21A;
+        }
+        case 0x2: {
+           return 0x224;
+        }
+        case 0x3: {
+           return 0x22D;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_029(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x23D;
+        }
+        case 0x1: {
+           return 0x248;
+        }
+        case 0x2: {
+           return 0x254;
+        }
+        case 0x3: {
+           return 0x25D;
+        }
+        case 0x4: {
+           return 0x265;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_031(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x26E;
+        }
+        case 0x1: {
+           return 0x278;
+        }
+        case 0x2: {
+           return 0x281;
+        }
+        case 0x3: {
+           return 0x28F;
+        }
+        case 0x4: {
+           return 0x29A;
+        }
+        case 0x5: {
+           return 0x2AC;
+        }
+        case 0x6: {
+           return 0x2B7;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_033(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x2C1;
+        }
+        case 0x1: {
+           return 0x2C9;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_035(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x2D3;
+        }
+        case 0x1: {
+           return 0x2DD;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_037(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x2E4;
+        }
+        case 0x1: {
+           return 0x2F3;
+        }
+        case 0x2: {
+           return 0x303;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_039(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x310;
+        }
+        case 0x1: {
+           return 0x314;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_041(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x317;
+        }
+        case 0x1: {
+           return 0x31B;
+        }
+        case 0x2: {
+           return 0x31F;
+        }
+        case 0x3: {
+           return 0x324;
+        }
+    }
+    return inv(0x1);
+}
+function RAMPAGERAIDERS_043(RAMPAGERAIDERS_010) {
+    switch (RAMPAGERAIDERS_010) {
+        case 0x0: {
+           return 0x32E;
+        }
+        case 0x1: {
+           return 0x336;
+        }
+        case 0x2: {
+           return 0x33F;
+        }
+        case 0x3: {
+           return 0x349;
+        }
+        case 0x4: {
+           return 0x352;
+        }
+        case 0x5: {
+           return 0x35B;
+        }
+        case 0x6: {
+           return 0x364;
+        }
+        case 0x7: {
+           return 0x36E;
+        }
+        case 0x8: {
+           return 0x379;
+        }
+        case 0x9: {
+           return 0x385;
+        }
+        case 0xA: {
+           return 0x390;
+        }
+        case 0xB: {
+           return 0x397;
+        }
+        case 0xC: {
+           return 0x3A0;
+        }
+        case 0xD: {
+           return 0x3A8;
+        }
+        case 0xE: {
+           return 0x3B1;
+        }
+        case 0xF: {
+           return 0x3BB;
+        }
+        case 0x10: {
+           return 0x3C4;
+        }
+        case 0x11: {
+           return 0x3CC;
+        }
+        case 0x12: {
+           return 0x3D6;
+        }
+        case 0x13: {
+           return 0x3DC;
+        }
+        case 0x14: {
+           return 0x3E6;
+        }
+        case 0x15: {
+           return 0x3F1;
+        }
+        case 0x16: {
+           return 0x3FD;
+        }
+        case 0x17: {
+           return 0x408;
+        }
+        case 0x18: {
+           return 0x414;
+        }
+        case 0x19: {
+           return 0x41F;
+        }
+        case 0x1A: {
+           return 0x42B;
+        }
+        case 0x1B: {
+           return 0x438;
+        }
+        case 0x1C: {
+           return 0x444;
+        }
+        case 0x1D: {
+           return 0x44C;
+        }
+        case 0x1E: {
+           return 0x453;
+        }
+        case 0x1F: {
+           return 0x45A;
+        }
+        case 0x20: {
+           return 0x462;
+        }
+        case 0x21: {
+           return 0x46D;
+        }
+        case 0x22: {
+           return 0x479;
+        }
+        case 0x23: {
+           return 0x486;
+        }
+        case 0x24: {
+           return 0x492;
+        }
+        case 0x25: {
+           return 0x49B;
+        }
+        case 0x26: {
+           return 0x4A3;
+        }
+        case 0x27: {
+           return 0x4AC;
+        }
+        case 0x28: {
+           return 0x4B6;
+        }
+        case 0x29: {
+           return 0x4C1;
+        }
+        case 0x2A: {
+           return 0x4CD;
+        }
+        case 0x2B: {
+           return 0x4D8;
+        }
+    }
+    return inv(0x1);
+}
+define RAMPAGERAIDERS_0244 = FALSE;
+define RAMPAGERAIDERS_0245 = 0x2;
+define RAMPAGERAIDERS_0246 = 0x4;
+define RAMPAGERAIDERS_0247 = 0x2;
+define RAMPAGERAIDERS_0248 = 0x2;
+define RAMPAGERAIDERS_0249 = 0x2C;
+const uint16 RAMPAGERAIDERS_0831[][] = {
+	{ FALSE, TRUE, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0268 }, 
+	{ 0x1, 0x64, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0277 }, 
+	{ 0x1, 0x64, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0277 }, 
+	{ 0x1, 0x64, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0277 }, 
+	{ 0x1, 0x64, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0277 } 
+}
+const int16 RAMPAGERAIDERS_0669[] = {
+	0x0, 0x0, 0x0,
+	0x608, 0x6, 0x0,
+	0x29, 0x29, 0x29, 0x29, 0x29,
+	0x29,
+	0x4C8, 0x6, 0x0,
+	0x2C, 0x2C, 0x2C, 0x2C, 0x2C,
+	0x2C,
+	0x3F8, 0x6, 0x0,
+	0x2F, 0x2F, 0x2F, 0x2F, 0x2F,
+	0x2F,
+	0x378, 0x6, 0x0,
+	0x33, 0x33, 0x33, 0x33, 0x33,
+	0x33,
+	0x640, 0xA, 0x1,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2, -2, -2,
+	0x230, 0xC, 0x0,
+	0x17, 0x17, 0x17, 0x17, 0x17,
+	0x17, 0x17, 0x17, 0x17, 0x17,
+	0x17, 0x17,
+	0x1A8, 0xA, 0x1,
+	0x14, 0x19, 0x1E, 0x1F, 0x20,
+	0x22, 0x23, 0x23, 0x23, 0x23,
+	0x0, -6, -9, -12, -15,
+	-12, -10, -8, -5, 0x0,
+	0x190, 0xA, 0x1,
+	0x14, 0x19, 0x1E, 0x1F, 0x20,
+	0x22, 0x23, 0x23, 0x23, 0x23,
+	0x0, -6, -9, -12, -15,
+	-12, -10, -8, -5, 0x0,
+	0x180, 0xA, 0x1,
+	0x14, 0x19, 0x1E, 0x1F, 0x20,
+	0x22, 0x23, 0x23, 0x23, 0x23,
+	0x0, -6, -9, -12, -15,
+	-12, -10, -8, -5, 0x0,
+	0x168, 0xA, 0x1,
+	0x14, 0x19, 0x1E, 0x1F, 0x20,
+	0x22, 0x23, 0x23, 0x23, 0x23,
+	0x0, -6, -9, -12, -15,
+	-12, -10, -8, -5, 0x0,
+	0x40, 0x23, 0x0,
+	0x2D, 0x2C, 0x2B, 0x2A, 0x29,
+	0x28, 0x28, 0x28, 0x28, 0x28,
+	0x28, 0x28, 0x28, 0x28, 0x28,
+	0x27, 0x27, 0x27, 0x27, 0x27,
+	0x27, 0x27, 0x27, 0x27, 0x27,
+	0x27, 0x27, 0x27, 0x27, 0x27,
+	0x27, 0x27, 0x27, 0x27, 0x27,
+	0x90, 0x1B, 0x0,
+	0x23, 0x22, 0x21, 0x20, 0x1F,
+	0x1E, 0x1D, 0x1C, 0x1B, 0x1A,
+	0x19, 0x18, 0x17, 0x16, 0x15,
+	0x14, 0x14, 0x14, 0x14, 0x14,
+	0x15, 0x16, 0x17, 0x18, 0x19,
+	0x1A, 0x1B,
+	0x78, 0x32, 0x1,
+	0x14, 0x14, 0x14, 0x14, 0x13,
+	0x12, 0x11, 0x10, 0xF, 0xE,
+	0xE, 0xE, 0xE, 0xE, 0xE,
+	0xD, 0xD, 0xD, 0xD, 0xD,
+	0xC, 0xC, 0xC, 0xC, 0xC,
+	0xC, 0xC, 0xC, 0xC, 0xC,
+	0xD, 0xD, 0xD, 0xD, 0xD,
+	0xD, 0xD, 0xD, 0xD, 0xD,
+	0xE, 0xE, 0xE, 0xE, 0xE,
+	0xE, 0xE, 0xE, 0xE, 0xE,
+	0x1, 0x2, 0x3, 0x4, 0x5,
+	0x6, 0x7, 0x8, 0x9, 0xA,
+	0xA, 0xA, 0xA, 0xA, 0xA,
+	0x9, 0x9, 0x9, 0x9, 0x9,
+	0x9, 0x9, 0x9, 0x9, 0x9,
+	0xA, 0xA, 0xA, 0xA, 0xA,
+	0xA, 0xA, 0xA, 0xA, 0xA,
+	0x9, 0x9, 0x9, 0x9, 0x9,
+	0x9, 0x9, 0x9, 0x9, 0x9,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x458, 0x17, 0x1,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2,
+	0x3F8, 0x17, 0x1,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2,
+	0x3A0, 0x17, 0x1,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2,
+	0x370, 0x17, 0x1,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2, -2, -2,
+	-2, -2, -2,
+	0x598, 0xB, 0x1,
+	0x36, 0x35, 0x36, 0x35, 0x36,
+	0x36, 0x35, 0x36, 0x35, 0x36,
+	0x36,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8, 0x8, 0x8, 0x8, 0x8,
+	0x8,
+	0x4C8, 0xC, 0x1,
+	0x38, 0x38, 0x37, 0x36, 0x36,
+	0x36, 0x36, 0x37, 0x37, 0x37,
+	0x37, 0x37,
+	0x7, 0x7, 0x7, 0x7, 0x7,
+	0x7, 0x7, 0x7, 0x7, 0x7,
+	0x7, 0x7,
+	0x438, 0xD, 0x1,
+	0x3A, 0x39, 0x38, 0x37, 0x37,
+	0x37, 0x37, 0x38, 0x38, 0x38,
+	0x38, 0x38, 0x38,
+	0x6, 0x6, 0x6, 0x6, 0x6,
+	0x6, 0x6, 0x6, 0x6, 0x6,
+	0x6, 0x6, 0x6,
+	0x3D8, 0xE, 0x1,
+	0x3B, 0x3A, 0x39, 0x38, 0x38,
+	0x38, 0x38, 0x39, 0x39, 0x39,
+	0x39, 0x39, 0x39, 0x39,
+	0x5, 0x5, 0x5, 0x5, 0x5,
+	0x5, 0x5, 0x5, 0x5, 0x5,
+	0x5, 0x5, 0x5, 0x5,
+	0x80, 0x23, 0x1,
+	0x20, 0x22, 0x24, 0x26, 0x28,
+	0x28, 0x28, 0x28, 0x28, 0x28,
+	0x27, 0x26, 0x25, 0x24, 0x23,
+	0x22, 0x21, 0x20, 0x1F, 0x1E,
+	0x1D, 0x1C, 0x1B, 0x1A, 0x19,
+	0x18, 0x17, 0x16, 0x15, 0x14,
+	0x13, 0x12, 0x11, 0x10, 0xF,
+	0x2, 0x2, 0x2, 0x2, 0x2,
+	-6, -9, -10, -8, -6,
+	0xB, 0xC, 0xD, 0xC, 0xB,
+	-8, -13, -14, -15, -13,
+	0xB, 0xC, 0xC, 0xC, 0xB,
+	0xA, 0x9, 0x8, 0x7, 0x6,
+	-18, -18, -18, -18, -17,
+	0x68, 0x12, 0x1,
+	0x1B, 0x1B, 0x1B, 0x1B, 0x1B,
+	0x1A, 0x1A, 0x1A, 0x1A, 0x1A,
+	0x19, 0x19, 0x19, 0x19, 0x19,
+	0x18, 0x18, 0x18,
+	-2, -3, -4, -3, -2,
+	-2, -2, -2, -2, -1,
+	0x2, 0x3, 0x4, 0x5, 0x6,
+	0x7, 0x8, 0x7,
+	0x538, 0x14, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x430, 0x14, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x378, 0x14, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x2F8, 0x14, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x58, 0x23, 0x1,
+	0x23, 0x23, 0x23, 0x23, 0x23,
+	0x23, 0x23, 0x23, 0x23, 0x23,
+	0x22, 0x22, 0x22, 0x22, 0x22,
+	0x21, 0x21, 0x21, 0x21, 0x21,
+	0x1F, 0x1F, 0x1F, 0x1F, 0x1F,
+	0x1D, 0x1D, 0x1D, 0x1D, 0x1D,
+	0x1A, 0x1A, 0x1A, 0x1A, 0x1A,
+	0x8, 0xC, 0x1A, 0x24, 0x10,
+	-20, -16, 0xA, 0x6, 0x4,
+	0x2, -18, -16, -14, -12,
+	-5, -4, -3, -2, -1,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	-1, -2, -3, -4, -5,
+	-6, -7, -8, -9, -10,
+	0x70, 0x25, 0x1,
+	0x22, 0x22, 0x22, 0x23, 0x23,
+	0x23, 0x24, 0x25, 0x25, 0x25,
+	0x25, 0x25, 0x25, 0x25, 0x25,
+	0x24, 0x23, 0x22, 0x21, 0x20,
+	0x1C, 0x18, 0x15, 0x13, 0x11,
+	0x11, 0x10, 0x10, 0xE, 0xE,
+	0xD, 0xD, 0xC, 0xA, 0xA,
+	0xA, 0xA,
+	0x6, 0x5, 0x4, 0x3, 0x2,
+	-9, -9, -9, -9, -3,
+	0x12, 0x11, 0xA, 0x0, -5,
+	-20, -19, -17, -6, 0x0,
+	0x8, 0xC, 0x10, 0x11, 0x12,
+	0x13, 0x13, 0x13, 0x13, 0x13,
+	0x13, 0x13, 0x13, 0x13, 0x13,
+	0x13, 0x13,
+	0x218, 0xC, 0x0,
+	0x2D, 0x26, 0x20, 0x1D, 0x19,
+	0x1D, 0x1F, 0x20, 0x1F, 0x1D,
+	0x1C, 0x1B,
+	0x120, 0x16, 0x1,
+	0x21, 0x21, 0x21, 0x21, 0x21,
+	0x21, 0x21, 0x20, 0x20, 0x1F,
+	0x1E, 0x1D, 0x1C, 0x1B, 0x1B,
+	0x1A, 0x1A, 0x19, 0x19, 0x18,
+	0x16, 0x14,
+	0x4, 0x5, 0x6, 0x7, 0x8,
+	-7, -6, -5, 0x2, 0x7,
+	0xF, -14, -13, -13, -13,
+	-12, -10, -5, -4, -3,
+	-3, -3,
+	0x100, 0x16, 0x1,
+	0x22, 0x22, 0x22, 0x22, 0x22,
+	0x22, 0x22, 0x21, 0x21, 0x20,
+	0x1E, 0x1D, 0x1C, 0x1B, 0x1B,
+	0x1A, 0x1A, 0x19, 0x19, 0x18,
+	0x16, 0x14,
+	0x4, 0x5, 0x6, 0x7, 0x8,
+	-7, -6, -5, 0x2, 0x7,
+	0xF, -14, -13, -13, -13,
+	-12, -10, -5, -4, -3,
+	-3, -3,
+	0xE0, 0x16, 0x1,
+	0x23, 0x23, 0x23, 0x23, 0x23,
+	0x23, 0x23, 0x22, 0x22, 0x21,
+	0x1E, 0x1D, 0x1C, 0x1B, 0x1B,
+	0x1A, 0x1A, 0x19, 0x19, 0x18,
+	0x16, 0x14,
+	0x4, 0x5, 0x6, 0x7, 0x8,
+	-7, -6, -5, 0x2, 0x7,
+	0xF, -14, -13, -13, -13,
+	-12, -10, -5, -4, -3,
+	-3, -3,
+	0xC8, 0x16, 0x1,
+	0x24, 0x24, 0x24, 0x24, 0x24,
+	0x24, 0x24, 0x23, 0x20, 0x1E,
+	0x19, 0x18, 0x17, 0x16, 0x15,
+	0x14, 0x14, 0x14, 0x13, 0x12,
+	0x11, 0x10,
+	0x4, 0x5, 0x6, 0x7, 0x8,
+	-7, -6, -7, -7, -7,
+	-7, -16, -15, -15, -15,
+	-12, -11, -7, -6, -5,
+	-5, -5,
+	0x48, 0x1E, 0x1,
+	0x39, 0x38, 0x37, 0x36, 0x35,
+	0x32, 0x2E, 0x2B, 0x2A, 0x29,
+	0x28, 0x26, 0x24, 0x22, 0x21,
+	0x20, 0x1F, 0x1E, 0x1D, 0x1D,
+	0x1C, 0x1A, 0x19, 0x19, 0x18,
+	0x18, 0x18, 0x18, 0x18, 0x18,
+	-2, -2, -2, -2, -2,
+	-3, -3, -3, -6, -8,
+	-9, -13, -12, -7, -5,
+	0x4, 0x5, 0x6, 0xA, 0x11,
+	0x17, 0x1B, 0x1A, 0x19, 0xE,
+	0x6, 0xA, 0xC, 0xC, 0xC,
+	0x48, 0x20, 0x1,
+	0x39, 0x38, 0x37, 0x36, 0x35,
+	0x32, 0x2E, 0x2B, 0x2A, 0x29,
+	0x28, 0x26, 0x24, 0x22, 0x21,
+	0x20, 0x1F, 0x1E, 0x1D, 0x1D,
+	0x1C, 0x1A, 0x19, 0x19, 0x18,
+	0x18, 0x18, 0x17, 0x16, 0x15,
+	0x14, 0x14,
+	-2, -2, -2, -2, -2,
+	-3, -3, -3, -6, -8,
+	-9, -13, -12, -7, -5,
+	0x4, 0x5, 0x6, 0xA, 0x11,
+	0x17, 0x1B, 0x1A, 0x19, 0xE,
+	0x6, 0xA, 0xC, 0xC, 0xB,
+	0xA, 0x9,
+	0x48, 0x22, 0x1,
+	0x39, 0x38, 0x37, 0x36, 0x35,
+	0x32, 0x2E, 0x2B, 0x2A, 0x29,
+	0x28, 0x26, 0x24, 0x22, 0x21,
+	0x20, 0x1F, 0x1E, 0x1D, 0x1D,
+	0x1C, 0x1A, 0x19, 0x19, 0x18,
+	0x18, 0x18, 0x17, 0x16, 0x15,
+	0x14, 0x13, 0x12, 0x11,
+	-2, -2, -2, -2, -2,
+	-3, -3, -3, -6, -8,
+	-9, -13, -12, -7, -5,
+	0x4, 0x5, 0x6, 0xA, 0x11,
+	0x17, 0x1B, 0x1A, 0x19, 0xE,
+	0x6, 0xA, 0xC, 0xC, 0xB,
+	0xA, 0x9, 0x8, 0x7,
+	0x48, 0x24, 0x1,
+	0x39, 0x38, 0x37, 0x36, 0x35,
+	0x32, 0x2E, 0x2B, 0x2A, 0x29,
+	0x28, 0x26, 0x24, 0x22, 0x21,
+	0x20, 0x1F, 0x1E, 0x1D, 0x1D,
+	0x1C, 0x1A, 0x19, 0x19, 0x18,
+	0x18, 0x18, 0x17, 0x16, 0x15,
+	0x14, 0x13, 0x12, 0x11, 0x10,
+	0xF,
+	-2, -2, -2, -2, -2,
+	-3, -3, -3, -6, -8,
+	-9, -13, -12, -7, -5,
+	0x4, 0x5, 0x6, 0xA, 0x11,
+	0x17, 0x1B, 0x1A, 0x19, 0xE,
+	0x6, 0xA, 0xC, 0xC, 0xB,
+	0xA, 0x9, 0x8, 0x7, 0x6,
+	0x5,
+	0x4B0, 0x8, 0x0,
+	0x0, 0x0, 0x0, 0x0, 0x0,
+	0x0, 0x0, 0x0
+}
+const int16 RAMPAGERAIDERS_0833[] = {
+	0x3, 
+	0xC, 
+	0x15, 
+	0x1E, 
+	0x27,  
+	0x3E,  
+	0x4D,  
+	0x64, 
+	0x7B, 
+	0x92, 
+	0xA9, 
+	0xCF, 
+	0x4B5, 
+	0x4F4, 
+	0x537, 
+	0x57E, 
+	0x5C9, 
+	0xED, 
+	0x0,   
+	0x154, 
+	0x185, 
+	0x1B6, 
+	0x1E7, 
+	0x0,   
+	0x218, 
+	0x231, 
+	0x24C, 
+	0x269, 
+	0x0,   
+	0x288, 
+	0x0,   
+	0x2D1, 
+	0x2F8, 
+	0x30F, 
+	0x326, 
+	0x33D, 
+	0x354,  
+	0x39D,  
+	0x3EA,  
+	0x3F9, 
+	0x428, 
+	0x457, 
+	0x486, 
+	0x0     
+}
+const int16 RAMPAGERAIDERS_0834[][] = {
+	{ RAMPAGERAIDERS_0255, RAMPAGERAIDERS_0256, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0274 }, 
+	{ 0x0, 0x64, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0277 }, 
+	{ -100, 0x64, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0277 }, 
+	{ RAMPAGERAIDERS_0260, RAMPAGERAIDERS_0261, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0274 }, 
+	{ -100, 0xC8, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0407 | RAMPAGERAIDERS_0414 }, 
+	{ -100, 0xC8, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0407 | RAMPAGERAIDERS_0414 } 
+}
+const uint16 RAMPAGERAIDERS_0835[][] = {
+	{ FALSE, TRUE, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0268 }, 
+	{ FALSE, TRUE, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0268 }, 
+	{ FALSE, TRUE, RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0268 } 
+}
+const uint16 RAMPAGERAIDERS_0836[][] = {
+	{ FALSE, TRUE, RAMPAGERAIDERS_0268 }, 
+	{ FALSE, TRUE, RAMPAGERAIDERS_0268 }, 
+	{ FALSE, TRUE, RAMPAGERAIDERS_0268 }, 
+	{ FALSE, TRUE, RAMPAGERAIDERS_0268 }, 
+	{ RAMPAGERAIDERS_0272, RAMPAGERAIDERS_0273, RAMPAGERAIDERS_0274 }, 
+	{ FALSE, TRUE, RAMPAGERAIDERS_0268 }, 
+	{ FALSE, TRUE, RAMPAGERAIDERS_0268 } 
+}
+const uint16 RAMPAGERAIDERS_0837[][] = { 
+	{ 0x0, 0x19, RAMPAGERAIDERS_0277 }, 
+	{ RAMPAGERAIDERS_0278, RAMPAGERAIDERS_0279, RAMPAGERAIDERS_0280 }, 
+	{ 0x0, 0x0, RAMPAGERAIDERS_0281 } 
+}
+const uint16 RAMPAGERAIDERS_0772[][] = {
+	{ 0x78, 0x64, 0x2D }, 
+	{ 0xF0, 0x64, 0x2D }, 
+	{ 0x78, 0x64, 0x41 }, 
+	{ 0x0, 0x64, 0x41 }, 
+	{ 0x131, 0x64, 0x41 } 
+}
+const uint8 RAMPAGERAIDERS_0839[] = { 
+	OLED_FONT_SMALL_HEIGHT, OLED_FONT_MEDIUM_HEIGHT, OLED_FONT_LARGE_HEIGHT
+}
+const uint8 RAMPAGERAIDERS_0840[] = {
+	OLED_FONT_SMALL_WIDTH, OLED_FONT_MEDIUM_WIDTH, OLED_FONT_LARGE_WIDTH
+}
+const uint8 RAMPAGERAIDERS_0841[][] = {
+	{ 0x4, RAMPAGERAIDERS_0282 }, 
+	{ 0x2, RAMPAGERAIDERS_0283 }, 
+	{ 0x2, RAMPAGERAIDERS_0284 }, 
+	{ 0x6, RAMPAGERAIDERS_0285 }, 
+	{ 0x2, RAMPAGERAIDERS_0286 } 
+}
+const uint8 RAMPAGERAIDERS_0842[] = {
+	0x4, 0x8, 0xA
+}
+enum {
+	RAMPAGERAIDERS_0287 = 0x0, RAMPAGERAIDERS_0288, RAMPAGERAIDERS_0289, RAMPAGERAIDERS_0290,
+	RAMPAGERAIDERS_0291, RAMPAGERAIDERS_0292, RAMPAGERAIDERS_0293, RAMPAGERAIDERS_0294, RAMPAGERAIDERS_0295, RAMPAGERAIDERS_0296, RAMPAGERAIDERS_0297,
+	RAMPAGERAIDERS_0298 = 0x2, RAMPAGERAIDERS_0299, RAMPAGERAIDERS_0300, RAMPAGERAIDERS_0301, RAMPAGERAIDERS_0302, RAMPAGERAIDERS_0303, RAMPAGERAIDERS_0304, RAMPAGERAIDERS_0305, RAMPAGERAIDERS_0306, RAMPAGERAIDERS_0307, RAMPAGERAIDERS_0308, RAMPAGERAIDERS_0309,
+	RAMPAGERAIDERS_0310 = 0x0, RAMPAGERAIDERS_0311, RAMPAGERAIDERS_0312, RAMPAGERAIDERS_0313, RAMPAGERAIDERS_0314,
+	RAMPAGERAIDERS_0315 = 0x0, RAMPAGERAIDERS_0316, RAMPAGERAIDERS_0317,
+	RAMPAGERAIDERS_0318 = 0x0, RAMPAGERAIDERS_0319, RAMPAGERAIDERS_0320, RAMPAGERAIDERS_0321,
+	RAMPAGERAIDERS_0322 = RAMPAGERAIDERS_0321 + 0x6, RAMPAGERAIDERS_0323, RAMPAGERAIDERS_0324,
+	RAMPAGERAIDERS_0325 = -3, RAMPAGERAIDERS_0326, RAMPAGERAIDERS_0327, RAMPAGERAIDERS_0328 = 0x2, RAMPAGERAIDERS_0329 = 0x4,
+	RAMPAGERAIDERS_0330 = 0x1, RAMPAGERAIDERS_0331 = 0x2, RAMPAGERAIDERS_0332 = RAMPAGERAIDERS_0330 | RAMPAGERAIDERS_0331,
+	RAMPAGERAIDERS_0333 = 0x0, RAMPAGERAIDERS_0334,
+	RAMPAGERAIDERS_0335 = 0x0, RAMPAGERAIDERS_0336,
+	RAMPAGERAIDERS_0337 = 0x0, RAMPAGERAIDERS_0338, RAMPAGERAIDERS_0339, RAMPAGERAIDERS_0340,
+    RAMPAGERAIDERS_0341 = 0x0, RAMPAGERAIDERS_0342, RAMPAGERAIDERS_0343, RAMPAGERAIDERS_0344, RAMPAGERAIDERS_0345, RAMPAGERAIDERS_0346, RAMPAGERAIDERS_0347, RAMPAGERAIDERS_0348, RAMPAGERAIDERS_0349,
+	RAMPAGERAIDERS_0350 = 0x0, RAMPAGERAIDERS_0351, RAMPAGERAIDERS_0352, RAMPAGERAIDERS_0353, RAMPAGERAIDERS_0354, RAMPAGERAIDERS_0355,
+	RAMPAGERAIDERS_0356 = 0x0, RAMPAGERAIDERS_0357, RAMPAGERAIDERS_0358, RAMPAGERAIDERS_0359, RAMPAGERAIDERS_0360, RAMPAGERAIDERS_0361, RAMPAGERAIDERS_0362,
+	RAMPAGERAIDERS_0363 = 0x0, RAMPAGERAIDERS_0364,
+	RAMPAGERAIDERS_0365 = 0x0, RAMPAGERAIDERS_0366, RAMPAGERAIDERS_0367,
+	RAMPAGERAIDERS_0368 = 0x0, RAMPAGERAIDERS_0369,
+    RAMPAGERAIDERS_0370 = 0x0, RAMPAGERAIDERS_0371,
+		RAMPAGERAIDERS_0282 = 0x0,
+		RAMPAGERAIDERS_0373 = RAMPAGERAIDERS_0282 + RAMPAGERAIDERS_0245,
+		RAMPAGERAIDERS_0374 = RAMPAGERAIDERS_0373 + RAMPAGERAIDERS_0245,
+		RAMPAGERAIDERS_0375 = RAMPAGERAIDERS_0374 + RAMPAGERAIDERS_0245,
+		RAMPAGERAIDERS_0376 = RAMPAGERAIDERS_0375 + RAMPAGERAIDERS_0245,
+		RAMPAGERAIDERS_0283 = RAMPAGERAIDERS_0376 + RAMPAGERAIDERS_0245,
+		RAMPAGERAIDERS_0378 = RAMPAGERAIDERS_0283 + RAMPAGERAIDERS_0245,
+		RAMPAGERAIDERS_0379 = RAMPAGERAIDERS_0378 + RAMPAGERAIDERS_0245,
+		RAMPAGERAIDERS_0380 = RAMPAGERAIDERS_0379 + RAMPAGERAIDERS_0245,
+		RAMPAGERAIDERS_0381 = RAMPAGERAIDERS_0380 + RAMPAGERAIDERS_0245,
+		RAMPAGERAIDERS_0382 = RAMPAGERAIDERS_0381 + (RAMPAGERAIDERS_0245 * RAMPAGERAIDERS_0249),
+		RAMPAGERAIDERS_0284 = RAMPAGERAIDERS_0382 + (RAMPAGERAIDERS_0245 * RAMPAGERAIDERS_0249),
+		RAMPAGERAIDERS_0384 = RAMPAGERAIDERS_0284 + RAMPAGERAIDERS_0245,
+		RAMPAGERAIDERS_0385 = RAMPAGERAIDERS_0384 + RAMPAGERAIDERS_0245,
+		RAMPAGERAIDERS_0285 = RAMPAGERAIDERS_0385 + RAMPAGERAIDERS_0245,
+		RAMPAGERAIDERS_0387,
+		RAMPAGERAIDERS_0388,
+		RAMPAGERAIDERS_0389,
+		RAMPAGERAIDERS_0390,
+		RAMPAGERAIDERS_0391,
+		RAMPAGERAIDERS_0392,
+		RAMPAGERAIDERS_0286,
+		RAMPAGERAIDERS_0394,
+	RAMPAGERAIDERS_0255 = 0x0, RAMPAGERAIDERS_0396, RAMPAGERAIDERS_0256,
+	RAMPAGERAIDERS_0272 = 0x0, RAMPAGERAIDERS_0273,
+	RAMPAGERAIDERS_0278 = 0x0, RAMPAGERAIDERS_0401, RAMPAGERAIDERS_0402, RAMPAGERAIDERS_0279,
+		RAMPAGERAIDERS_0404 = BITMASK_1,
+		RAMPAGERAIDERS_0281 = BITMASK_2,
+		RAMPAGERAIDERS_0277 = BITMASK_3,
+		RAMPAGERAIDERS_0407 = BITMASK_4,
+		RAMPAGERAIDERS_0250 = BITMASK_5,
+		RAMPAGERAIDERS_0409 = BITMASK_6,
+		RAMPAGERAIDERS_0274 = BITMASK_7,
+		RAMPAGERAIDERS_0411 = BITMASK_8,
+		RAMPAGERAIDERS_0268 = BITMASK_9,
+		RAMPAGERAIDERS_0280 = BITMASK_10,
+		RAMPAGERAIDERS_0414 = BITMASK_11,
+	RAMPAGERAIDERS_0415 = 0x0, RAMPAGERAIDERS_0416, RAMPAGERAIDERS_0417, RAMPAGERAIDERS_0418, RAMPAGERAIDERS_0419,
+	RAMPAGERAIDERS_0420 = 0x0, RAMPAGERAIDERS_0421, RAMPAGERAIDERS_0422, RAMPAGERAIDERS_0423,
+	RAMPAGERAIDERS_0424 = -2, RAMPAGERAIDERS_0425, RAMPAGERAIDERS_0426, RAMPAGERAIDERS_0427, RAMPAGERAIDERS_0428, RAMPAGERAIDERS_0429, RAMPAGERAIDERS_0430,
+	RAMPAGERAIDERS_0431 = 0x0, RAMPAGERAIDERS_0432, RAMPAGERAIDERS_0433,
+	RAMPAGERAIDERS_0434 = 0x0, RAMPAGERAIDERS_0435, RAMPAGERAIDERS_0436, RAMPAGERAIDERS_0437, RAMPAGERAIDERS_0438, RAMPAGERAIDERS_0439, RAMPAGERAIDERS_0440, RAMPAGERAIDERS_0441, RAMPAGERAIDERS_0442, 
+	RAMPAGERAIDERS_0443 = 0x0, RAMPAGERAIDERS_0444,
+	RAMPAGERAIDERS_0445 = 0x0, RAMPAGERAIDERS_0446, RAMPAGERAIDERS_0447, RAMPAGERAIDERS_0448,
+	RAMPAGERAIDERS_0260 = 0x0, RAMPAGERAIDERS_0450, RAMPAGERAIDERS_0451, RAMPAGERAIDERS_0452, RAMPAGERAIDERS_0453, RAMPAGERAIDERS_0454, RAMPAGERAIDERS_0455, RAMPAGERAIDERS_0456, RAMPAGERAIDERS_0457, RAMPAGERAIDERS_0458, RAMPAGERAIDERS_0459, RAMPAGERAIDERS_0460, RAMPAGERAIDERS_0461, RAMPAGERAIDERS_0462, RAMPAGERAIDERS_0463, RAMPAGERAIDERS_0464,
+	RAMPAGERAIDERS_0465, RAMPAGERAIDERS_0466, RAMPAGERAIDERS_0467, RAMPAGERAIDERS_0468, RAMPAGERAIDERS_0469, RAMPAGERAIDERS_0470, RAMPAGERAIDERS_0471, RAMPAGERAIDERS_0472, RAMPAGERAIDERS_0473, RAMPAGERAIDERS_0474, RAMPAGERAIDERS_0475, RAMPAGERAIDERS_0476, RAMPAGERAIDERS_0477, RAMPAGERAIDERS_0478, RAMPAGERAIDERS_0479, RAMPAGERAIDERS_0480,
+	RAMPAGERAIDERS_0481, RAMPAGERAIDERS_0482, RAMPAGERAIDERS_0483, RAMPAGERAIDERS_0484, RAMPAGERAIDERS_0485, RAMPAGERAIDERS_0486, RAMPAGERAIDERS_0487, RAMPAGERAIDERS_0488, RAMPAGERAIDERS_0489, RAMPAGERAIDERS_0490, RAMPAGERAIDERS_0491, RAMPAGERAIDERS_0261
+}
+int RAMPAGERAIDERS_0493[0xB];
+int RAMPAGERAIDERS_0494[0xE];
+int RAMPAGERAIDERS_0495[0xC];
+int RAMPAGERAIDERS_0496[0x2];
+int RAMPAGERAIDERS_0497, RAMPAGERAIDERS_0498;
+int RAMPAGERAIDERS_062[0x2];
+int RAMPAGERAIDERS_0500[0x4];
+int RAMPAGERAIDERS_0501[0x9];
+int RAMPAGERAIDERS_0502[0x3];
+int RAMPAGERAIDERS_0503[0x2];
+int RAMPAGERAIDERS_0504[0x2];
+int RAMPAGERAIDERS_0505[0x21 + (0x2 * (RAMPAGERAIDERS_0245 * RAMPAGERAIDERS_0249))];
+int RAMPAGERAIDERS_0506[0x5];
+int RAMPAGERAIDERS_0507[0x4];
+init {
+    RAMPAGERAIDERS_0211(); 
+}
+main {
+	RAMPAGERAIDERS_0125(); 
+    RAMPAGERAIDERS_0129(); 
+    RAMPAGERAIDERS_0130(); 
+    RAMPAGERAIDERS_0131(); 
+    RAMPAGERAIDERS_0132() 
+}
+function RAMPAGERAIDERS_045(RAMPAGERAIDERS_046, RAMPAGERAIDERS_047, RAMPAGERAIDERS_048, RAMPAGERAIDERS_049) {
+	RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348] = RAMPAGERAIDERS_052(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348], RAMPAGERAIDERS_046, RAMPAGERAIDERS_048, RAMPAGERAIDERS_049, TRUE);
+	while(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348] > RAMPAGERAIDERS_046 && RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348] < RAMPAGERAIDERS_047) {
+		RAMPAGERAIDERS_045(RAMPAGERAIDERS_046, RAMPAGERAIDERS_047, RAMPAGERAIDERS_048, RAMPAGERAIDERS_049);
+	}
+	RAMPAGERAIDERS_0241();
+}
+function RAMPAGERAIDERS_050(RAMPAGERAIDERS_049) {
+	RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0344]] = RAMPAGERAIDERS_052(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0344]], RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0345], RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0346], RAMPAGERAIDERS_049, !(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] & (RAMPAGERAIDERS_0277 | RAMPAGERAIDERS_0407)));
+	return TRUE;	
+}
+function RAMPAGERAIDERS_052(RAMPAGERAIDERS_053, RAMPAGERAIDERS_054, RAMPAGERAIDERS_055, RAMPAGERAIDERS_049, RAMPAGERAIDERS_057) {
+    if(RAMPAGERAIDERS_049 > 0x0) {
+        if(RAMPAGERAIDERS_053 + RAMPAGERAIDERS_049 <= RAMPAGERAIDERS_055) {
+            RAMPAGERAIDERS_0161(RAMPAGERAIDERS_0312);
+            return RAMPAGERAIDERS_053 + RAMPAGERAIDERS_049;
+        }
+        if(RAMPAGERAIDERS_057) {
+            RAMPAGERAIDERS_0161(RAMPAGERAIDERS_0312);
+            return RAMPAGERAIDERS_054;
+        }
+        if(RAMPAGERAIDERS_053 == RAMPAGERAIDERS_055) {
+            RAMPAGERAIDERS_0161(RAMPAGERAIDERS_0313);
+        }
+        return RAMPAGERAIDERS_055;
+    }
+    if(RAMPAGERAIDERS_053 + RAMPAGERAIDERS_049 >= RAMPAGERAIDERS_054) {
+        RAMPAGERAIDERS_0161(RAMPAGERAIDERS_0312);
+        return RAMPAGERAIDERS_053 + RAMPAGERAIDERS_049;
+    }
+    if(RAMPAGERAIDERS_057) {
+        RAMPAGERAIDERS_0161(RAMPAGERAIDERS_0312);
+        return RAMPAGERAIDERS_055;
+    }
+    if(RAMPAGERAIDERS_053 == RAMPAGERAIDERS_054) {
+        RAMPAGERAIDERS_0161(RAMPAGERAIDERS_0313);
+    }
+    return RAMPAGERAIDERS_054;
+}
+function RAMPAGERAIDERS_058(RAMPAGERAIDERS_059) {
+    RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0342] = RAMPAGERAIDERS_0133(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0342] >= RAMPAGERAIDERS_059, 0x0, RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0342] + 0xA);
+    return RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0342];
+}
+function RAMPAGERAIDERS_060() {
+    RAMPAGERAIDERS_0496[RAMPAGERAIDERS_0333] = 0x0;
+    RAMPAGERAIDERS_0496[RAMPAGERAIDERS_0334] = (RAMPAGERAIDERS_0496[RAMPAGERAIDERS_0334] + 0x1) % RAMPAGERAIDERS_0122();
+}
+function RAMPAGERAIDERS_061(RAMPAGERAIDERS_062, RAMPAGERAIDERS_063) {
+    return (RAMPAGERAIDERS_062 * RAMPAGERAIDERS_063) / 0x64;
+}
+function RAMPAGERAIDERS_064(RAMPAGERAIDERS_065) {
+	if(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421] == RAMPAGERAIDERS_0424) {
+		vm_tctrl(0x0); 
+	}
+	if(RAMPAGERAIDERS_065 == RAMPAGERAIDERS_0424) {
+		RAMPAGERAIDERS_0500[RAMPAGERAIDERS_0338] = PIO_NONE; 
+	}
+	RAMPAGERAIDERS_0202();
+	RAMPAGERAIDERS_0203();
+	RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0322] = TRUE; 
+	RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0341] = inv(0x1); 
+	RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421] = RAMPAGERAIDERS_065; 
+}
+function RAMPAGERAIDERS_066(RAMPAGERAIDERS_067, RAMPAGERAIDERS_068) {
+	if(get_ival(RAMPAGERAIDERS_067)) {
+		if(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0341] == inv(0x1))  {
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0341] = RAMPAGERAIDERS_067;
+		}
+		if(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0341] == RAMPAGERAIDERS_067) {
+			if(event_press(RAMPAGERAIDERS_067)) {
+				return TRUE;
+			}
+			if(RAMPAGERAIDERS_068) {
+                if (get_ptime(RAMPAGERAIDERS_067) >= 0xC8) {
+                    if (get_ptime(RAMPAGERAIDERS_067) > 0xFA0)  {
+                        return !RAMPAGERAIDERS_058(0xA);
+                    } else if (get_ptime(RAMPAGERAIDERS_067) > 0xBB8) {
+                        return !RAMPAGERAIDERS_058(0x1E);
+                    } else if (get_ptime(RAMPAGERAIDERS_067) > 0x7D0) {
+                        return !RAMPAGERAIDERS_058(0x32);
+                    } else if (get_ptime(RAMPAGERAIDERS_067) > 0x3E8) {
+                        return !RAMPAGERAIDERS_058(0x46);
+                    } else {
+                        return !RAMPAGERAIDERS_058(0x5A);
+                    }
+                }
+                else {
+                	return FALSE;
+                }
+			} else {
+				RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0342] = RAMPAGERAIDERS_0133(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0342] >= 0xC8, 0x0, RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0342] + 0xA);
+			}
+			return !RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0342];
+		}
+	}
+	else if(event_release(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0341])) {
+		RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0341] = inv(0x1); 
+		RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0342] = 0x0; 
+		RAMPAGERAIDERS_0202(); 
+	}
+	return FALSE;
+}
+function RAMPAGERAIDERS_069() {
+	if(RAMPAGERAIDERS_066(XB1_UP, RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] & (RAMPAGERAIDERS_0277 | RAMPAGERAIDERS_0407))) {
+		return RAMPAGERAIDERS_050(0x1);
+	}
+	if(RAMPAGERAIDERS_066(XB1_DOWN, RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] & (RAMPAGERAIDERS_0277 | RAMPAGERAIDERS_0407))) {
+		return RAMPAGERAIDERS_050(inv(0x1));
+	}
+	return FALSE;
+}
+function RAMPAGERAIDERS_070(RAMPAGERAIDERS_046, RAMPAGERAIDERS_047, RAMPAGERAIDERS_048) {
+	if(RAMPAGERAIDERS_066(XB1_LEFT, FALSE)) {
+		RAMPAGERAIDERS_045(RAMPAGERAIDERS_046, RAMPAGERAIDERS_047, RAMPAGERAIDERS_048, inv(0x1));
+		return;
+	}
+	if(RAMPAGERAIDERS_066(XB1_RIGHT, FALSE)) {
+		RAMPAGERAIDERS_045(RAMPAGERAIDERS_046, RAMPAGERAIDERS_047, RAMPAGERAIDERS_048, 0x1);
+		return;
+	}
+}
+function RAMPAGERAIDERS_074() {
+	if(event_press(XB1_A)) {
+		RAMPAGERAIDERS_064(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0343]); 
+		RAMPAGERAIDERS_0241(); 
+	}
+}
+function RAMPAGERAIDERS_075() {
+	if(event_release(XB1_B)) {
+        RAMPAGERAIDERS_0212();
+        return TRUE;
+	}
+	return FALSE;
+}
+function RAMPAGERAIDERS_076() {
+	if(event_release(XB1_B)) {
+		if(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0423]) {
+			RAMPAGERAIDERS_0212();
+			RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0423] = FALSE; 
+			return TRUE;
+		}
+		RAMPAGERAIDERS_064(RAMPAGERAIDERS_0425);
+		return TRUE;
+	}
+	return FALSE;
+}
+function RAMPAGERAIDERS_077() {
+	if(RAMPAGERAIDERS_0504[RAMPAGERAIDERS_0370]) {
+		return FALSE;
+	}
+    if(RAMPAGERAIDERS_0496[RAMPAGERAIDERS_0333] >= 0xFA0) {
+        RAMPAGERAIDERS_060();
+        return TRUE; 
+    }
+    RAMPAGERAIDERS_0496[RAMPAGERAIDERS_0333] += get_rtime();
+    return FALSE;
+}
+function RAMPAGERAIDERS_078() {
+	if(!(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] & RAMPAGERAIDERS_0281)) {
+		return FALSE;
+	}
+	if(get_ival(XB1_A) && (get_ptime(XB1_A) == 0x3E8)) {
+		switch(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421]) {
+			case RAMPAGERAIDERS_0430 {
+				switch(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348]) {
+					case RAMPAGERAIDERS_0364 {
+						RAMPAGERAIDERS_0210();
+						break;
+					}
+				}
+				break;
+			}
+		}
+		RAMPAGERAIDERS_0161(RAMPAGERAIDERS_0312);
+		return TRUE;
+	}
+	return FALSE;
+}
+function RAMPAGERAIDERS_079(RAMPAGERAIDERS_080, RAMPAGERAIDERS_081) {
+	if(RAMPAGERAIDERS_0500[RAMPAGERAIDERS_080] != RAMPAGERAIDERS_081) {
+		RAMPAGERAIDERS_0500[RAMPAGERAIDERS_080] = RAMPAGERAIDERS_081; 
+        RAMPAGERAIDERS_0202(); 
+		return TRUE;
+	}
+	return FALSE; 
+}
+function RAMPAGERAIDERS_082() {
+	if(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421] != RAMPAGERAIDERS_0424) {
+		return FALSE;
+	}
+	if(RAMPAGERAIDERS_0504[RAMPAGERAIDERS_0370]) {
+		return TRUE;
+	}
+	if(RAMPAGERAIDERS_0504[RAMPAGERAIDERS_0371] >= 0x3E80) {
+		cls_oled(OLED_BLACK); 
+		RAMPAGERAIDERS_0504[RAMPAGERAIDERS_0370] = TRUE; 
+		return TRUE;
+	}
+	RAMPAGERAIDERS_0504[RAMPAGERAIDERS_0371] += get_rtime();
+	return FALSE;
+}
+function RAMPAGERAIDERS_083() {
+	if(RAMPAGERAIDERS_066(XB1_LEFT, FALSE)) {
+		return RAMPAGERAIDERS_0206(inv(0x1));
+	}
+	if(RAMPAGERAIDERS_066(XB1_RIGHT, FALSE)) {
+		return RAMPAGERAIDERS_0206(0x1);
+	}
+	return FALSE;
+}
+function RAMPAGERAIDERS_084() {
+	if(event_press(XB1_Y)) {
+		if(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] & RAMPAGERAIDERS_0250) {
+			RAMPAGERAIDERS_089();
+			return TRUE;
+		}
+		RAMPAGERAIDERS_0161(RAMPAGERAIDERS_0313);
+	}
+	return FALSE; 
+}
+function RAMPAGERAIDERS_085(RAMPAGERAIDERS_086, RAMPAGERAIDERS_087) {
+	RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0287] = inv(RAMPAGERAIDERS_086 * 0x147);
+	RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0288] = (RAMPAGERAIDERS_086 * 0x147);
+	RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0289] = get_ival(RAMPAGERAIDERS_087);
+	if((RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0289] >= RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0287]) && (RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0289] <= RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0288])) {
+		set_val(RAMPAGERAIDERS_087, 0x0);
+		return;
+	}
+	RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0290] = (RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0289] / 0x147);
+	if(RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0289] < RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0287]) {
+		RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0289] = (RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0289] - RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0287]) - ((RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0290] * RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0287]) / 0x64);
+		set_val(RAMPAGERAIDERS_087, clamp(RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0289], inv(0x8000), 0x7FFF));
+		return;
+	}
+	if(RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0289] > RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0288]) {
+		RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0289] = (RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0289] - RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0288]) + ((RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0290] * RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0288]) / 0x64);
+		set_val(RAMPAGERAIDERS_087, clamp(RAMPAGERAIDERS_0493[RAMPAGERAIDERS_0289], inv(0x8000), 0x7FFF));
+		return;
+	}
+}
+function RAMPAGERAIDERS_088() {
+	RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368] = (RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368] + 0x1) % RAMPAGERAIDERS_0245;
+	RAMPAGERAIDERS_096();
+}
+function RAMPAGERAIDERS_089() {
+	RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0369] = (RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0369] + 0x1) % RAMPAGERAIDERS_0245;
+	RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0322] = TRUE;
+	RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0323] = TRUE;
+	RAMPAGERAIDERS_0241();
+}
+function RAMPAGERAIDERS_090() {
+    switch(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421]) {
+    	case RAMPAGERAIDERS_0424 { RAMPAGERAIDERS_092(); break; }
+        case RAMPAGERAIDERS_0425 { RAMPAGERAIDERS_093(); break; }
+        default {
+			if(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] & RAMPAGERAIDERS_0250) {
+				RAMPAGERAIDERS_094();
+			} else {
+				RAMPAGERAIDERS_091();
+			}
+		}
+    }
+    RAMPAGERAIDERS_0119(RAMPAGERAIDERS_0325, RAMPAGERAIDERS_0326);
+}
+function RAMPAGERAIDERS_091() {
+	switch(RAMPAGERAIDERS_0496[RAMPAGERAIDERS_0334]) {
+		case 0x0 { 
+            RAMPAGERAIDERS_0149(OLED_UP);
+            RAMPAGERAIDERS_0149(ASCII_SLASH);
+            RAMPAGERAIDERS_0149(OLED_DOWN);
+            RAMPAGERAIDERS_0153((RAMPAGERAIDERS_023(RAMPAGERAIDERS_0439)));
+			break;
+		}
+		case 0x1 { 
+			RAMPAGERAIDERS_0149(OLED_LEFT);
+            RAMPAGERAIDERS_0149(ASCII_SLASH);
+			RAMPAGERAIDERS_0149(OLED_RIGHT);
+            RAMPAGERAIDERS_0153((RAMPAGERAIDERS_023(RAMPAGERAIDERS_0441)));
+            break;
+		}
+		case 0x2 { 
+            RAMPAGERAIDERS_0147(XB1_B);
+            RAMPAGERAIDERS_0153((RAMPAGERAIDERS_023(RAMPAGERAIDERS_0440)));
+            break;
+		}
+	}
+	RAMPAGERAIDERS_0119(RAMPAGERAIDERS_0325, RAMPAGERAIDERS_0326);
+}
+function RAMPAGERAIDERS_092() {
+	switch(RAMPAGERAIDERS_0496[RAMPAGERAIDERS_0334]) {
+		case 0x0 { 
+			RAMPAGERAIDERS_0153((RAMPAGERAIDERS_023(RAMPAGERAIDERS_0435)));
+			RAMPAGERAIDERS_0147(XB1_LT);
+			RAMPAGERAIDERS_0149(ASCII_SPACE);
+			RAMPAGERAIDERS_0147(XB1_MENU);
+			break;	
+		}
+		case 0x1 { 
+			RAMPAGERAIDERS_0153((RAMPAGERAIDERS_023(RAMPAGERAIDERS_0437)));
+			RAMPAGERAIDERS_0147(XB1_LT);
+			RAMPAGERAIDERS_0149(ASCII_SPACE);
+			RAMPAGERAIDERS_0147(XB1_VIEW);
+			break;
+		}
+		case 0x2 { 
+			RAMPAGERAIDERS_0153((RAMPAGERAIDERS_023(RAMPAGERAIDERS_0436)));
+			RAMPAGERAIDERS_0147(XB1_LT);
+			RAMPAGERAIDERS_0149(ASCII_SPACE);
+			RAMPAGERAIDERS_0147(XB1_Y);
+			break;
+		}
+	}
+}
+function RAMPAGERAIDERS_093() {
+    switch(RAMPAGERAIDERS_0496[RAMPAGERAIDERS_0334]) {
+        case 0x0 { 
+            RAMPAGERAIDERS_0147(XB1_A);
+    		RAMPAGERAIDERS_0153((RAMPAGERAIDERS_023(RAMPAGERAIDERS_0442)));
+            break;
+        }
+        case 0x1 { 
+            RAMPAGERAIDERS_0149(OLED_LEFT);
+            RAMPAGERAIDERS_0149(ASCII_SLASH);
+            RAMPAGERAIDERS_0149(OLED_RIGHT);
+    		RAMPAGERAIDERS_0153((RAMPAGERAIDERS_023(RAMPAGERAIDERS_0441)));
+            break;
+        }
+        case 0x2 { 
+            RAMPAGERAIDERS_0147(XB1_B);
+    		RAMPAGERAIDERS_0153((RAMPAGERAIDERS_023(RAMPAGERAIDERS_0438)));
+            break;
+        }
+    }
+}
+function RAMPAGERAIDERS_094() {
+    switch(RAMPAGERAIDERS_0496[RAMPAGERAIDERS_0334]) {
+		case 0x0 { 
+			RAMPAGERAIDERS_0147(XB1_Y);
+			RAMPAGERAIDERS_0153((RAMPAGERAIDERS_023(RAMPAGERAIDERS_0434)));
+			break;
+		}
+		case 0x1 { 
+            RAMPAGERAIDERS_0149(OLED_UP);
+            RAMPAGERAIDERS_0149(ASCII_SLASH);
+            RAMPAGERAIDERS_0149(OLED_DOWN);
+            RAMPAGERAIDERS_0153((RAMPAGERAIDERS_023(RAMPAGERAIDERS_0439)));
+			break;
+		}
+		case 0x2 { 
+			RAMPAGERAIDERS_0149(OLED_LEFT);
+            RAMPAGERAIDERS_0149(ASCII_SLASH);
+			RAMPAGERAIDERS_0149(OLED_RIGHT);
+            RAMPAGERAIDERS_0153((RAMPAGERAIDERS_023(RAMPAGERAIDERS_0441)));
+            break;
+		}
+		case 0x3 { 
+            RAMPAGERAIDERS_0147(XB1_B);
+            RAMPAGERAIDERS_0153((RAMPAGERAIDERS_023(RAMPAGERAIDERS_0440)));
+            break;
+		}
+	}
+}
+function RAMPAGERAIDERS_095() {
+	RAMPAGERAIDERS_0182(RAMPAGERAIDERS_0325, RAMPAGERAIDERS_0329, RAMPAGERAIDERS_0123(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348]));
+	if(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] & RAMPAGERAIDERS_0250) {
+		RAMPAGERAIDERS_0172(RAMPAGERAIDERS_0327, RAMPAGERAIDERS_0329, OLED_FONT_SMALL, OLED_WHITE, RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0369] + 0x1);
+	}
+}
+function RAMPAGERAIDERS_096() {
+	cls_oled(OLED_BLACK);
+	rect_oled(0x0, 0x0, OLED_WIDTH, OLED_HEIGHT, FALSE, OLED_WHITE);
+	RAMPAGERAIDERS_0504[RAMPAGERAIDERS_0370] = TRUE;
+	RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0322] = TRUE; 
+	switch(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0283 + RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368]]) {
+		case RAMPAGERAIDERS_0255 {
+			RAMPAGERAIDERS_0178(RAMPAGERAIDERS_0325, RAMPAGERAIDERS_0325, RAMPAGERAIDERS_033(RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368]));
+			break;	
+		}
+		case RAMPAGERAIDERS_0396 {
+			RAMPAGERAIDERS_0178(RAMPAGERAIDERS_0325, 0x11, RAMPAGERAIDERS_033(RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368]));
+			RAMPAGERAIDERS_0178(RAMPAGERAIDERS_0325, 0x26, (RAMPAGERAIDERS_015(RAMPAGERAIDERS_0396)));
+			break;
+		}
+		case RAMPAGERAIDERS_0256 {
+			RAMPAGERAIDERS_0178(RAMPAGERAIDERS_0325, 0x11, RAMPAGERAIDERS_033(RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368]));
+			RAMPAGERAIDERS_0178(RAMPAGERAIDERS_0325, 0x26, RAMPAGERAIDERS_043(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0380 + RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368]]));
+			break;
+		}
+	}
+	combo_restart(RAMPAGERAIDERS_04);
+}
+function RAMPAGERAIDERS_097(RAMPAGERAIDERS_098) {
+    if(RAMPAGERAIDERS_098 & RAMPAGERAIDERS_0330) {
+        line_oled(0x0, OLED_HEIGHT - 0xF, OLED_WIDTH - 0x1, OLED_HEIGHT - 0xF, 0x1, OLED_WHITE);
+    }
+    if(RAMPAGERAIDERS_098 & RAMPAGERAIDERS_0331) {
+        line_oled(0x0, 0xF, OLED_WIDTH - 0x1, 0xF, 0x1, OLED_WHITE);
+    }
+}
+function RAMPAGERAIDERS_099(RAMPAGERAIDERS_0100) {
+	switch(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] & ~(RAMPAGERAIDERS_0277 | RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0414)) {
+		case RAMPAGERAIDERS_0404 { 
+			RAMPAGERAIDERS_0153((RAMPAGERAIDERS_09(RAMPAGERAIDERS_0100)));
+			break;
+		}
+		case RAMPAGERAIDERS_0281 { 
+			RAMPAGERAIDERS_0153((RAMPAGERAIDERS_025(RAMPAGERAIDERS_0443)));
+			RAMPAGERAIDERS_0147(XB1_A);
+			break;
+		}
+		case RAMPAGERAIDERS_0407 { 
+			if(!RAMPAGERAIDERS_0100) {
+				RAMPAGERAIDERS_0153((RAMPAGERAIDERS_015(0x3)));
+			} else {
+				if(RAMPAGERAIDERS_0100 > 0x0) {
+					RAMPAGERAIDERS_0149(ASCII_PLUS);
+				}
+				RAMPAGERAIDERS_0151(RAMPAGERAIDERS_0100);
+				RAMPAGERAIDERS_0149(ASCII_PERCENT);
+			}
+			break;
+		}
+		case RAMPAGERAIDERS_0409 { 
+			RAMPAGERAIDERS_0151(RAMPAGERAIDERS_0100);
+			RAMPAGERAIDERS_0149(ASCII_SPACE);
+			RAMPAGERAIDERS_0149(ASCII_UPPER_R);
+			RAMPAGERAIDERS_0149(ASCII_UPPER_P);
+			RAMPAGERAIDERS_0149(ASCII_UPPER_S);
+			break;
+		}
+		case RAMPAGERAIDERS_0274 {
+			RAMPAGERAIDERS_0153(RAMPAGERAIDERS_0126(RAMPAGERAIDERS_0100));
+			break;
+		}
+		case RAMPAGERAIDERS_0411 { 
+			RAMPAGERAIDERS_0151(RAMPAGERAIDERS_0100 * (0xA + RAMPAGERAIDERS_0128()));
+			RAMPAGERAIDERS_0149(ASCII_LOWER_M);
+			RAMPAGERAIDERS_0149(ASCII_LOWER_S);
+			break;
+		}
+		case RAMPAGERAIDERS_0268 { 
+			RAMPAGERAIDERS_0153((RAMPAGERAIDERS_039(RAMPAGERAIDERS_0100)));
+			break;
+		}
+		case RAMPAGERAIDERS_0280 { 
+			RAMPAGERAIDERS_0153((RAMPAGERAIDERS_041(RAMPAGERAIDERS_0100)));
+			break;
+		}
+		default {
+			RAMPAGERAIDERS_0151(RAMPAGERAIDERS_0100);
+		}
+	}
+	RAMPAGERAIDERS_0116(RAMPAGERAIDERS_0325, RAMPAGERAIDERS_0325);
+}
+function RAMPAGERAIDERS_0101(RAMPAGERAIDERS_0102) {
+	if(!RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0282 + RAMPAGERAIDERS_0102] || (!RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335] && !RAMPAGERAIDERS_062[RAMPAGERAIDERS_0336])) {
+		return;
+	}
+	RAMPAGERAIDERS_0502[RAMPAGERAIDERS_0365] = RAMPAGERAIDERS_0861[RAMPAGERAIDERS_0502[RAMPAGERAIDERS_0367]] * RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0133(RAMPAGERAIDERS_062[RAMPAGERAIDERS_0336], RAMPAGERAIDERS_0375, RAMPAGERAIDERS_0373) + RAMPAGERAIDERS_0102];
+	RAMPAGERAIDERS_0502[RAMPAGERAIDERS_0366] = RAMPAGERAIDERS_0862[RAMPAGERAIDERS_0502[RAMPAGERAIDERS_0367]] * RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0133(RAMPAGERAIDERS_062[RAMPAGERAIDERS_0336], RAMPAGERAIDERS_0375, RAMPAGERAIDERS_0373) + RAMPAGERAIDERS_0102];
+	RAMPAGERAIDERS_0502[RAMPAGERAIDERS_0367] = (RAMPAGERAIDERS_0502[RAMPAGERAIDERS_0367] + RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0133(RAMPAGERAIDERS_062[RAMPAGERAIDERS_0336], RAMPAGERAIDERS_0376, RAMPAGERAIDERS_0374)]) % 0x168;
+	RAMPAGERAIDERS_0163(POLAR_RX, RAMPAGERAIDERS_0502[RAMPAGERAIDERS_0365]);
+	RAMPAGERAIDERS_0163(POLAR_RY, RAMPAGERAIDERS_0502[RAMPAGERAIDERS_0366]);
+}
+function RAMPAGERAIDERS_0103(RAMPAGERAIDERS_0102) {
+	if(!RAMPAGERAIDERS_062[RAMPAGERAIDERS_0336]) {
+		return;
+	}
+	switch(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0283 + RAMPAGERAIDERS_0102]) {
+		case RAMPAGERAIDERS_0255 {
+			return;
+		}
+		case RAMPAGERAIDERS_0396 {
+			RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0300] = RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0379 + RAMPAGERAIDERS_0102] * 0x147;
+			RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0301] = RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0378 + RAMPAGERAIDERS_0102] * 0x147;
+			break;
+		}
+		case RAMPAGERAIDERS_0256 {
+			if(event_press(XB1_RT)) {
+				RAMPAGERAIDERS_0137();
+			}
+			switch(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0380 + RAMPAGERAIDERS_0102]) {
+				case RAMPAGERAIDERS_0466 {
+					if(RAMPAGERAIDERS_062[RAMPAGERAIDERS_0336] && (get_ptime(XB1_RT) < 0x3E8)) {
+						return;
+					}
+					break;	
+				}
+			}
+			if(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0302] >= RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0307] - 0x1) {
+				return;
+			}
+			if(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0303] < RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0309]) {
+				RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0365] += RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0298];
+				RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0366] += RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0299];
+				RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0303] += get_rtime();
+			}
+			else {
+				RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0302]++; 
+				RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0303] = 0x0; 
+				RAMPAGERAIDERS_0143(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0306], RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0302]);
+			}
+			if(RAMPAGERAIDERS_0155(RAMPAGERAIDERS_0102) && RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335]) {
+				combo_run(RAMPAGERAIDERS_01);
+			}
+			if(RAMPAGERAIDERS_0244) {
+				set_val(TRACE_5, RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0302]);
+				set_val(TRACE_6, RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0303]);
+			}
+			RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0300] = RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0365];
+			RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0301] = RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0366];
+			break;
+		}
+	}
+	if(!RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335]) {
+		RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0300] = RAMPAGERAIDERS_061(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0300], 0x42);
+		RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0301] = RAMPAGERAIDERS_061(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0301], 0x42);
+	}
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0305] = 0x64 - (get_polar(POLAR_RS, POLAR_RADIUS) / 0x64);
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0300] = RAMPAGERAIDERS_061(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0300], RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0305]);
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0301] = RAMPAGERAIDERS_061(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0301], RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0305]);
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0300] = RAMPAGERAIDERS_061(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0300], 0x64 + RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0382 + RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0380 + RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368]] + (RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368] * RAMPAGERAIDERS_0249)]);
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0301] = RAMPAGERAIDERS_061(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0301], 0x64 + RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0381 + RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0380 + RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368]] + (RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368] * RAMPAGERAIDERS_0249)]);
+	RAMPAGERAIDERS_0163(POLAR_RX, RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0300]);
+	RAMPAGERAIDERS_0163(POLAR_RY, RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0301] * RAMPAGERAIDERS_0133(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0389], inv(0x1), 0x1));
+}
+function RAMPAGERAIDERS_0105(RAMPAGERAIDERS_0102) {
+	if(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0284 + RAMPAGERAIDERS_0102]) {
+		if(RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335] && !RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420] && RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0387] && get_ipolar(POLAR_LS, POLAR_RADIUS) < 0x1B58) {
+			combo_restart(RAMPAGERAIDERS_05); 
+			RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420] = TRUE; 
+			RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0422] = FALSE; 
+		}
+		else if(RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335] && !RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420] && !RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0387]) {
+			combo_restart(RAMPAGERAIDERS_05); 
+			combo_restart(RAMPAGERAIDERS_03); 
+			RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420] = TRUE; 
+			RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0422] = FALSE; 
+		}
+		else if(!RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335] && RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420]) {
+			combo_restart(RAMPAGERAIDERS_05); 
+			RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420] = FALSE; 
+		}
+	}
+	if(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0384 + RAMPAGERAIDERS_0102]) {
+		if(RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335]) {
+			if(event_press(XB1_RB)) {
+				combo_restart(RAMPAGERAIDERS_05); 
+				RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420] = TRUE; 
+				RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0422] = FALSE; 
+				if(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0285]) {
+					combo_run(RAMPAGERAIDERS_00);
+				}
+			}
+			if(get_ival(XB1_RB)) {
+				set_val(XB1_RT, 0x64);
+				set_val(XB1_RB, 0x0);
+			} else if(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420]) {
+				combo_restart(RAMPAGERAIDERS_05); 
+				RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420] = FALSE; 
+			}
+		} else if(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420]) {
+			combo_restart(RAMPAGERAIDERS_05); 
+			RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420] = FALSE; 
+		}
+	}
+	if(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0385 + RAMPAGERAIDERS_0102]) {
+		if(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0422]) {
+			if(get_ipolar(POLAR_LS, POLAR_RADIUS) >= 0x1B58) {
+				if(event_press(XB1_LT) && !RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420]) {
+					combo_run(RAMPAGERAIDERS_05); 
+					RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0422] = FALSE; 
+					RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420] = TRUE; 
+				}
+				else if(event_release(XB1_LT) && RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420]) {
+					combo_run(RAMPAGERAIDERS_05); 
+					RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0420] = FALSE; 
+				}
+			}
+		}
+	}
+}
+function RAMPAGERAIDERS_0107(RAMPAGERAIDERS_0108) {
+	if(RAMPAGERAIDERS_0108) {
+		RAMPAGERAIDERS_085(RAMPAGERAIDERS_0108, POLAR_RY);
+		RAMPAGERAIDERS_085(RAMPAGERAIDERS_0108, POLAR_RX);
+	}
+}
+function RAMPAGERAIDERS_0109() {
+	if(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0285]) {
+		if(RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335] && event_press(XB1_RT)) {
+			combo_restart(RAMPAGERAIDERS_00);
+		}
+	}
+	if(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0387]) {
+		if(get_ipolar(POLAR_LS, POLAR_RADIUS) < 0x1B58 || (RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335] && !RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0385 + RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368]])) {
+			RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0422] = FALSE;
+		}
+		else if(!RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335] && !RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0422] && !combo_running(RAMPAGERAIDERS_06) && !combo_running(RAMPAGERAIDERS_05)) {
+			combo_run(RAMPAGERAIDERS_02);
+			RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0422] = TRUE;
+		}
+	}
+	if(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0391]) {
+		if(get_ival(XB1_RIGHT)) {
+			combo_run(RAMPAGERAIDERS_07);
+		}
+	}
+	if(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0392]) {
+		if(event_press(XB1_LS)) {
+			if(get_brtime(XB1_LS) <= 0x130) {
+				if(get_ipolar(POLAR_LS, POLAR_RADIUS) >= 0x1B58) {
+					combo_run(RAMPAGERAIDERS_06);
+				}
+			}
+		}
+	}
+	if(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0388]) {
+		deadzone(XB1_LT, XB1_RT, 0x64, 0x64);
+	}
+}
+function RAMPAGERAIDERS_0110() {
+	switch(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0390]) {
+		case RAMPAGERAIDERS_0272 {
+			if(event_release(XB1_Y) && (get_ptime(XB1_Y) < 0xC8)) {
+				RAMPAGERAIDERS_088();
+			}
+			return;
+		}
+		case RAMPAGERAIDERS_0273 {
+			if(RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335] && event_press(XB1_Y)) {
+				RAMPAGERAIDERS_088();
+			}
+			return;
+		}
+	}
+}
+function RAMPAGERAIDERS_0111(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113, RAMPAGERAIDERS_0114, RAMPAGERAIDERS_0115) {
+	if(RAMPAGERAIDERS_0112 == RAMPAGERAIDERS_0327) {
+		RAMPAGERAIDERS_0112 = OLED_WIDTH - (RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0318] * RAMPAGERAIDERS_0840[RAMPAGERAIDERS_0114]) - 0x3; 
+	} else if(RAMPAGERAIDERS_0112 == RAMPAGERAIDERS_0325) {
+		RAMPAGERAIDERS_0112 = (OLED_WIDTH >> 0x1) - ((RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0318] * RAMPAGERAIDERS_0840[RAMPAGERAIDERS_0114]) >> 0x1);
+	}
+	if(RAMPAGERAIDERS_0113 == RAMPAGERAIDERS_0326) {
+		RAMPAGERAIDERS_0113 = OLED_HEIGHT - RAMPAGERAIDERS_0839[RAMPAGERAIDERS_0114] - 0x2; 
+	} else if(RAMPAGERAIDERS_0113 == RAMPAGERAIDERS_0325) {
+		RAMPAGERAIDERS_0113 = (OLED_HEIGHT >> 0x1) - (RAMPAGERAIDERS_0839[RAMPAGERAIDERS_0114] >> 0x1);
+	}
+	puts_oled(clamp(RAMPAGERAIDERS_0112, 0x2, 0x7F), clamp(RAMPAGERAIDERS_0113, 0x2, 0x3F), RAMPAGERAIDERS_0114, RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0318], RAMPAGERAIDERS_0115);
+	RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0318] = 0x0;
+}
+function RAMPAGERAIDERS_0116(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113) {
+    RAMPAGERAIDERS_0111(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113, OLED_FONT_MEDIUM, OLED_WHITE);
+}
+function RAMPAGERAIDERS_0119(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113) {
+    RAMPAGERAIDERS_0111(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113, OLED_FONT_SMALL, OLED_WHITE);
+}
+function RAMPAGERAIDERS_0122() {
+    switch(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421]) {
+    	case RAMPAGERAIDERS_0424 { return 0x3; }
+		case RAMPAGERAIDERS_0425 { return 0x3; }
+    }
+    return RAMPAGERAIDERS_0133(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] & RAMPAGERAIDERS_0250, 0x4, 0x3);
+}
+function RAMPAGERAIDERS_0123(RAMPAGERAIDERS_0124) {
+	switch(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421]) {
+		case RAMPAGERAIDERS_0426 { return (RAMPAGERAIDERS_011(RAMPAGERAIDERS_0124)); }
+		case RAMPAGERAIDERS_0427 { return (RAMPAGERAIDERS_013(RAMPAGERAIDERS_0124)); }
+		case RAMPAGERAIDERS_0428 { return (RAMPAGERAIDERS_021(RAMPAGERAIDERS_0124)); }
+		case RAMPAGERAIDERS_0429 { return (RAMPAGERAIDERS_031(RAMPAGERAIDERS_0124)); }
+		case RAMPAGERAIDERS_0430 { return (RAMPAGERAIDERS_037(RAMPAGERAIDERS_0124)); }
+	}
+	return 0x0;
+}
+function RAMPAGERAIDERS_0125() {
+    if(RAMPAGERAIDERS_079(RAMPAGERAIDERS_0337, get_console()) || RAMPAGERAIDERS_079(RAMPAGERAIDERS_0338, get_controller())) {
+        if(!RAMPAGERAIDERS_0500[RAMPAGERAIDERS_0339]) {
+            if((RAMPAGERAIDERS_0159(RAMPAGERAIDERS_0338) && RAMPAGERAIDERS_0157(RAMPAGERAIDERS_0337)) || (RAMPAGERAIDERS_0157(RAMPAGERAIDERS_0338) && RAMPAGERAIDERS_0159(RAMPAGERAIDERS_0337))) {
+                RAMPAGERAIDERS_0240(); 
+            }
+        } else {
+            if((RAMPAGERAIDERS_0159(RAMPAGERAIDERS_0338) && RAMPAGERAIDERS_0159(RAMPAGERAIDERS_0337)) || (RAMPAGERAIDERS_0157(RAMPAGERAIDERS_0338) && RAMPAGERAIDERS_0157(RAMPAGERAIDERS_0337))) {
+                RAMPAGERAIDERS_0240(); 
+            }
+        }
+        RAMPAGERAIDERS_0213();
+    }
+    RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335] = get_ival(XB1_LT);
+    RAMPAGERAIDERS_062[RAMPAGERAIDERS_0336] = get_val(XB1_RT);
+}
+function RAMPAGERAIDERS_0126(RAMPAGERAIDERS_0100) {
+	switch(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421]) {
+		case RAMPAGERAIDERS_0427 {
+			switch(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348]) {
+				case RAMPAGERAIDERS_0350 { return (RAMPAGERAIDERS_015(RAMPAGERAIDERS_0100)); }
+				case RAMPAGERAIDERS_0353 { return (RAMPAGERAIDERS_043(RAMPAGERAIDERS_0100)); }
+			}
+			break;
+		}
+		case RAMPAGERAIDERS_0429 {
+			switch(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348]) {
+				case RAMPAGERAIDERS_0360 { return (RAMPAGERAIDERS_035(RAMPAGERAIDERS_0100)); }
+			}
+			break;
+		}
+	}
+	return 0x0;
+}
+function RAMPAGERAIDERS_0128() {
+	if(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0394] == RAMPAGERAIDERS_0279) {
+		switch(RAMPAGERAIDERS_0500[RAMPAGERAIDERS_0338]) {
+			case PIO_XB1 { return inv(0x2); }
+			case PIO_XB360 { return inv(0x2); }
+			case PIO_PS4 { return inv(0x6); }
+			case PIO_PS5 { return inv(0x6); }
+		}
+	}
+	return RAMPAGERAIDERS_0842[RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0394]] - 0xA;
+}
+function RAMPAGERAIDERS_0129() {
+    if((RAMPAGERAIDERS_082() || !RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0323]) && !RAMPAGERAIDERS_077()) {
+        return;
+    }
+    cls_oled(OLED_BLACK);
+    rect_oled(0x0, 0x0, OLED_WIDTH, OLED_HEIGHT, FALSE, OLED_WHITE);
+	switch(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421]) {
+		case RAMPAGERAIDERS_0424 { RAMPAGERAIDERS_0200(); break; }
+		case RAMPAGERAIDERS_0425 { RAMPAGERAIDERS_0201(); break; }
+		default {
+			RAMPAGERAIDERS_095(); 
+			RAMPAGERAIDERS_097(RAMPAGERAIDERS_0332); 
+			RAMPAGERAIDERS_099(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0344]]);
+		}
+	}
+    RAMPAGERAIDERS_090();
+    RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0323] = FALSE;
+}
+function RAMPAGERAIDERS_0130() {
+    if(!RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0322] || RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0341] != inv(0x1) || combo_running(RAMPAGERAIDERS_08)) {
+        return;
+    }
+    switch(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421]) {
+		case RAMPAGERAIDERS_0424 {
+			RAMPAGERAIDERS_0208(RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368]);
+			break;
+		}
+		case RAMPAGERAIDERS_0425 {
+			RAMPAGERAIDERS_0208(RAMPAGERAIDERS_0314);
+			break;
+		}
+		default {
+			if(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] & RAMPAGERAIDERS_0250) {
+				RAMPAGERAIDERS_0208(RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0369]);
+				break;
+			}
+			RAMPAGERAIDERS_0208(RAMPAGERAIDERS_0314);
+			break;
+		}
+	}
+	RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0322] = FALSE;
+}
+function RAMPAGERAIDERS_0131() {
+	switch(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421]) {
+		case RAMPAGERAIDERS_0424 { RAMPAGERAIDERS_0197(RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368]); return; }
+		case RAMPAGERAIDERS_0425 { RAMPAGERAIDERS_0199(); return; }
+		default {
+        	if(RAMPAGERAIDERS_069()) {
+        		return;
+        	}
+        	if(RAMPAGERAIDERS_076()) {
+        		return;
+        	}
+			if(RAMPAGERAIDERS_078()) {
+				return;
+			}
+			if(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421] == RAMPAGERAIDERS_0427) {
+				RAMPAGERAIDERS_0196();
+				return;
+			}
+			else if(RAMPAGERAIDERS_084()) {
+				return;
+			}
+    		else if(RAMPAGERAIDERS_083()) {
+    			return;
+    		}
+		}
+	}
+}
+function RAMPAGERAIDERS_0132() {
+	if(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421] != RAMPAGERAIDERS_0424) {
+		block_all_inputs();
+		return;
+	}
+	if(RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335]) {
+		set_val(XB1_VIEW, 0x0);
+		set_val(XB1_MENU, 0x0);
+		set_val(XB1_Y, 0x0);
+		set_val(XB1_DOWN, 0x0);
+	}
+}
+function RAMPAGERAIDERS_0133(RAMPAGERAIDERS_0134, RAMPAGERAIDERS_0135, RAMPAGERAIDERS_0136) {
+	if(RAMPAGERAIDERS_0134) {
+		return RAMPAGERAIDERS_0135; 
+	}
+	return RAMPAGERAIDERS_0136;
+}
+function RAMPAGERAIDERS_0137() {
+	if(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0283 + RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368]] != RAMPAGERAIDERS_0256) {
+		return;
+	}
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0302] = 0x0; 
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0303] = 0x0; 
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0308] = RAMPAGERAIDERS_0833[RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0380 + RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368]]]; 
+	RAMPAGERAIDERS_0138(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0308]);
+}
+function RAMPAGERAIDERS_0138(RAMPAGERAIDERS_0139) {
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0309] = RAMPAGERAIDERS_0669[RAMPAGERAIDERS_0139]; 
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0307] = RAMPAGERAIDERS_0669[RAMPAGERAIDERS_0139 + 0x1]; 
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0304] = RAMPAGERAIDERS_0669[RAMPAGERAIDERS_0139 + 0x2]; 
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0306] = RAMPAGERAIDERS_0139 + 0x3;
+	if(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0308]) {
+		RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0365] = RAMPAGERAIDERS_0133(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0304], RAMPAGERAIDERS_0669[RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0306] + RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0307]] * 0x147, 0x0);
+		RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0366] = RAMPAGERAIDERS_0669[RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0306]] * 0x147;
+	}
+	else {
+		RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0365] = 0x0;
+		RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0366] = 0x0;
+	}
+	RAMPAGERAIDERS_0143(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0306], 0x0);
+	if(RAMPAGERAIDERS_0244) {
+		set_val(TRACE_1, RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0308]);
+		set_val(TRACE_2, RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0309]);
+		set_val(TRACE_3, RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0307]);
+	}
+}
+function RAMPAGERAIDERS_0140(RAMPAGERAIDERS_0124, RAMPAGERAIDERS_0142) {
+	if(RAMPAGERAIDERS_0142 >= RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0307]) {
+		RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0298] = 0x0;
+		RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0299] = 0x0;
+		return 0x0;
+	}
+	return ((RAMPAGERAIDERS_0669[RAMPAGERAIDERS_0124 + RAMPAGERAIDERS_0142 + 0x1] - RAMPAGERAIDERS_0669[RAMPAGERAIDERS_0124 + RAMPAGERAIDERS_0142]) * 0x147) / (RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0309] / get_rtime());
+}
+function RAMPAGERAIDERS_0143(RAMPAGERAIDERS_0144, RAMPAGERAIDERS_0142) {
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0298] = RAMPAGERAIDERS_0133(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0304], RAMPAGERAIDERS_0140(RAMPAGERAIDERS_0144 + RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0307], RAMPAGERAIDERS_0142), 0x0);
+	RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0299] = RAMPAGERAIDERS_0140(RAMPAGERAIDERS_0144, RAMPAGERAIDERS_0142);
+}
+function RAMPAGERAIDERS_0146() {
+	RAMPAGERAIDERS_064(RAMPAGERAIDERS_0424); 
+}
+function RAMPAGERAIDERS_0147(RAMPAGERAIDERS_067) {
+	if(RAMPAGERAIDERS_0157(RAMPAGERAIDERS_0338)) {
+		switch(RAMPAGERAIDERS_067) {
+			case PS5_CROSS { RAMPAGERAIDERS_0149(OLED_CROSS); return; }
+			case PS5_CIRCLE { RAMPAGERAIDERS_0149(OLED_CIRCLE); return; }
+			case PS5_SQUARE { RAMPAGERAIDERS_0149(OLED_SQUARE); return; }
+			case PS5_TRIANGLE { RAMPAGERAIDERS_0149(OLED_TRIANGLE); return; }
+			case PS5_UP { RAMPAGERAIDERS_0149(OLED_UP); return; }
+			case PS5_DOWN { RAMPAGERAIDERS_0149(OLED_DOWN); return; }
+			case PS5_LEFT { RAMPAGERAIDERS_0149(OLED_LEFT); return; }
+			case PS5_RIGHT { RAMPAGERAIDERS_0149(OLED_RIGHT); return; }
+		}
+		RAMPAGERAIDERS_0153(RAMPAGERAIDERS_017(RAMPAGERAIDERS_067));
+		return;
+	}
+	RAMPAGERAIDERS_0153(RAMPAGERAIDERS_019(RAMPAGERAIDERS_067));
+}
+function RAMPAGERAIDERS_0149(RAMPAGERAIDERS_0150) {
+	putc_oled(RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0318] + 0x1, RAMPAGERAIDERS_0150); 
+	RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0318]++; 
+}
+function RAMPAGERAIDERS_0151(RAMPAGERAIDERS_0152) {
+	if(RAMPAGERAIDERS_0152 < 0x0) {
+		RAMPAGERAIDERS_0149(ASCII_MINUS); 
+		RAMPAGERAIDERS_0152 = abs(RAMPAGERAIDERS_0152); 
+	}
+	RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0319] = RAMPAGERAIDERS_0152;
+	RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0320] = 0x0;
+	do {
+		RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0319] /= 0xA;
+		RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0320]++;
+	} while(RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0319]);
+	for(RAMPAGERAIDERS_0497 = 0x0; RAMPAGERAIDERS_0497 < RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0320]; RAMPAGERAIDERS_0497++) {
+		RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0321 + RAMPAGERAIDERS_0497] = (RAMPAGERAIDERS_0152 % 0xA) + 0x30;
+		RAMPAGERAIDERS_0152 /= 0xA;
+	}
+	for(RAMPAGERAIDERS_0497 = RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0320] - 0x1; RAMPAGERAIDERS_0497 >= 0x0; RAMPAGERAIDERS_0497--) {
+		RAMPAGERAIDERS_0149(RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0321 + RAMPAGERAIDERS_0497]);
+	}
+}
+function RAMPAGERAIDERS_0153(RAMPAGERAIDERS_0154) {
+	do {
+		RAMPAGERAIDERS_0149(dint8(RAMPAGERAIDERS_0154)); 
+		RAMPAGERAIDERS_0154++; 
+	} while(dint8(RAMPAGERAIDERS_0154));
+}
+function RAMPAGERAIDERS_0155(RAMPAGERAIDERS_0102) {
+	switch(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0380 + RAMPAGERAIDERS_0102]) {
+		case RAMPAGERAIDERS_0260 { return TRUE; }
+		case RAMPAGERAIDERS_0450 { return TRUE; }
+		case RAMPAGERAIDERS_0451 { return TRUE; }
+		case RAMPAGERAIDERS_0452 { return TRUE; }
+		case RAMPAGERAIDERS_0453 { return TRUE; }
+		case RAMPAGERAIDERS_0454 { return TRUE; }
+		case RAMPAGERAIDERS_0460 { return TRUE; }
+		case RAMPAGERAIDERS_0465 { return TRUE; }
+		case RAMPAGERAIDERS_0468 { return TRUE; }
+		case RAMPAGERAIDERS_0469 { return TRUE; }
+		case RAMPAGERAIDERS_0470 { return TRUE; }
+		case RAMPAGERAIDERS_0471 { return TRUE; }
+		case RAMPAGERAIDERS_0473 { return TRUE; }
+		case RAMPAGERAIDERS_0474 { return TRUE; }
+		case RAMPAGERAIDERS_0475 { return TRUE; }
+		case RAMPAGERAIDERS_0476 { return TRUE; }
+		case RAMPAGERAIDERS_0478 { return TRUE; }
+		case RAMPAGERAIDERS_0481 { return TRUE; }
+		case RAMPAGERAIDERS_0482 { return TRUE; }
+		case RAMPAGERAIDERS_0483 { return TRUE; }
+		case RAMPAGERAIDERS_0484 { return TRUE; }
+		case RAMPAGERAIDERS_0488 { return TRUE; }
+		case RAMPAGERAIDERS_0489 { return TRUE; }
+		case RAMPAGERAIDERS_0490 { return TRUE; }
+		case RAMPAGERAIDERS_0491 { return TRUE; }
+	}
+	return FALSE;
+}
+function RAMPAGERAIDERS_0157(RAMPAGERAIDERS_0158) {
+	switch(RAMPAGERAIDERS_0500[RAMPAGERAIDERS_0158]) {
+		case PIO_PS4 { return TRUE; }
+		case PIO_PS5 { return TRUE; }
+	}
+	return FALSE;
+}
+function RAMPAGERAIDERS_0159(RAMPAGERAIDERS_0158) {
+	switch(RAMPAGERAIDERS_0500[RAMPAGERAIDERS_0158]) {
+		case PIO_XB360 { return TRUE; }
+		case PIO_XB1 { return TRUE; }
+	}
+	return FALSE;
+}
+function RAMPAGERAIDERS_0161(RAMPAGERAIDERS_0115) {
+	RAMPAGERAIDERS_0202();
+	RAMPAGERAIDERS_0208(RAMPAGERAIDERS_0115);
+	combo_restart(RAMPAGERAIDERS_08);
+}
+function RAMPAGERAIDERS_0163(RAMPAGERAIDERS_087, RAMPAGERAIDERS_053) {
+	set_val(RAMPAGERAIDERS_087, clamp(RAMPAGERAIDERS_053 * (0x7FFF - abs(get_val(RAMPAGERAIDERS_087))) / 0x7FFF + get_val(RAMPAGERAIDERS_087), inv(0x8000), 0x7FFF));
+}
+function RAMPAGERAIDERS_0166(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113, RAMPAGERAIDERS_0114, RAMPAGERAIDERS_0115, RAMPAGERAIDERS_0150) {
+	RAMPAGERAIDERS_0149(RAMPAGERAIDERS_0150); 
+	RAMPAGERAIDERS_0111(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113, RAMPAGERAIDERS_0114, RAMPAGERAIDERS_0115); 
+}
+function RAMPAGERAIDERS_0172(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113, RAMPAGERAIDERS_0114, RAMPAGERAIDERS_0115, RAMPAGERAIDERS_0152) {
+	RAMPAGERAIDERS_0151(RAMPAGERAIDERS_0152); 
+	RAMPAGERAIDERS_0111(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113, RAMPAGERAIDERS_0114, RAMPAGERAIDERS_0115); 
+}
+function RAMPAGERAIDERS_0178(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113, RAMPAGERAIDERS_0154) {
+    RAMPAGERAIDERS_0186(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113, OLED_FONT_MEDIUM, OLED_WHITE, RAMPAGERAIDERS_0154);
+}
+function RAMPAGERAIDERS_0182(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113, RAMPAGERAIDERS_0154) {
+    RAMPAGERAIDERS_0186(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113, OLED_FONT_SMALL, OLED_WHITE, RAMPAGERAIDERS_0154);
+}
+function RAMPAGERAIDERS_0186(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113, RAMPAGERAIDERS_0114, RAMPAGERAIDERS_0115, RAMPAGERAIDERS_0154) {
+	RAMPAGERAIDERS_0153(RAMPAGERAIDERS_0154); 
+	RAMPAGERAIDERS_0111(RAMPAGERAIDERS_0112, RAMPAGERAIDERS_0113, RAMPAGERAIDERS_0114, RAMPAGERAIDERS_0115); 
+}
+function RAMPAGERAIDERS_0192(RAMPAGERAIDERS_046, RAMPAGERAIDERS_047, RAMPAGERAIDERS_048) {
+	if(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348] != RAMPAGERAIDERS_046 && (RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348] < RAMPAGERAIDERS_047 || RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348] > RAMPAGERAIDERS_048)) {
+		RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348] = RAMPAGERAIDERS_047; 
+		RAMPAGERAIDERS_0241(); 
+	}
+}
+function RAMPAGERAIDERS_0196() {
+	if(event_press(XB1_Y)) {
+		RAMPAGERAIDERS_089();
+	}
+	switch(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0283 + RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0369]]) {
+		case RAMPAGERAIDERS_0255 {
+			RAMPAGERAIDERS_070(RAMPAGERAIDERS_0350, RAMPAGERAIDERS_0350, RAMPAGERAIDERS_0350);
+			RAMPAGERAIDERS_0192(RAMPAGERAIDERS_0350, RAMPAGERAIDERS_0350, RAMPAGERAIDERS_0350);
+			return;
+		}
+		case RAMPAGERAIDERS_0396 {
+			RAMPAGERAIDERS_070(RAMPAGERAIDERS_0350, RAMPAGERAIDERS_0351, RAMPAGERAIDERS_0352);
+			RAMPAGERAIDERS_0192(RAMPAGERAIDERS_0350, RAMPAGERAIDERS_0351, RAMPAGERAIDERS_0352);
+			return;
+		}
+		case RAMPAGERAIDERS_0256 {
+			RAMPAGERAIDERS_070(RAMPAGERAIDERS_0350, RAMPAGERAIDERS_0353, RAMPAGERAIDERS_0355);
+			RAMPAGERAIDERS_0192(RAMPAGERAIDERS_0350, RAMPAGERAIDERS_0353, RAMPAGERAIDERS_0355);
+			return;
+		}
+	}
+}
+function RAMPAGERAIDERS_0197(RAMPAGERAIDERS_0102) {
+	if(RAMPAGERAIDERS_062[RAMPAGERAIDERS_0335]) {
+		if(event_press(XB1_MENU)) {
+			combo_stop(RAMPAGERAIDERS_04); 
+			RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0369] = RAMPAGERAIDERS_0102; 
+			RAMPAGERAIDERS_064(RAMPAGERAIDERS_0425); 
+			return;
+		}
+		if(event_press(XB1_VIEW)) {
+			combo_stop(RAMPAGERAIDERS_04); 
+			RAMPAGERAIDERS_064(RAMPAGERAIDERS_0427); 
+			RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0369] = RAMPAGERAIDERS_0102; 
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0343] = RAMPAGERAIDERS_0427; 
+			switch(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0283 + RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0368]]) {
+				case RAMPAGERAIDERS_0255 {
+					RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] = RAMPAGERAIDERS_0277 | RAMPAGERAIDERS_0250; 
+					RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348] = RAMPAGERAIDERS_0350; 
+					break;	
+				}
+				case RAMPAGERAIDERS_0396 {
+					RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] = RAMPAGERAIDERS_0277 | RAMPAGERAIDERS_0250; 
+					RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348] = RAMPAGERAIDERS_0351; 
+					break;
+				}
+				case RAMPAGERAIDERS_0256 {
+					RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] = RAMPAGERAIDERS_0250 | RAMPAGERAIDERS_0407 | RAMPAGERAIDERS_0414; 
+					RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348] = RAMPAGERAIDERS_0354; 
+					break
+				}
+			}
+			RAMPAGERAIDERS_0241(); 
+			RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0423] = TRUE; 
+			return;
+		}
+		if(event_press(XB1_RT)) {
+			RAMPAGERAIDERS_096();
+		}
+	}
+	RAMPAGERAIDERS_0107(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0286]);
+	RAMPAGERAIDERS_0101(RAMPAGERAIDERS_0102);
+	RAMPAGERAIDERS_0103(RAMPAGERAIDERS_0102);
+	RAMPAGERAIDERS_0109();
+	RAMPAGERAIDERS_0110();
+	RAMPAGERAIDERS_0105(RAMPAGERAIDERS_0102);
+}
+function RAMPAGERAIDERS_0199() {
+	if(RAMPAGERAIDERS_075()) {
+		return;
+	}
+    if(RAMPAGERAIDERS_066(XB1_RIGHT, FALSE)) {
+        RAMPAGERAIDERS_0204(0x1);
+        return;
+    }
+    if(RAMPAGERAIDERS_066(XB1_LEFT, FALSE)) {
+        RAMPAGERAIDERS_0204(inv(0x1));
+        return;
+    }
+    RAMPAGERAIDERS_074();
+}
+function RAMPAGERAIDERS_0200() {
+	RAMPAGERAIDERS_097(RAMPAGERAIDERS_0330);
+	RAMPAGERAIDERS_0178(RAMPAGERAIDERS_0325, RAMPAGERAIDERS_0329, (RAMPAGERAIDERS_027(RAMPAGERAIDERS_0445)));
+	RAMPAGERAIDERS_0182(RAMPAGERAIDERS_0325, 0x19, (RAMPAGERAIDERS_027(RAMPAGERAIDERS_0446)));
+	RAMPAGERAIDERS_0153((RAMPAGERAIDERS_027(RAMPAGERAIDERS_0447)));
+	RAMPAGERAIDERS_0151(RAMPAGERAIDERS_0247);
+	RAMPAGERAIDERS_0149(ASCII_PERIOD);
+	if(RAMPAGERAIDERS_0248 < 0xA) {
+		RAMPAGERAIDERS_0151(0x0);
+	}
+	RAMPAGERAIDERS_0151(RAMPAGERAIDERS_0248);
+	RAMPAGERAIDERS_0119(RAMPAGERAIDERS_0325, 0x25);
+}
+function RAMPAGERAIDERS_0201() {
+    RAMPAGERAIDERS_097(RAMPAGERAIDERS_0332);
+	RAMPAGERAIDERS_0182(RAMPAGERAIDERS_0325, RAMPAGERAIDERS_0329, RAMPAGERAIDERS_027(RAMPAGERAIDERS_0448));
+	RAMPAGERAIDERS_0149(ASCII_LESS_THAN);
+	RAMPAGERAIDERS_0149(ASCII_SPACE);
+	RAMPAGERAIDERS_0153(RAMPAGERAIDERS_029(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0343]));
+	RAMPAGERAIDERS_0149(ASCII_SPACE);
+	RAMPAGERAIDERS_0149(ASCII_GREATER_THAN);
+	RAMPAGERAIDERS_0119(RAMPAGERAIDERS_0325, RAMPAGERAIDERS_0325);
+}
+function RAMPAGERAIDERS_0202() {
+    RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0323] = TRUE; 
+    RAMPAGERAIDERS_0504[RAMPAGERAIDERS_0370] = FALSE; 
+    RAMPAGERAIDERS_0504[RAMPAGERAIDERS_0371] = 0x0; 
+}
+function RAMPAGERAIDERS_0203() {
+	RAMPAGERAIDERS_0496[RAMPAGERAIDERS_0333] = 0x0;
+	RAMPAGERAIDERS_0496[RAMPAGERAIDERS_0334] = 0x0;
+}
+function RAMPAGERAIDERS_0204(RAMPAGERAIDERS_049) {
+    RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348] = 0x0; 
+    RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0343] = RAMPAGERAIDERS_052(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0343], 0x0, RAMPAGERAIDERS_0246, RAMPAGERAIDERS_049, TRUE);
+}
+function RAMPAGERAIDERS_0206(RAMPAGERAIDERS_049) {
+	RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348] = RAMPAGERAIDERS_052(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348], 0x0, RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0349], RAMPAGERAIDERS_049, TRUE);
+	RAMPAGERAIDERS_0241(); 
+	return TRUE;
+}
+function RAMPAGERAIDERS_0208(RAMPAGERAIDERS_0115) {
+	set_hsb(RAMPAGERAIDERS_0772[RAMPAGERAIDERS_0115][RAMPAGERAIDERS_0315], RAMPAGERAIDERS_0772[RAMPAGERAIDERS_0115][RAMPAGERAIDERS_0316], RAMPAGERAIDERS_0772[RAMPAGERAIDERS_0115][RAMPAGERAIDERS_0317]);
+}
+function RAMPAGERAIDERS_0210() {
+	for(RAMPAGERAIDERS_0497 = 0x0; RAMPAGERAIDERS_0497 < RAMPAGERAIDERS_0245; RAMPAGERAIDERS_0497++) {
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0282 + RAMPAGERAIDERS_0497] = TRUE;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0373 + RAMPAGERAIDERS_0497] = 0x14;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0374 + RAMPAGERAIDERS_0497] = 0x12;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0375 + RAMPAGERAIDERS_0497] = 0x19;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0376 + RAMPAGERAIDERS_0497] = 0x17;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0283 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0255;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0378 + RAMPAGERAIDERS_0497] = 0x28;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0379 + RAMPAGERAIDERS_0497] = 0x0;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0380 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0260;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0284 + RAMPAGERAIDERS_0497] = FALSE;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0384 + RAMPAGERAIDERS_0497] = FALSE;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0385 + RAMPAGERAIDERS_0497] = FALSE;
+	}
+	for(RAMPAGERAIDERS_0497 = 0x0; RAMPAGERAIDERS_0497 < (RAMPAGERAIDERS_0249 * 0x2); RAMPAGERAIDERS_0497++) {
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0381 + RAMPAGERAIDERS_0497] = 0x0;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0382 + RAMPAGERAIDERS_0497] = 0x0;
+	}
+	RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0285] = FALSE;
+	RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0387] = TRUE;
+	RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0388] = TRUE;
+	RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0389] = FALSE;
+	RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0390] = RAMPAGERAIDERS_0272;
+	RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0391] = TRUE;
+	RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0392] = TRUE;
+	RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0286] = 0x5;
+	RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0394] = RAMPAGERAIDERS_0279;
+	if(RAMPAGERAIDERS_0244) {
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0389] = TRUE;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0282] = FALSE;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0283] = RAMPAGERAIDERS_0256;
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0380] = RAMPAGERAIDERS_0481;
+	}
+}
+function RAMPAGERAIDERS_0211() {
+    RAMPAGERAIDERS_0234();
+    if(RAMPAGERAIDERS_0231(0x0, 0x1)) {
+		for(RAMPAGERAIDERS_0497 = 0x0; RAMPAGERAIDERS_0497 < RAMPAGERAIDERS_0245; RAMPAGERAIDERS_0497++) {
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0282 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(FALSE, TRUE);
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0373 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(0x1, 0x64);
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0374 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(0x1, 0x64);
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0375 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(0x1, 0x64);
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0376 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(0x1, 0x64);
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0283 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(RAMPAGERAIDERS_0255, RAMPAGERAIDERS_0256);
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0378 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(0x0, 0x64);
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0379 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(inv(0x64), 0x64);
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0380 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(RAMPAGERAIDERS_0260, RAMPAGERAIDERS_0261);
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0284 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(FALSE, TRUE);
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0384 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(FALSE, TRUE);
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0385 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(FALSE, TRUE);
+		}
+		for(RAMPAGERAIDERS_0497 = 0x0; RAMPAGERAIDERS_0497 < RAMPAGERAIDERS_0245 * RAMPAGERAIDERS_0249; RAMPAGERAIDERS_0497++) {
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0381 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(inv(0x64), 0xC8);
+			RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0382 + RAMPAGERAIDERS_0497] = RAMPAGERAIDERS_0231(inv(0x64), 0xC8);
+		}
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0285] = RAMPAGERAIDERS_0231(FALSE, TRUE);
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0387] = RAMPAGERAIDERS_0231(FALSE, TRUE);
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0388] = RAMPAGERAIDERS_0231(FALSE, TRUE);
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0389] = RAMPAGERAIDERS_0231(FALSE, TRUE);
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0390] = RAMPAGERAIDERS_0231(RAMPAGERAIDERS_0272, RAMPAGERAIDERS_0273);
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0391] = RAMPAGERAIDERS_0231(FALSE, TRUE);
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0392] = RAMPAGERAIDERS_0231(FALSE, TRUE);
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0286] = RAMPAGERAIDERS_0231(0x0, 0x19);
+		RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0394] = RAMPAGERAIDERS_0231(RAMPAGERAIDERS_0278, RAMPAGERAIDERS_0279);
+    }
+    else {
+        RAMPAGERAIDERS_0210();
+    }
+	RAMPAGERAIDERS_0146();
+}
+function RAMPAGERAIDERS_0212() {
+    RAMPAGERAIDERS_0234();
+	RAMPAGERAIDERS_0235(0x1, 0x0, 0x1);
+	for(RAMPAGERAIDERS_0497 = 0x0; RAMPAGERAIDERS_0497 < RAMPAGERAIDERS_0245; RAMPAGERAIDERS_0497++) {
+	    RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0282 + RAMPAGERAIDERS_0497], FALSE, TRUE);
+	    RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0373 + RAMPAGERAIDERS_0497], 0x1, 0x64);
+	    RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0374  + RAMPAGERAIDERS_0497], 0x1, 0x64);
+	    RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0375 + RAMPAGERAIDERS_0497], 0x1, 0x64);
+	    RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0376  + RAMPAGERAIDERS_0497], 0x1, 0x64);
+	    RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0283 + RAMPAGERAIDERS_0497], RAMPAGERAIDERS_0255, RAMPAGERAIDERS_0256);
+	    RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0378 + RAMPAGERAIDERS_0497], 0x0, 0x64);
+	    RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0379 + RAMPAGERAIDERS_0497], inv(0x64), 0x64);
+	    RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0380 + RAMPAGERAIDERS_0497], RAMPAGERAIDERS_0260, RAMPAGERAIDERS_0261);
+	    RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0284 + RAMPAGERAIDERS_0497], FALSE, TRUE);
+	    RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0384 + RAMPAGERAIDERS_0497], FALSE, TRUE);
+	    RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0385 + RAMPAGERAIDERS_0497], FALSE, TRUE);
+	}
+	for(RAMPAGERAIDERS_0497 = 0x0; RAMPAGERAIDERS_0497 < RAMPAGERAIDERS_0245 * RAMPAGERAIDERS_0249; RAMPAGERAIDERS_0497++) {
+		RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0381 + RAMPAGERAIDERS_0497], inv(0x64), 0xC8);
+		RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0382 + RAMPAGERAIDERS_0497], inv(0x64), 0xC8);
+	}
+	RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0285], FALSE, TRUE);
+	RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0387], FALSE, TRUE);
+	RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0388], FALSE, TRUE);
+	RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0389], FALSE, TRUE);
+	RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0390], RAMPAGERAIDERS_0272, RAMPAGERAIDERS_0273);
+	RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0391], FALSE, TRUE);
+	RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0392], FALSE, TRUE);
+	RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0286], 0x0, 0x19);
+	RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0394], RAMPAGERAIDERS_0278, RAMPAGERAIDERS_0279);
+	RAMPAGERAIDERS_0146();
+}
+function RAMPAGERAIDERS_0213() {
+	vm_tctrl(RAMPAGERAIDERS_0128());
+}
+function RAMPAGERAIDERS_0214(RAMPAGERAIDERS_0215) {
+	RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0418] = 0x0; 
+	while (RAMPAGERAIDERS_0215) { 
+		RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0418]++; 
+		RAMPAGERAIDERS_0215 = abs(RAMPAGERAIDERS_0215 >> 0x1);
+	}
+	return RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0418];
+}
+function RAMPAGERAIDERS_0216(RAMPAGERAIDERS_0217, RAMPAGERAIDERS_0218) {
+	RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0418] = max(RAMPAGERAIDERS_0214(RAMPAGERAIDERS_0217), RAMPAGERAIDERS_0214(RAMPAGERAIDERS_0218));
+	if (RAMPAGERAIDERS_0219(RAMPAGERAIDERS_0217, RAMPAGERAIDERS_0218)) {
+		RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0418]++;
+	}
+	return RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0418];
+}
+function RAMPAGERAIDERS_0219(RAMPAGERAIDERS_0217, RAMPAGERAIDERS_0218) {
+	return (RAMPAGERAIDERS_0217 < 0x0) || (RAMPAGERAIDERS_0218 < 0x0);
+}
+function RAMPAGERAIDERS_0222(RAMPAGERAIDERS_0223) {
+	if (RAMPAGERAIDERS_0223 == 0x20) return inv(0x1);
+	return 0x7FFFFFFF >> (0x1F - RAMPAGERAIDERS_0223);
+}
+function RAMPAGERAIDERS_0224(RAMPAGERAIDERS_0223) { 
+	return 0x1 << clamp(RAMPAGERAIDERS_0223 - 0x1, 0x0, 0x1F);
+}
+function RAMPAGERAIDERS_0226(RAMPAGERAIDERS_0223) {
+	return RAMPAGERAIDERS_0222(RAMPAGERAIDERS_0223 - 0x1);
+}
+function RAMPAGERAIDERS_0228(RAMPAGERAIDERS_0215, RAMPAGERAIDERS_0223) {
+	if (RAMPAGERAIDERS_0215 < 0x0) { 
+		return (abs(RAMPAGERAIDERS_0215) & RAMPAGERAIDERS_0226(RAMPAGERAIDERS_0223)) | RAMPAGERAIDERS_0224(RAMPAGERAIDERS_0223);
+	}
+	return RAMPAGERAIDERS_0215 & RAMPAGERAIDERS_0226(RAMPAGERAIDERS_0223); 
+}
+function RAMPAGERAIDERS_0231(min, max) {
+	RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0416] = RAMPAGERAIDERS_0216(min, max);
+	RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] = (RAMPAGERAIDERS_0232(RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0417]) >> RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415]) & RAMPAGERAIDERS_0222(RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0416]);
+	if (RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0416] >= 0x20 - RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415]) {
+		RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] = (RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] & RAMPAGERAIDERS_0222(0x20 - RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415])) | ((RAMPAGERAIDERS_0232(RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0417] + 0x1) & RAMPAGERAIDERS_0222(RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0416] - (0x20 - RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415]))) << (0x20 - RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415]));
+	}
+	RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415] += RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0416];
+	RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] = RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] & RAMPAGERAIDERS_0222(RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0416]); 
+	if (RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415] >= 0x20) {
+		RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0417]++;
+		RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415] -= 0x20;
+	}
+	if (RAMPAGERAIDERS_0219(min, max)) { 
+		RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] = RAMPAGERAIDERS_0237(RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419], RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0416]); 
+	}
+	if (RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] < min || RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] > max) { 
+		return 0x0; 
+	}
+	return RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419];
+}
+function RAMPAGERAIDERS_0232(RAMPAGERAIDERS_0233) {
+	return get_pvar(RAMPAGERAIDERS_0233, 0x80000000, 0x7FFFFFFF, 0x0);
+}
+function RAMPAGERAIDERS_0234() {
+	RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0417] = SPVAR_1; 
+	RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415] = 0x0; 
+	RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] = 0x0;
+}
+function RAMPAGERAIDERS_0235(RAMPAGERAIDERS_0215, min, max) {
+	RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0416] = RAMPAGERAIDERS_0216(min, max);
+	RAMPAGERAIDERS_0215 = clamp(RAMPAGERAIDERS_0215, min, max);
+	if (RAMPAGERAIDERS_0219(min, max)) {
+		RAMPAGERAIDERS_0215 = RAMPAGERAIDERS_0228(RAMPAGERAIDERS_0215, RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0416]);
+	}
+	RAMPAGERAIDERS_0215 = RAMPAGERAIDERS_0215 & RAMPAGERAIDERS_0222(RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0416]); 
+	if (RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0416] >= 0x20 - RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415]) { 
+		RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] = RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] | (RAMPAGERAIDERS_0215 << RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415]);
+		set_pvar(RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0417], RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419]);
+		RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0417]++;
+		RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0416] -= (0x20 - RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415]);
+		RAMPAGERAIDERS_0215 = RAMPAGERAIDERS_0215 >> (0x20 - RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415]);
+		RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415] = 0x0;
+		RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] = 0x0;
+	}
+	RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] = RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] | (RAMPAGERAIDERS_0215 << RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415]);
+	RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415] += RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0416];
+	if (!RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0415]) {
+		RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419] = 0x0;
+	}
+	set_pvar(RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0417], RAMPAGERAIDERS_0506[RAMPAGERAIDERS_0419]);
+}
+function RAMPAGERAIDERS_0237(RAMPAGERAIDERS_0215, RAMPAGERAIDERS_0223) {
+	if (RAMPAGERAIDERS_0215 & RAMPAGERAIDERS_0224(RAMPAGERAIDERS_0223)) {
+		return 0x0 - (RAMPAGERAIDERS_0215 & RAMPAGERAIDERS_0226(RAMPAGERAIDERS_0223));
+	}
+	return RAMPAGERAIDERS_0215 & RAMPAGERAIDERS_0226(RAMPAGERAIDERS_0223);
+}
+function RAMPAGERAIDERS_0240() {
+    RAMPAGERAIDERS_0500[RAMPAGERAIDERS_0339] = !RAMPAGERAIDERS_0500[RAMPAGERAIDERS_0339];
+    set_remapper(XB1_VIEW, PS5_TOUCH);
+}
+function RAMPAGERAIDERS_0241() {
+	RAMPAGERAIDERS_0242(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348]); 
+	if(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] & RAMPAGERAIDERS_0414) {
+		switch(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348]) {
+			case RAMPAGERAIDERS_0354 {
+				RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0344] = RAMPAGERAIDERS_0381 + RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0380 + RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0369]] + (RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0369] * RAMPAGERAIDERS_0249);
+				break;
+			}
+			case RAMPAGERAIDERS_0355 {
+				RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0344] = RAMPAGERAIDERS_0382 + RAMPAGERAIDERS_0505[RAMPAGERAIDERS_0380 + RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0369]] + (RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0369] * RAMPAGERAIDERS_0249);
+				break;
+			}
+		}
+	} else if(RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] & RAMPAGERAIDERS_0250) {
+		RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0344] = RAMPAGERAIDERS_0841[RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0343]][0x1] + (RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348] * RAMPAGERAIDERS_0245) + RAMPAGERAIDERS_0503[RAMPAGERAIDERS_0369];
+	} else {
+		RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0344] = RAMPAGERAIDERS_0841[RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0343]][0x1] + RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0348];
+	}
+}
+function RAMPAGERAIDERS_0242(RAMPAGERAIDERS_0124) {
+	RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0349] = RAMPAGERAIDERS_0841[RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421]][0x0];
+	switch(RAMPAGERAIDERS_0507[RAMPAGERAIDERS_0421]) {
+		case RAMPAGERAIDERS_0426 {
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0345] = RAMPAGERAIDERS_0831[RAMPAGERAIDERS_0124][0x0];
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0346] = RAMPAGERAIDERS_0831[RAMPAGERAIDERS_0124][0x1];
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] = RAMPAGERAIDERS_0831[RAMPAGERAIDERS_0124][0x2];
+			break;
+		}
+		case RAMPAGERAIDERS_0427 {
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0345] = RAMPAGERAIDERS_0834[RAMPAGERAIDERS_0124][0x0];
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0346] = RAMPAGERAIDERS_0834[RAMPAGERAIDERS_0124][0x1];
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] = RAMPAGERAIDERS_0834[RAMPAGERAIDERS_0124][0x2];
+			break;
+		}
+		case RAMPAGERAIDERS_0428 {
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0345] = RAMPAGERAIDERS_0835[RAMPAGERAIDERS_0124][0x0];
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0346] = RAMPAGERAIDERS_0835[RAMPAGERAIDERS_0124][0x1];
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] = RAMPAGERAIDERS_0835[RAMPAGERAIDERS_0124][0x2];
+			break;
+		}
+		case RAMPAGERAIDERS_0429 {
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0345] = RAMPAGERAIDERS_0836[RAMPAGERAIDERS_0124][0x0];
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0346] = RAMPAGERAIDERS_0836[RAMPAGERAIDERS_0124][0x1];
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] = RAMPAGERAIDERS_0836[RAMPAGERAIDERS_0124][0x2];
+			break;
+		}
+		case RAMPAGERAIDERS_0430 {
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0345] = RAMPAGERAIDERS_0837[RAMPAGERAIDERS_0124][0x0];
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0346] = RAMPAGERAIDERS_0837[RAMPAGERAIDERS_0124][0x1];
+			RAMPAGERAIDERS_0501[RAMPAGERAIDERS_0347] = RAMPAGERAIDERS_0837[RAMPAGERAIDERS_0124][0x2];
+			break;
+		}
+	}
+}
+combo RAMPAGERAIDERS_00 {
+	set_val(XB1_RX, 0x0);
+	set_val(XB1_RY, 0x0);
+	set_val(XB1_RB, 0x64);
+	wait(0x28);
+}
+combo RAMPAGERAIDERS_01 {
+	set_val(XB1_RT, 0x64);
+	wait(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0309] >> 0x1);
+	set_val(XB1_RT, 0x0);
+	wait(RAMPAGERAIDERS_0494[RAMPAGERAIDERS_0309] >> 0x1);
+}
+combo RAMPAGERAIDERS_02 {
+	set_val(XB1_LS, 0x64);
+	wait(0x50);
+}
+combo RAMPAGERAIDERS_03 {
+	set_val(XB1_RX, 0x0);
+	set_val(XB1_RY, 0x0);
+	wait(0xC8);
+}
+combo RAMPAGERAIDERS_04 {
+	wait(0x7D0);
+	cls_oled(OLED_BLACK);
+}
+combo RAMPAGERAIDERS_05 {
+	set_val(XB1_B, 0x64);
+	wait(0x30);
+}
+combo RAMPAGERAIDERS_06 {
+	set_val(XB1_B, 0x64);
+	set_val(XB1_RT, 0x0);
+	wait(0x28);
+	set_val(XB1_B, 0x0);
+	set_val(XB1_RT, 0x0);
+	wait(0x28);
+	set_val(XB1_B, 0x64);
+	set_val(XB1_RT, 0x0);
+	wait(0x28);
+	set_val(XB1_B, 0x0);
+	set_val(XB1_RT, 0x0);
+	wait(0x28);
+	set_val(XB1_RT, 0x0);
+	wait(0x500);
+}
+combo RAMPAGERAIDERS_07 {
+	set_val(XB1_RIGHT, 0x64);
+	wait(0x48);
+	set_val(XB1_RIGHT, 0x0);
+	wait(0x48);
+}
+combo RAMPAGERAIDERS_08 {
+	wait(0xF0);
+	RAMPAGERAIDERS_0495[RAMPAGERAIDERS_0322] = TRUE;
+}
+const int16 RAMPAGERAIDERS_0861[] = {
+	0x148, 0x148, 0x147, 0x147, 0x147, 0x146, 0x146, 0x145, 0x144, 0x144, 0x143, 0x142, 0x141, 0x13F, 0x13E, 0x13D, 0x13B, 0x139,
+	0x138, 0x136, 0x134, 0x132, 0x130, 0x12E, 0x12B, 0x129, 0x127, 0x124, 0x121, 0x11F, 0x11C, 0x119, 0x116, 0x113, 0x110, 0x10C,
+	0x109, 0x106, 0x102, 0xFF, 0xFB, 0xF7, 0xF4, 0xF0, 0xEC, 0xE8, 0xE4, 0xDF, 0xDB, 0xD7, 0xD3, 0xCE, 0xCA, 0xC5,
+	0xC1, 0xBC, 0xB7, 0xB2, 0xAE, 0xA9, 0xA4, 0x9F, 0x9A, 0x95, 0x90, 0x8A, 0x85, 0x80, 0x7B, 0x75, 0x70, 0x6B,
+	0x65, 0x60, 0x5A, 0x55, 0x4F, 0x4A, 0x44, 0x3F, 0x39, 0x33, 0x2E, 0x28, 0x22, 0x1D, 0x17, 0x11, 0xB, 0x6,
+	0x0, -6, -11, -17, -23, -29, -34, -40, -46, -51, -57, -63, -68, -74, -79, -85, -90, -96,
+	-101, -107, -112, -117, -123, -128, -133, -138, -144, -149, -154, -159, -164, -169, -174, -178, -183, -188,
+	-193, -197, -202, -206, -211, -215, -219, -223, -228, -232, -236, -240, -244, -247, -251, -255, -258, -262,
+	-265, -268, -272, -275, -278, -281, -284, -287, -289, -292, -295, -297, -299, -302, -304, -306, -308, -310,
+	-312, -313, -315, -317, -318, -319, -321, -322, -323, -324, -324, -325, -326, -326, -327, -327, -327, -328,
+	-328, -328, -327, -327, -327, -326, -326, -325, -324, -324, -323, -322, -321, -319, -318, -317, -315, -313,
+	-312, -310, -308, -306, -304, -302, -299, -297, -295, -292, -289, -287, -284, -281, -278, -275, -272, -268,
+	-265, -262, -258, -255, -251, -247, -244, -240, -236, -232, -228, -223, -219, -215, -211, -206, -202, -197,
+	-193, -188, -183, -178, -174, -169, -164, -159, -154, -149, -144, -138, -133, -128, -123, -117, -112, -107,
+	-101, -96, -90, -85, -79, -74, -68, -63, -57, -51, -46, -40, -34, -29, -23, -17, -11, -6,
+	-0, 0x6, 0xB, 0x11, 0x17, 0x1D, 0x22, 0x28, 0x2E, 0x33, 0x39, 0x3F, 0x44, 0x4A, 0x4F, 0x55, 0x5A, 0x60,
+	0x65, 0x6B, 0x70, 0x75, 0x7B, 0x80, 0x85, 0x8A, 0x90, 0x95, 0x9A, 0x9F, 0xA4, 0xA9, 0xAE, 0xB2, 0xB7, 0xBC,
+	0xC1, 0xC5, 0xCA, 0xCE, 0xD3, 0xD7, 0xDB, 0xDF, 0xE4, 0xE8, 0xEC, 0xF0, 0xF4, 0xF7, 0xFB, 0xFF, 0x102, 0x106,
+	0x109, 0x10C, 0x110, 0x113, 0x116, 0x119, 0x11C, 0x11F, 0x121, 0x124, 0x127, 0x129, 0x12B, 0x12E, 0x130, 0x132, 0x134, 0x136,
+	0x138, 0x139, 0x13B, 0x13D, 0x13E, 0x13F, 0x141, 0x142, 0x143, 0x144, 0x144, 0x145, 0x146, 0x146, 0x147, 0x147, 0x147, 0x148
+}
+const int16 RAMPAGERAIDERS_0862[] = { 
+	0x0, 0x6, 0xB, 0x11, 0x17, 0x1D, 0x22, 0x28, 0x2E, 0x33, 0x39, 0x3F, 0x44, 0x4A, 0x4F, 0x55, 0x5A, 0x60,
+	0x65, 0x6B, 0x70, 0x75, 0x7B, 0x80, 0x85, 0x8A, 0x90, 0x95, 0x9A, 0x9F, 0xA4, 0xA9, 0xAE, 0xB2, 0xB7, 0xBC,
+	0xC1, 0xC5, 0xCA, 0xCE, 0xD3, 0xD7, 0xDB, 0xDF, 0xE4, 0xE8, 0xEC, 0xF0, 0xF4, 0xF7, 0xFB, 0xFF, 0x102, 0x106,
+	0x109, 0x10C, 0x110, 0x113, 0x116, 0x119, 0x11C, 0x11F, 0x121, 0x124, 0x127, 0x129, 0x12B, 0x12E, 0x130, 0x132, 0x134, 0x136,
+	0x138, 0x139, 0x13B, 0x13D, 0x13E, 0x13F, 0x141, 0x142, 0x143, 0x144, 0x144, 0x145, 0x146, 0x146, 0x147, 0x147, 0x147, 0x148,
+	0x148, 0x148, 0x147, 0x147, 0x147, 0x146, 0x146, 0x145, 0x144, 0x144, 0x143, 0x142, 0x141, 0x13F, 0x13E, 0x13D, 0x13B, 0x139,
+	0x138, 0x136, 0x134, 0x132, 0x130, 0x12E, 0x12B, 0x129, 0x127, 0x124, 0x121, 0x11F, 0x11C, 0x119, 0x116, 0x113, 0x110, 0x10C,
+	0x109, 0x106, 0x102, 0xFF, 0xFB, 0xF7, 0xF4, 0xF0, 0xEC, 0xE8, 0xE4, 0xDF, 0xDB, 0xD7, 0xD3, 0xCE, 0xCA, 0xC5,
+	0xC1, 0xBC, 0xB7, 0xB2, 0xAE, 0xA9, 0xA4, 0x9F, 0x9A, 0x95, 0x90, 0x8A, 0x85, 0x80, 0x7B, 0x75, 0x70, 0x6B,
+	0x65, 0x60, 0x5A, 0x55, 0x4F, 0x4A, 0x44, 0x3F, 0x39, 0x33, 0x2E, 0x28, 0x22, 0x1D, 0x17, 0x11, 0xB, 0x6,
+	0x0, -6, -11, -17, -23, -29, -34, -40, -46, -51, -57, -63, -68, -74, -79, -85, -90, -96,
+	-101, -107, -112, -117, -123, -128, -133, -138, -144, -149, -154, -159, -164, -169, -174, -178, -183, -188,
+	-193, -197, -202, -206, -211, -215, -219, -223, -228, -232, -236, -240, -244, -247, -251, -255, -258, -262,
+	-265, -268, -272, -275, -278, -281, -284, -287, -289, -292, -295, -297, -299, -302, -304, -306, -308, -310,
+	-312, -313, -315, -317, -318, -319, -321, -322, -323, -324, -324, -325, -326, -326, -327, -327, -327, -328,
+	-328, -328, -327, -327, -327, -326, -326, -325, -324, -324, -323, -322, -321, -319, -318, -317, -315, -313,
+	-312, -310, -308, -306, -304, -302, -299, -297, -295, -292, -289, -287, -284, -281, -278, -275, -272, -268,
+	-265, -262, -258, -255, -251, -247, -244, -240, -236, -232, -228, -223, -219, -215, -211, -206, -202, -197,
+	-193, -188, -183, -178, -174, -169, -164, -159, -154, -149, -144, -138, -133, -128, -123, -117, -112, -107,
+	-101, -96, -90, -85, -79, -74, -68, -63, -57, -51, -46, -40, -34, -29, -23, -17, -11, -6
+} תתתתתתתתתתתתתתתת
