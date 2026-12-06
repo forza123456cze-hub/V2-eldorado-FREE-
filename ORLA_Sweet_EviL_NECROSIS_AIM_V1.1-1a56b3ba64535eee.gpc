@@ -1,0 +1,2773 @@
+// =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+//  - The code below was created and distributed by the Orla Helper v3 bot
+//  - Everything below is 100% original work
+//  - This is part of the "Free" section of Orla
+//  - If you'd like to get the BEST scripts at the best price,
+//  - check out https://whop.com/checkout/plan_s2Kg7X4YsqUzR?d2c=true today! 
+// =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+//#################################################################################################
+//######################################### Sweet_EviL_14 #########################################
+//#################################################################################################
+//#     _________                      __    ___________     .__.____       ____   _____          #
+//#    /   _____/_  _  __ ____   _____/  |_  \_   _____/__  _|__|    |     /_   | /  |  |         #
+//#    \_____  \\ \/ \/ // __ \_/ __ \   __\  |    __)_\  \/ /  |    |      |   |/   |  |_        #
+//#    /        \\     /\  ___/\  ___/|  |    |        \\   /|  |    |___   |   /    ^   /        #
+//#   /_______  / \/\_/  \___  >\___  >__|   /_______  / \_/ |__|_______ \  |___\____   |         #
+//#           \/             \/     \/               \/                 \/           |__|         #
+//#                                            													  #
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+/*
+
+						Discord Link : https://discord.gg/cHEB7DCW3a 
+
+			This Cronus Zen script is the first script that uses floating point calculation, 
+			which I took the care to develop specifically for this occasion.
+
+			The library allows for floating-point mathematical operations, offering a calculation 
+			precision comparable to that of a PC. Zen did not have this advantage 
+			since it only supports integer calculation.
+			The library is available at the end of the script with a Doxygen description. 
+			It is freely available, but I ask that you credit my work.
+
+*/
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+
+/* 			Big thanks to SS_Nikolai for helping and all beta tester		*/
+
+/* 
+			It's important to note that the NECROSIS script has not been fully tested
+			and therefore we cannot guarantee that it will work as intended
+			While we have designed the script to enhance your aiming abilities through the use 
+			of advanced AI algorithms
+			it is still possible that some errors or unexpected behavior may occur
+			As such, we cannot provide any warranty or guarantee for the effectiveness or accuracy 
+			of the NECROSIS script
+			We advise that you use it at your own risk, and with the understanding that its 
+			performance may not meet your expectations.
+
+			NECROSIS is the ultimate prescription for precision shooting
+			Just like a powerful drug that enhances your performance
+			NECROSIS's AI-powered script will take your aim and accuracy to new heights. 
+			With advanced predictive algorithms and intelligent targeting 
+			NECROSIS helps you shoot like a pro, whether you're playing games or competing in 
+			tournaments
+			Experience the power of NECROSIS and take your shooting skills to the next level
+			Try it now and see the results for yourself!
+*/
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+// don't change
+
+define ON 						= 1;
+define OFF						= 0;
+define INCREASE_PRECISION		= 0xFF;		// DON'T CHANGE
+define INCREASE_SCANNING		= 0xEE;		// DON'T CHANGE
+define FAST                     = 0xAB;
+define SLOW                     = 0xAC;
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+//--VM Speed
+		/*
+			 0 = Default 10ms
+			-2 = 8ms (Good For Xbox One) 
+			-6 = 4ms (Good For PS4/PS5) 
+			-8 = 2ms (Good For Xbox Series X/S) 
+			-9 = 1ms (Good For PC Users)
+		*/
+
+define VM_SPEED					= 0 ;	 
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+																																																																																																		/*
+//--------------Button Layouts----------------------Stick Layouts------------------------\\
+	 			0  = Default						0 = Default
+	 			1  = Tactical						1 = South Paw
+	 			2  = Lefty							2 = Legacy
+	 			3  = N0M4D/CHARLIE					3 = Legacy South Paw
+	 			4  = N0M4D/CHARLIE Tactical
+	 			5  = N0M4D/CHARLIE LEFTY
+	 			6  = Bumper Jumper
+	 			7  = Bumper Jumper Tactical
+	 			8  = One-Hand Gunslinger
+	 			9  = Stick & Move
+				10 = Brawler
+				11 = Beasty
+				12 = Bumper Ping
+				13 = Bumper Ping Tactical
+				14 = Default Swapped
+				15 = Tactical Swapped
+				16 = Lefty Swapped
+				17 = Nomad/Charlie Swapped
+				18 = Nomad/Charlie Tactical Swapped
+				19 = Nomad/Charlie Lefty Swapped
+				20 = Bumper Jumper Swapped
+				21 = Bumper Jumper Tactical Swapped
+				22 = One-Hand Gun Slinger Swapped
+				23 = Stick & Move Swapped
+				24 = Brawler Swapped
+				25 = Beasty Swapped
+				26 = Bumper Ping Swapped
+				27 = Bumper Ping Tactical Swapped																																																																																																																																																																																																																					*/
+
+//--BUTTON LAYOUT ---> Customize To Your LAYOUT <---
+define LAYOUT					= 1;		// Choose The Number From Below That Corresponds To Your LAYOUT
+define STICKS					= 0;	 	// Choose The Number From Below That Corresponds To Your Stick LAYOUT
+define PING_BTN					= PS4_UP;	// Depending On The Game You're Playing This Button Will Vary
+int INVERTED_USER				= 1;	 	// Make 2 If you play Inverted				
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+define RIGHT_STICK_DEADZONE 	= 20;
+define LEFT_STICK_DEADZONE 		= 20;
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+/* 
+										Aim Interpollation 
+
+			the interpolation function takes an input value, a sensitivity value, and an curve factor, 
+			and returnsan interpolated value that gradually increases as it approaches the sensitivity 
+			value. 
+			This function is used to modify the joystick response based on the input values x and y.
+
+			The curve factor determines the shape of the interpolation curve which results in a 
+			parabolic interpolation curve (when curve factor is > 1.0)that increases rapidly as it 
+			approaches the sensitivity value.
+
+			You can adjust the exponent to modify the shape of the interpolation curve and the joystick
+			response based on your needs. For example, a higher exponent value will result in a more 
+			explosive response, while a lower value will result in a more gradual response.	
+			
+			I recommend to use linear response curve in the game
+			Reduce your in game sensitivity by the half. this will ead also to increase aim assist
+			Tweak your sensitivity using cure and sensitivity
+
+*/
+
+int USE_AIM_INTERPOLLATION 			= ON;		// if enable Aim prediction will be automatticly disabled 
+
+int RIGHT_STICK_CURVE_INT 			= 3;		// if > 1 you will get more control 
+int RIGHT_STICK_CURVE_FRAC 			= 500; 		// for fine tuning range 0 - 999
+int RIGHT_STICK_SENSITIVITY 		= 105;		// if less than 100 you will reduce your sensitivity 
+
+int LEFT_STICK_CURVE_INT 			= 0;  		// if 0 you get acceeration 
+int LEFT_STICK_CURVE_FRAC 			= 700;		// range 0 -99
+int LEFT_STICK_SENSITIVITY 			= 125;   	// increase 125% sensitivity
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+/*
+											Aim Prediction
+
+			AIM_PREDICTION is the Kalman coefficient used for predicting joystick movement. 
+			A low value of AIM_PREDICTION will make the prediction track the actual joystick position 
+			more  closely, but this is not always the desired outcome. In practice, AIM_PREDICTION acts
+			as a smoothing coefficient,  which can filter out sudden, jerky movements and keep the 
+			joystick movement more consistent and coherent. 
+			This can help to make the joystick control feel more natural and less prone to jitter or 
+			other unintended movements. A large value makes movement unpredictable and undesirable. The 
+			optimal value of AIM_PREDICTION will  depend on a number of factors, including the specific
+			game or application being used, the user's  personal preferences, and the type of joystick 
+			being used. In general, finding the right value for AIM_PREDICTION requires some trial and 
+			error experimentation to determine the best balance between precision and smoothing. 
+
+
+			AIM_PREDICTION is set too high, the filter will be more sensitive to measurement noise and 
+			may underestimate the uncertainty in the measurement. 
+			This can result in a noisy estimate of the state and a slower convergence to the true state
+			of the system. 
+*/
+ 
+// if aim interpollation is on, this parameter will be ignored and aim predition is disabled
+define AIM_PREDICTION = 100; 	// range 0 - 1000 
+
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+/*
+												Steady Aim
+
+			Steady aim is a feature that allows the joystick movement to be quantified and digitized, 
+			leading to improved control and precision. For example, if your hand shakes or if the 
+			horizontal movement is not perfect,steady aim can help correct these issues and make the 
+			movement smoother. 
+			The steady aim coefficient can be thought of as a new scale or increment for your joystick, 
+			determining the level of precision achieved with each movement.
+
+			However, it's important to note that setting the steady aim coefficient too high can 
+			actually reduce precision. This is because it will make the joystick movement too 
+			sensitive, 
+			resulting in movements that are too small or too large for the intended action. 
+			Therefore, finding the optimal steady aim coefficient is crucial for achieving the best 
+			control and precision possible
+*/
+
+int USE_STEADY_AIM				= ON;
+ 
+int STEADY_AIM_RESOLUTION		= 2; 
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+/*
+			Rumble assist is a technique that utilizes the vibration of the controller and translates 
+			it into 
+			a circular movement to improve aiming assistance.
+			There are two types of Rumble assist techniques:
+
+			- INCREASE_PRECISION: In this technique, when the controller vibrates, the radius of 
+			rotation is reduced proportionally to the intensity of the vibration. Typically, the 
+			vibration is activated when you fire and are already within the aim assist bubble. 
+			Therefore, if the radius of rotation is reduced, the precision of movement is improved, 
+			but tracking may be affected.
+
+			- INCREASE_SCANNING: This technique is the opposite of INCREASE_PRECISION. When you fire, 
+			the radius of rotation increases proportionally to the vibration, which increases the 
+			scanning radius and improves tracking. However, this can result in a slight loss of 
+			precision.
+
+			Both techniques use the controller's vibration to enhance aiming assistance, but they 
+			prioritize different aspects of joystick control. Ultimately, the optimal technique will 
+			depend on individual preferences and the specific requirements of the game or application 
+			being used.
+
+			Don't forget to enable Rumble in the game
+
+*/
+
+// to disable = OFF, if equal to ON enable Rumble in the game and devide your raduis by 2
+int USE_RUMBLE_ASSIST  			= ON;	
+
+// chose INCREASE_PRECISION or INCREASE_SCANNING
+int RUMBLE_ASSIST_TYPE  		= INCREASE_PRECISION;	
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+/*
+			The script offers different types of aim assist, each with its own specificities and use 
+			cases. 
+			I recommend testing them all and choosing the configuration that suits your gameplay.
+*/
+
+//Aim asssit variable: 
+// dont change
+
+define REGULAR					= 0xF1;
+define ENHANCE_X_TRACKING		= 0xF2;
+define ENHANCE_Y_TRACKING		= 0xF3;	
+define DYNAMIC_LINEAR_TRACKING	= 0xF4;		
+define SPIRAL_TRACKING			= 0xF5;		
+define DYNAMIC_OVAL_TRACKING	= 0xF6;			
+
+
+// chose a type
+int AIM_ASSIST_TYPE				= ENHANCE_X_TRACKING;
+
+/*
+			ENHANCE_SCALE_FACTOR is only  ENHANCE_X_TRACKING ENHANCE_Y_TRACKING DYNAMIC_LINEAR_TRACKING
+			range 0.200 ... 4.000 don't use 1.000 else you will get REGULAR aim assist type
+*/
+int ENHANCE_SCALE_FACTOR_INT	= 2.500;
+int ENHANCE_SCALE_FACTOR_FRAC	= 500;
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+/*
+											Radius
+
+			Increasing the radius of a joystick can increase the amplitude of movement, making it more 
+			difficult to control and aim accurately. Additionally, increasing the radius may make it 
+			more difficult to intercept an aim bubble or target. On the other hand, decreasing the 
+			radius of a joystick may result in smoother movements, but may also reduce the ability to 
+			track a moving target. 
+			Therefore, it is important to find a balance and choose an intermediate joystick radius 
+			that allows for precise and controlled movements while still enabling effective targeting. 
+			Ultimately, the optimal joystick size and sensitivity will depend on individual preferences 
+			and the specific requirements of the game or application being used.
+*/
+
+define RADIUS_INT				= 7;
+define RADIUS_FRAC				= 0;
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+/*
+											Angle/Speed
+
+			Increasing the angle of the joystick can decrease the speed of rotation, which in turn 
+			reduces the scanning speed. Conversely, decreasing the angle of the joystick can increase
+			the rotation speed and improve scanning speed. However, it's worth noting that a very large
+			angle can limit the scanning capacity of the aim bubble and negatively impact aim assist,
+			while a very small angle can result in very rapid movement that is not as fluid, but can 
+			improve the detection of the aim assist bubble and make aiming feel more "sticky." Therefore, 
+			finding the right angle for the joystick depends on individual preferences and the specific 
+			requirements of the game or application being used.
+*/
+
+define ANGLE 					= 5;
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+/*
+											Tracking
+
+			Active tracking allows the joystick to rotate in one direction based on the chosen value, 
+			and then reverses the direction of rotation, which can increase the ability to follow a 
+			target once inside the aim assist bubble. A low value can make the movement less fluid 
+			but can improve tracking, while a high value can make the movement more fluid but can reduce
+			tracking. Therefore, finding the optimal value for active tracking requires finding a 
+			balance between smooth movement and  effective tracking to achieve the best overall 
+			performance.
+*/
+
+define ACTIVE_TRACKING 			= 25;
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+/*
+											Scanning
+
+			The active scanning technique allows for dynamic modification of the drawing speed of 
+			a shape. 
+			It facilitates the interception of the aim assist bubble. In aggressive scanning, the 
+			transition of the drawing speed when reaching the maximum speed goes directly to the 
+			minimum speed. However, smooth scanning allows for a progressive evolution like a spiral.
+*/
+
+define AGRESSIVE_SCANNING		= 0x33;
+define SMOOTH_SCANNING			= 0x44;
+
+int USE_ACTIVE_SCANNING			= ON;
+int ACTIVE_SCANNING_REFESH_RATE	= 10;
+int MAX_ACTIVE_SCANNING_SPEED	= 45;
+
+int ACTIVE_SCANNING_TYPE		= SMOOTH_SCANNING; // SMOOTH_SCANNING
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+int HEADSHOT_FACTOR_INT			= 2; 
+int HEADSHOT_FACTOR_FRAC		= 0;
+int HEADSHOT_HUNTER 			= 1;		// to disable headshot hunter use 0 as value
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+/*
+			AimModulation is a technique inspired by radio communication and wave transmission. 
+			It involves taking the coordinates of the joystick's X and Y axes and applying a sinusoidal
+			wave as a carrier wave. The goal is to enable a wide scan to detect a target and enter the
+			aim assist bubble.
+
+			This technique incorporates an adaptive algorithm that automatically adjusts the modulation
+			speed based on the position of the joystick.
+
+			AimModulation corresponds to the maximum value that will be added to the joystick movement. 
+			A highvalue induces imprecise control, so it is recommended to use a value lower than 10.
+
+			INCREASE_PRECISION allows for a significant scanning speed when the joystick is in its 
+			initial, released position, and this modulation speed decreases as the joystick moves.
+
+			On the other hand, INCREASE_TRACKING works in the opposite way.
+*/
+
+define MIXED_MODULATION			= 0xF1;
+define VERTICAL_MODULATION		= 0xF2;	
+define HORIZONTAL_MODULATION	= 0xF3;			
+
+int USE_AIM_MODULATION			= ON; 
+int AIM_MODULATION_TYPE  		= INCREASE_PRECISION; // chose INCREASE_PRECISION or INCREASE_SCANNING
+int AIM_MODULATION_SPEED        = FAST; // FAST or SLOW
+int AIM_MODULATION_FACTOR		= 6;
+int AIM_MODULATION				= HORIZONTAL_MODULATION;
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+/*
+			Strafe speed represents the speed at which you perform strafing movements. A low value 
+			means faster movement, and vice versa. Strafe width represents the amplitude of movement.
+
+			Strafe dodge represents the number of cycles of movement to perform in one direction of 
+			rotation before switching to the opposite direction.
+
+			Rumble strafe is a technique that can adjust the amplitude of strafing movement based on 
+			the vibration of the controller, just like Rumble assist for aiming. There are two types: 
+			NCREASE PRECISION and INCREASE SCANNING. INCREASE PRECISION reduces the amplitude of 
+			strafing when you fire, while INCREASE SCANNING does the opposite.
+
+			Each type of Rumble strafe can be useful in different situations. For aggressive players.
+			INCREASE SCANNING may be more beneficial, while for snipers, INCREASE PRECISION may be a 
+			better option. Ultimately, the optimal settings for strafe speed, strafe width, strafe dodge, 
+			and Rumble 
+			strafe will depend on the specific game being played and the player's personal preferences 
+			and playstyle.
+*/
+
+// STRAFE
+int USE_STRAFE					= OFF; 		// should be on to enable all strafe feature
+int USE_RUMBLE_STRAFE  			= OFF;		// to disable = OFF, if equal to ON enable Rumble in the game 
+int RUMBLE_STRAFE_TYPE  		= INCREASE_PRECISION;// chose INCREASE_PRECISION or INCREASE_SCANNING
+
+//Aim asssit variable: 
+define STRAFE_WIDTH_INT 		= 7; 
+define STRAFE_WIDTH_FRAC 		= 3; 
+define STRAFE_SPEED 			= 1;
+define STRAFE_DODGE 			= 2;
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+//Anti Recoil Type
+
+define RumbleAR 				= 0xA1;
+define DynamicAR 				= 0xA2; 
+define AdvancedDynamicAR 		= 0xA3;
+define LegacyAR					= 0xA4;
+/*
+		Choose between 
+			RumbleAR 
+			DynamicAR
+			AdvancedDynamicAR
+			LegacyAR
+		and make sure you type it exactly like I did when choosing
+*/
+
+int ANTI_RECOIL_TYPE			= DynamicAR; 
+
+//Rumble ar (enable vivration in the game)
+int AR_STRENGTH					= 20; // Dynamic or Rumble AR Vertical Value
+int HORIZONTAL_AR_FACTOR		= 4;
+
+//DYNAMIC AR 
+int VERTICAL_RECOIL 			= 29;
+int CONSISTANT_VERTICAL_RECOIL	= 18;
+int VERTICAL_RECOIL_TIMEOUT 	= 500;  // TIME IN MS SO 500 = 0.5S 
+
+int HORIZONTAL_RECOIL 			= 0;
+int CONSISTANT_HORIZONTAL_RECOIL= 0;
+int HORIZONTAL_RECOIL_TIMEOUT	= 0;
+
+
+//Advanced DYNAMIC AR 
+
+/*
+			To get your weapon AR patern. Don't use and AR script. Stand at a distance in front of 
+			a wall and fire a full magazine.
+
+			Here is an example of a three layer recoil preset. This could be useful for weapons that
+			have more than one vertex along the shot pattern. It's basically three recoil values that
+			get appliedat different times while shooting through a single magazine/clip. See the
+			multi-recoil concept slide below. I hope you find this useful.
+
+			Initial AR patern that end at T1
+			Second AR patern that start at T1 and end at T2
+			Final AR patern that start at T2
+
+			T1 will represent INITIAL_TIMER in the script
+			T2 will represent SECONDARY_TIMER in the script
+
+									Vertical Axis
+						
+						░░░░░░░░░░░░░░░░░░│░░░░░░░░░░░░░░░░░░░░░
+						░░░░░░░░░░░░░░░░░░│░░░░░░░░░░░░░░░░░░░░░
+						░░░░Reload time░░░│░░░░░░░░░░░░░░░░░░░░░
+						░░░░░░░░▀█░░░░░░░░│░░░░░┌───┐░░░░░░┌┐░░░
+						░░░░░░░░░░█▄░░░░░░│░░░░░│┌──┘░░░░░░││░░░
+						░░░░░░░░░░░░█░░░░░│░░░░░│└──┬┬─┐┌──┤│░░░
+						░░░░░░░░░░░░░█▄░░░│░░░░░│┌──┼┤┌┐┤┌┐││░░░
+						░░░░░░░░░░░░░░░█▄░│░░░░░││░░│││││┌┐│└┐░░	Final AR
+						────┬───┐░░░░░░░░▀█▄░░░░└┘░░└┴┘└┴┘└┴─┘░░
+						┌┐┌┐│┌─┐│░░░░░░░░░│░▀▀▄░░░░░░░░░░░░░░░░░
+						┘││└┴┘┌┘│░░░░░░░░░│░░░░░▀█▄░░░░░░░░░░░░░
+						░││░┌─┘┌┘══════════════════█═════════░░░
+						░││░││└─┐░░░░░░░░░│░░░░░░▄▀░░░░░░░░░░░░░
+						░└┘░└───┘░░░░░░░░░│░░░░▄█░░░░░░░░░░░░░░░
+						░░░░░░░░░░░░░░░░░░│░░▄█░░░░░░░░░░░░░░░░░
+						░░░░░░░░░░░░░░░░░░│░█░░░░░░░░░░░░░░░░░░░
+						░░░░░░░░░░░░░░░░░░│█┌───┐░░░░░░░░░░░░░┌┐
+						░░░░░░░░░░░░░░░░░█▀░│┌─┐│░░░░░░░░░░░░░││
+						░░░░░░░░░░░░░░░░█░│░│└──┬──┬──┬──┬─┐┌─┘│	Secondary AR
+						┌────┐┌┐░░░░░▄█░░░│░└──┐││─┤┌─┤┌┐│┌┐┤┌┐│
+						│┌┐┌┐├┘│░░░▄▀░░░░░│░│└─┘││─┤└─┤└┘││││└┘│
+						└┘││└┴┐│░░█░░░░░░░│░└───┴──┴──┴──┴┘└┴──┘
+						░░││══││▐█═════════════════════════░░░░░
+						░░││░┌┘└┐▀█▄░░░░░░│░░░░░░░░░░░░░░░░░░░░░
+						░░└┘░└──┘░░░█░░░░░│░░░┌──┐░░░░┌┐░░░░┌┐░░
+						░░░░░░░░░░░░░█▄░░░│░░░└┤├┘░░░┌┘└┐░░░││░░
+						░░░░░░░░░░░░░░░█▄░│░░░░││┌─┐┌┼┐┌┼┬──┤│░░
+						░░░░░░░░░░░░░░░░░█│░░░░│││┌┐┼┤││├┤┌┐││░░
+						░░░░░░░░░░░░░░░░░░▌░░░┌┤├┤│││││└┤│┌┐│└┐░	Initial AR
+						░First shoot░░░░░░░░░░└──┴┘└┴┘└─┴┴┘└┴─┘░
+						░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+			Initial Recoil 
+				In this phase the recoil force and direction are consistent after you begin to shoot. To get 
+				the actual values of a pattern like this you would need to go through some trial and error, 
+				but it is obvious to see that it is pulling left and that it changes direction around 180ms. 
+				Therefore you would need to apply some arbitrary Vertical Recoil and a Horizontal Positive 
+				value to counter the Negative Force, followed by a secondary timeout of about 180ms. 
+				
+			Secondary Recoil 
+				In this second phase it is obvious that the pattern has changed direction so we would 
+				definitely need to apply some Horizontal Negative value since it has a positive value that 
+				is pulling the weapon to the right. However, it is not obvious that we have a change in 
+				vertical recoil because the pattern travels about the same distance in about the same time. 
+				I would most likely leave the vertical value the same in this case. 
+				
+			Final Recoil 
+				In the final phase we see that the vector has changed and the weapon is pulling left again, 
+				but it takes a little more time and the distance of this phase is longer. Therefore I might 
+				increase the values to account for this increase in force over time. 
+				
+			Thanks for user101 T2	
+
+*/
+
+define MinARecoilFactor 			= 20 ;
+
+int INITIAL_VERICAL_AR  			= 18  ;   // Initialize Vertical Recoil Value
+int INITIAL_VERICAL_AR_TIMER 		= 180;    // Initialize Secondary Recoil Timer
+int SECONDARY_VERICAL_AR     		= 22;     // Initialize Secondary Recoil Value
+int SECONDARY_VERICAL_AR_TIMER 		= 800;    // Initialize Final Recoil Timer
+int FINAL_VERICAL_AR   				= 25;     // Initialize Final Recoil Value
+ 
+int INITIAL_HOROZONTAL_AR  			= 6  ;   // Initialize Vertical Recoil Value
+int INITIAL_HOROZONTAL_AR_TIMER  	= 180;    // Initialize Secondary Recoil Timer
+int SECONDARY_HOROZONTAL_AR  		= -6;      // Initialize Secondary Recoil Value
+int SECONDARY_HOROZONTAL_AR_TIMER 	= 800;     // Initialize Final Recoil Timer
+int FINAL_HOROZONTAL_AR  			= 8;      // Initialize Final Recoil Value
+
+
+// Legacy AR
+
+int LEGACY_V_AR_STRENGTH			= 16;		
+int LEGACY_H_AR_STRENGTH			= 0;		
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+//Rumble Block Toggle - KEEP IN-GAME RUMBLE ENABLED TO HAVE RUMBLE BASED MODS WORK!
+define RUBLE_BLOCK_TOGGLE		= TRUE;
+
+//Hair Triggers
+define HAIR_TRIGGERS_TOGGLE		= TRUE;
+
+//Rapid Fire - Ads + Right On DPAD To Toggle In Game
+int RAPID_FIRE_TOGGLE			= FALSE;
+
+//Auto Ping Mode
+define AUTO_PING_MODE			= 2; // 0 = Disabled, 1 = Ads, 2 = Fire, 3 = Ads + Fire, 4 = Ads + Tactical
+int    AUTO_PING_DELAY			= 3000;
+
+//Auto Sprint
+int AutoSprintToggle			= FALSE;
+int AutoSprintReloadDelay		=  1800; // When you tap the reload button it will cancel the Auto Sprint mod for a set amount of time.
+										 // For example I have it set to 1800 which equates to 1.8seconds
+//Bunny Hop
+int BunnyHopToggle				= FALSE;
+
+
+// KILL SWITCH 
+// Hold L2/RT and Tap L3/LS and it'll toggle the kill switch
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+init  {			
+	vm_tctrl(VM_SPEED);
+
+	cls_oled(0);
+
+	ControllerConfiguration(LAYOUT, STICKS);
+
+	if(INVERTED_USER == 2)
+		Inverted = inv(1);
+	else
+		Inverted = 1;
+
+	ActiveTracking					= (((360 + ANGLE)/ANGLE) + 1) * ACTIVE_TRACKING;
+	ActiveStrafing					= (((360 + STRAFE_SPEED)/STRAFE_SPEED) + 1) * STRAFE_DODGE;	
+	AimAssistRadius					= fix16_from_float(RADIUS_INT, RADIUS_FRAC);
+	StrafeAssist					= fix16_from_float(STRAFE_WIDTH_INT, STRAFE_WIDTH_FRAC);
+	KalmanRX						= fix16_from_float(0,AIM_PREDICTION);
+	KalmanRY						= KalmanRX;	
+	KalmanQX						= fix16_from_float(0,200);
+	KalmanQY						= KalmanQX;	
+	HoriARFactor					= fix16_from_int(HORIZONTAL_AR_FACTOR);
+	MaxRumbleARStrength				= fix16_from_int(AR_STRENGTH);
+	LegacyVARStrength				= fix16_from_int(LEGACY_V_AR_STRENGTH * Inverted);
+	LegacyHARStrength				= fix16_from_int(LEGACY_H_AR_STRENGTH);
+	Fix16Two						= fix16_from_int(2);
+	Fix16MinJoystick				= fix16_from_int(inv(100));
+	Fix16MaxJoystick				= fix16_from_int(100);
+	VerticalRecoil					= fix16_from_int(VERTICAL_RECOIL);
+	ConsistentVerticalRecoil		= fix16_from_int(CONSISTANT_VERTICAL_RECOIL);
+	HorizontalRecoil				= fix16_from_int(HORIZONTAL_RECOIL);
+	ConsistentHorizontalRecoil		= fix16_from_int(CONSISTANT_HORIZONTAL_RECOIL);	
+	VerticalARToApply				= INITIAL_VERICAL_AR;
+	HorizontalARToApply				= INITIAL_HOROZONTAL_AR;
+	AIM_MODULATION_FACTOR			= fix16_from_int(AIM_MODULATION_FACTOR); 
+	FIX16_HALF						= fix16_from_float(0, 500);
+	Rmax 							= fix16_smul(AimAssistRadius, Fix16Two);
+    Rmin 							= fix16_sdiv(AimAssistRadius,Fix16Two);
+    radius 							= Rmin;
+    ENHANCE_SCALE_FACTOR			= fix16_from_float(ENHANCE_SCALE_FACTOR_INT, ENHANCE_SCALE_FACTOR_FRAC);
+    HEADSHOT_FACTOR					= fix16_from_float(HEADSHOT_FACTOR_INT, HEADSHOT_FACTOR_FRAC);
+
+	switch(AIM_MODULATION_SPEED)
+	{
+		case FAST
+		{
+		    ModulationBase		= 11;
+		    ModulationFactor	= 10;
+		break;
+		}
+
+		case SLOW
+		{
+	    	ModulationBase		=  6;
+		    ModulationFactor	= 20;
+		break;
+		}
+	}
+
+	LEFT_STICK_CURVE				= fix16_from_float(LEFT_STICK_CURVE_INT, LEFT_STICK_CURVE_FRAC);
+	LEFT_STICK_SENSITIVITY			= fix16_from_int(RIGHT_STICK_SENSITIVITY);	
+    RIGHT_STICK_CURVE				= fix16_from_float(RIGHT_STICK_CURVE_INT, RIGHT_STICK_CURVE_FRAC);
+    RIGHT_STICK_SENSITIVITY			= fix16_from_int(RIGHT_STICK_SENSITIVITY);
+	counter 						= 0;
+}
+
+main {
+	if(counter <= 100)
+	{
+		colourled(Red);
+		print(center_x(get_loading(0),OLED_FONT_SMALL) - 25,center_y(OLED_FONT_SMALL) - 18,0,1,LOADING[0]);
+		print(center_x(get_loading(1),OLED_FONT_SMALL) - 40,center_y(OLED_FONT_SMALL) ,0,1,LOADING[1]);
+		print_progress_bar(counter, 100);
+
+		block_btn();
+
+    	right_stick_curve[counter] = Sweet_EviL_Interpolate(fix16_from_int(counter), RIGHT_STICK_SENSITIVITY, RIGHT_STICK_CURVE);
+    	left_stick_curve[counter]  = fix16_into_int(Sweet_EviL_Interpolate(fix16_from_int(counter), LEFT_STICK_SENSITIVITY, LEFT_STICK_CURVE));
+
+		counter++;
+
+		if(counter > 99)
+		{
+			image_oled(0, 0, TRUE, TRUE, NECROSIS[0]);
+		}
+	}
+	else
+	{
+		colourled(Light_Blue);
+
+		if(RUBLE_BLOCK_TOGGLE)
+			block_rumble();
+
+		if(get_ival(PS4_R2) > 10)
+			set_val(PS4_R2, 100);
+
+		if(get_ival(PS4_L2) > 10)
+			set_val(PS4_L2, 100);
+
+	if(get_val(PS4_L2))
+	{
+		if(event_press(PS4_L3))
+		{
+			KillSwitch = !KillSwitch;
+			combo_run(cVibrate);
+			LEDBlink(KillSwitch);
+		}
+			block(PS4_L3, get_ptime(PS4_L2) + 50);
+	}
+
+		if(!KillSwitch)
+		{
+
+			ls_X = get_ival(LX_AXIS);
+			ls_Y = get_ival(LY_AXIS);
+
+			Magnitude = isqrt(pow(ls_X, 2) + pow(ls_Y, 2));
+
+			if(Magnitude < LEFT_STICK_DEADZONE)
+			{
+				ls_X = 0;
+				ls_Y = 0;
+			}
+			else
+			{
+				if(USE_STEADY_AIM == 1)
+				{
+					ls_X = Sweet_EviL_Steady_Aim(ls_X, STEADY_AIM_RESOLUTION);
+					ls_Y = Sweet_EviL_Steady_Aim(ls_Y, STEADY_AIM_RESOLUTION);
+				}		
+				
+				if(USE_AIM_INTERPOLLATION)
+				{		
+					curve_sign = 0;
+
+					if(ls_X < 0)
+						curve_sign = 1;
+						ls_X = left_stick_curve[abs(ls_X)]	
+						set_val(TRACE_1, ls_X);
+
+					if(curve_sign)
+						ls_X = inv(ls_X);
+						curve_sign = 0;
+
+					if(ls_Y < 0)
+						curve_sign = 1;
+						ls_Y = left_stick_curve[abs(ls_Y)]
+
+					if(curve_sign)
+						ls_Y = inv(ls_Y);			
+				}
+			}
+
+			X = get_ival(RX_AXIS);
+			Y = get_ival(RY_AXIS);
+			
+			if(USE_STEADY_AIM == 1)
+			{
+				X = Sweet_EviL_Steady_Aim(X, STEADY_AIM_RESOLUTION);
+				Y = Sweet_EviL_Steady_Aim(Y, STEADY_AIM_RESOLUTION);		    
+			}
+			
+			Magnitude = isqrt(pow(X, 2) + pow(Y, 2));
+
+			if(Magnitude < RIGHT_STICK_DEADZONE)
+			{
+				X = 0;
+				Y = 0;
+				
+				X_Aim = 0;
+				Y_Aim = 0;
+			}
+			else
+			{
+				if(USE_AIM_INTERPOLLATION)
+				{
+					curve_sign = 0;
+
+					if(X < 0)
+						curve_sign = 1;
+						X = right_stick_curve[abs(X)]	
+
+					if(curve_sign)
+						X = inv(X);
+						curve_sign = 0;
+
+					if(Y < 0)
+						curve_sign = 1;
+						Y = right_stick_curve[abs(Y)]
+
+					if(curve_sign)
+						Y = inv(Y);
+						curve_sign = 0;
+						
+					X_Aim = X;
+					Y_Aim = Y;
+					
+				}
+				else
+				{
+					if(USE_STEADY_AIM == 1)
+					{
+						X = Sweet_EviL_Steady_Aim(X, STEADY_AIM_RESOLUTION);
+						Y = Sweet_EviL_Steady_Aim(Y, STEADY_AIM_RESOLUTION);
+					}
+					
+					X = fix16_from_int(X);
+					Y = fix16_from_int(Y);
+					
+					Sweet_EviL_Movement_Predict(LX, LY);
+					
+					X_Aim = X_Pred_Position;
+					Y_Aim = Y_Pred_Position; 
+					
+					LX = X;
+					LY = Y;			
+				}
+			}
+
+			if(get_val(ADS_BTN) > 50 || get_val(FIRE_BTN) > 50 || combo_running(cRapidFire))
+			{				
+				Sweet_EviL_Aim_Assist();
+
+				X_Aim = clamp(fix16_sadd(X_Aim, X_Aim_Assist), Fix16MinJoystick, Fix16MaxJoystick);
+				Y_Aim = clamp(fix16_sadd(Y_Aim, Y_Aim_Assist), Fix16MinJoystick, Fix16MaxJoystick);
+
+				if(USE_AIM_MODULATION)
+				{
+					Sweet_EviL_Aim_Modulation(fix16_into_int(X_Aim), fix16_into_int(Y_Aim));
+
+					X_Aim = clamp(fix16_sadd(X_Aim, RX_Carrier), Fix16MinJoystick, Fix16MaxJoystick);
+					Y_Aim = clamp(fix16_sadd(Y_Aim, RY_Carrier), Fix16MinJoystick, Fix16MaxJoystick);
+				}
+				else
+				{
+					RX_Carrier			= 0;
+					RY_Carrier			= 0;
+					Modulation_Angle	= 0;
+				}
+
+				antiRecoilY = 0;
+				antiRecoilX = 0;
+
+				if((combo_running(cRapidFire) || get_val(FIRE_BTN) > 50))
+				{
+					switch(ANTI_RECOIL_TYPE)
+					{
+						case RumbleAR
+						{
+							antiRecoilY = RumbleEviLAntiRecoil();
+
+							if(HORIZONTAL_AR_FACTOR)
+							{
+								antiRecoilX = fix16_sdiv(antiRecoilY, HoriARFactor);
+							}
+						break;
+						}
+
+						case DynamicAR
+						{
+							antiRecoilY = DynamicEviLAntiRecoil(VerticalRecoil	, ConsistentVerticalRecoil	, VERTICAL_RECOIL_TIMEOUT);
+							antiRecoilX = DynamicEviLAntiRecoil(HorizontalRecoil, ConsistentHorizontalRecoil, HORIZONTAL_RECOIL_TIMEOUT);
+						break;
+						}
+
+						case AdvancedDynamicAR
+						{
+							antiRecoilY = fix16_from_int(AdvancedDynamicRecoil(VerticalARToApply)); 
+							antiRecoilX = fix16_from_int(AdvancedDynamicRecoil(HorizontalARToApply)); 							
+
+							ar_pTime = get_ptime(FIRE_BTN);
+
+							if (SECONDARY_VERICAL_AR != 0 && ar_pTime >= INITIAL_VERICAL_AR_TIMER)
+							{
+								 VerticalARToApply = SECONDARY_VERICAL_AR;
+
+								if (FINAL_VERICAL_AR != 0 && ar_pTime >= SECONDARY_VERICAL_AR_TIMER)
+								{
+									VerticalARToApply = FINAL_VERICAL_AR;
+								}
+							}
+
+							if (SECONDARY_HOROZONTAL_AR != 0 && ar_pTime >= INITIAL_HOROZONTAL_AR_TIMER)
+							{
+								HorizontalARToApply = SECONDARY_HOROZONTAL_AR;
+
+								if (FINAL_HOROZONTAL_AR != 0 && ar_pTime >= SECONDARY_HOROZONTAL_AR_TIMER)
+								{
+									HorizontalARToApply = FINAL_HOROZONTAL_AR;
+								}
+							}
+						break;
+						}
+
+						case LegacyAR
+						{
+							antiRecoilY = LegacyVARStrength;
+							antiRecoilX = LegacyHARStrength;
+						}
+					}
+				}
+				else
+				{
+					VerticalARToApply	= INITIAL_VERICAL_AR;
+					HorizontalARToApply = INITIAL_HOROZONTAL_AR;
+				}
+
+				X_Aim = clamp(fix16_sadd(X_Aim, antiRecoilX), Fix16MinJoystick, Fix16MaxJoystick);
+				Y_Aim = clamp(fix16_sadd(Y_Aim, antiRecoilY), Fix16MinJoystick, Fix16MaxJoystick);
+
+				if(USE_STRAFE == 1)
+				{
+					Sweet_EviL_Strafe();
+				}
+			}
+			else
+			{			
+				Initial_Aim				= 0;
+				Initial_Strafe			= 0;
+				ActiveStrafing_Counter	= 0;
+				ActiveTracking_Counter	= 0;
+				LY_Strafe				= 0;
+				LX_Strafe				= 0;
+				RX_Carrier				= 0;
+				RY_Carrier				= 0;
+				Modulation_Angle		= 0;
+				antiRecoilY				= 0;
+				antiRecoilX				= 0;
+				VerticalARToApply		= INITIAL_VERICAL_AR;
+				HorizontalARToApply		= INITIAL_HOROZONTAL_AR;
+			}
+				set_val(LX_AXIS, clamp(LX_Strafe + ls_X, inv(100), 100));
+				set_val(LY_AXIS, clamp(LY_Strafe + ls_Y, inv(100), 100));
+				set_val(RX_AXIS, clamp(fix16_into_int(X_Aim), inv(100), 100));
+				set_val(RY_AXIS, clamp(fix16_into_int(Y_Aim), inv(100), 100));
+
+			if(get_ival(ADS_BTN))
+			{
+				if(event_press(PS4_RIGHT))
+				{
+					RAPID_FIRE_TOGGLE = !RAPID_FIRE_TOGGLE;
+					combo_run(cVibrate);
+					LEDBlink(RAPID_FIRE_TOGGLE);
+				}
+					block(PS4_RIGHT, get_ptime(ADS_BTN) + 50);
+			}
+
+			if(RAPID_FIRE_TOGGLE)
+			{
+				if(get_val(FIRE_BTN))
+					combo_run(cRapidFire);
+				else
+					combo_stop(cRapidFire);
+			}
+
+			switch(AUTO_PING_MODE)
+			{
+				case AdsPing
+				{
+					if(event_press(ADS_BTN))
+						combo_run(cAutoPing);
+					break;
+				}
+		
+				case FirePing
+				{
+					if(event_press(FIRE_BTN))
+						combo_run(cAutoPing);
+					break;
+				}
+		
+				case AdsFirePing
+				{
+					if(get_ival(ADS_BTN) && event_press(FIRE_BTN))
+						combo_run(cAutoPing);
+					break;
+				}
+		
+				case AdsTacticalPing
+				{
+					if(get_ival(ADS_BTN) && event_press(TACTICAL_BTN))
+						combo_run(cAutoPing);
+							set_val(TACTICAL_BTN, 0);
+					break;
+				}
+			}
+
+			if(BunnyHopToggle)
+			{
+				if(get_ival(JUMP_BTN) && get_ptime(JUMP_BTN) >= 240)
+					combo_run(cBunnyHop);
+				else 
+					combo_stop(cBunnyHop);
+			}
+
+			if(AutoSprintToggle && !AutoSprintKillSwitch)
+			{
+				if(get_ival(LY_AXIS) < inv(80) && !get_val(ADS_BTN) && !get_val(FIRE_BTN))
+				{
+					combo_run(cRun);
+				}
+
+				if(get_val(SPRINT_BTN) && get_ival(LY_AXIS) < inv(80) && !get_val(ADS_BTN) && !get_val(FIRE_BTN))
+				{
+					Sprinting = TRUE;
+				}
+
+				if(Sprinting)
+				{
+					if(get_ival(LY_AXIS) < inv(80) && !get_val(ADS_BTN) && !get_val(FIRE_BTN))
+					{
+						Sprinting = FALSE;
+					}
+				}
+
+				if(event_press(RELOAD_BTN))
+				{
+					combo_run(cStopSprint);
+				}
+
+				if(event_press(ADS_BTN) || event_press(FIRE_BTN))
+				{
+					combo_stop(cStopSprint);
+					AutoSprintKillSwitch = FALSE;
+				}
+			}
+		}
+	}
+}
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################
+
+int X_Aim_Assist 			= 0;
+int Y_Aim_Assist 			= 0;
+int angle 					= 0;
+int X_Pred_Position 		= 0;
+int X_Velocity 				= 0;
+int KalmanQX 				= 100;	// Process noise covariance
+int KalmanRX 				= 1000;	// Measurement noise covariance only change this max 1000
+int Kalman_X 				= 0;	// Estimated state
+int Kalman_PX 				= 1000;	// Estimated error covariance
+int Kalman_KX 				= 0;	// Kalman gain
+int Y_Pred_Position 		= 0;
+int Y_Velocity 				= 0;
+int KalmanQY 				= 100;	// Process noise covariance
+int KalmanRY 				= 1000;	// Measurement noise covariance only change this may 1000
+int Kalman_Y 				= 0;	// Estimated state
+int Kalman_PY 				= 1000;	// Estimated error covariance
+int Kalman_KY 				= 0;	// Kalman gain
+int X 						= 0;
+int Y 						= 0;
+int LX 						= 0;
+int LY 						= 0;
+int X_Pred 					= 0;
+int XP_Pred 				= 0;
+int Y_Pred 					= 0;
+int YP_Pred 				= 0;
+int Rumble 					= 0;
+int Initial_Aim 			= 0;
+int radius 					= 0;
+int ActiveTracking 			= 0;
+int ActiveTracking_Counter 	= 0;
+int Toggle_ActiveTracking 	= 0
+int LX_Strafe 				= 0;
+int LY_Strafe 				= 0;
+int Strafe_Width 			= 0;
+int Strafe_Speed 			= 0;
+int Toggle_ActiveStrafing 	= 0;
+int ActiveStrafing 			= 0;
+int Initial_Strafe 			= 0;
+int ActiveStrafing_Counter 	= 0;
+int arRet;
+int Inverted;
+int antiRecoilY, antiRecoilX;
+int X_Aim, Y_Aim;
+int AimAssistRadius;
+int StrafeAssist ;
+int HoriARFactor;
+int MaxRumbleARStrength;
+int Fix16Two;
+int deltaT;
+int Fix16MinJoystick;
+int Fix16MaxJoystick;
+int VerticalRecoil;
+int ConsistentVerticalRecoil;  
+int HorizontalRecoil;
+int ConsistentHorizontalRecoil;
+int Magnitude;
+int ls_Y;
+int ls_X;
+int VerticalARToApply, HorizontalARToApply;
+int ModulationFactor, ModulationBase;
+int FIX16_HALF;
+int Sprinting;
+int Rmax, Rmin, rx_radius, ry_radius;
+int ENHANCE_SCALE_FACTOR;
+int HORIZONTAL_EXPONENT, VERTICAL_EXPONENT, HEADSHOT_FACTOR;
+int right_stick_curve[101];
+int left_stick_curve[101];
+int counter, curve_sign;
+int LEFT_STICK_CURVE;
+int RIGHT_STICK_CURVE;
+int AutoSprintKillSwitch;
+int LegacyHARStrength, LegacyVARStrength;
+int KillSwitch;
+
+enum { AdsPing = 1, FirePing = 2, AdsFirePing = 3, AdsTacticalPing = 4 }
+
+//#################################################################################################
+
+combo cVibrate 
+{
+	set_rumble(RUMBLE_A, 90);
+	wait(230);
+	reset_rumble();
+}
+
+//#################################################################################################
+
+combo cFlashGreen 
+{
+	set_rgb(0, 255, 0);
+	wait(100);
+	set_rgb(0, 0, 0);
+	wait(100);
+	set_rgb(0, 255, 0);
+	wait(100);
+	set_rgb(0, 0, 0);
+	wait(100);
+	set_rgb(0, 255, 0);
+	wait(2000);
+	set_rgb(0, 0, 0);
+}
+
+//#################################################################################################
+
+combo cFlashRed 
+{
+	set_rgb(255, 0, 0);
+	wait(100);
+	set_rgb(0, 0, 0);
+	wait(100);
+	set_rgb(255, 0, 0);
+	wait(100);
+	set_rgb(0, 0, 0);
+	wait(100);
+	set_rgb(255, 0, 0);
+	wait(2000);
+	set_rgb(0, 0, 0);
+}
+
+//#################################################################################################
+
+combo cRapidFire 
+{
+    wait(40);
+    set_val(FIRE_BTN, 0);
+    wait(30);
+}
+
+//#################################################################################################
+
+combo cAutoPing 
+{
+	set_val(PING_BTN, 0);
+	wait(100);
+	set_val(PING_BTN, 100);
+	wait(50);
+	set_val(PING_BTN, 0);
+	wait(50);
+	set_val(PING_BTN, 100);
+	wait(50);
+	set_val(PING_BTN, 0);
+	wait(AUTO_PING_DELAY);
+}
+
+//#################################################################################################
+
+combo cBunnyHop {
+    set_val(JUMP_BTN, 100);
+    wait(60);
+    set_val(JUMP_BTN, 0);
+    wait(60);
+    set_val(JUMP_BTN, 100);
+    wait(60);
+    set_val(JUMP_BTN, 0);
+    wait(60);
+}
+
+//#################################################################################################
+
+combo cRun {
+	Sprinting = 1;
+	set_val(SPRINT_BTN, 100);
+	wait(30);
+	set_val(SPRINT_BTN, 0);
+	wait(20 - get_rtime());
+	set_val(SPRINT_BTN, 0);
+}
+
+//#################################################################################################
+
+combo cStopSprint {
+	AutoSprintKillSwitch = TRUE;
+	wait(AutoSprintReloadDelay);
+	AutoSprintKillSwitch = FALSE;
+}
+
+//#################################################################################################
+
+function LEDBlink(Toggle) 
+{
+    if(Toggle)
+        combo_run(cFlashGreen);
+    else
+        combo_run(cFlashRed);
+}
+
+//#################################################################################################
+
+function RumbleEviLAntiRecoil() 
+{	
+	arRet = max(get_rumble(RUMBLE_A), get_rumble(RUMBLE_B));
+
+	if(arRet > 10 && arRet < 90)
+	{
+		if(Inverted == -1)
+		{
+			MaxRumbleARStrength = inv(MaxRumbleARStrength);
+		}
+			return fix16_ssub(fix16_from_int(arRet), MaxRumbleARStrength);
+	}
+		return 0;
+}
+
+//#################################################################################################
+
+int ar_pTime;
+function DynamicEviLAntiRecoil(int ar, int consistant_ar, int timeout) 
+{
+	ar_pTime = get_ptime(FIRE_BTN);
+
+	if(ar_pTime < timeout)
+	{
+		arRet = ar;		
+	}
+	else 
+	{
+		arRet = consistant_ar;
+	}
+		return arRet;
+}
+
+
+//#################################################################################################
+
+int MovementARecoilToApply, MinARecoilToApply;
+int CurrentX, CurrentY;
+function AdvancedDynamicRecoil(int ARecoilToApply) 
+{
+ 	CurrentX = get_ival(RX_AXIS);
+ 	CurrentX = get_ival(RY_AXIS);	
+
+    MinARecoilToApply = MinARecoilFactor * ARecoilToApply;
+    MovementARecoilToApply = ((100 - MinARecoilFactor) * ((ARecoilToApply * (100 - isqrt((CurrentX*CurrentX) + (CurrentY*CurrentY)))) / (100 + abs(CurrentX) + ((CurrentY*CurrentY)/2))))/10000;
+ 	return (MinARecoilToApply/100) + MovementARecoilToApply;
+}
+
+//#################################################################################################
+
+int ret_CurrentX, ret_CurrentY, Modulation_Speed, RX_Carrier, RY_Carrier, Modulation_Angle;
+function Sweet_EviL_Aim_Modulation(int WX, int WY) 
+{
+ 	CurrentX = clamp(abs(WX), 0 , 99);
+ 	CurrentY = clamp(abs(WY), 0 , 99);
+
+ 	ret_CurrentX = (CurrentX/ModulationFactor) + 1;
+ 	ret_CurrentY = (CurrentY/ModulationFactor) + 1;	
+
+ 	Modulation_Speed = ((ret_CurrentX * 75) + (ret_CurrentY * 25)) / 100;
+
+	if(AIM_MODULATION_TYPE == INCREASE_PRECISION)
+	{
+		Modulation_Speed = ModulationBase - Modulation_Speed;
+	}
+
+	Modulation_Angle = (Modulation_Angle + Modulation_Speed) % 360;
+	
+	if(AIM_MODULATION == MIXED_MODULATION)
+	{
+		if(Toggle_ActiveTracking == 0)
+		{
+	    	RX_Carrier = fix16_smul(AIM_MODULATION_FACTOR , fix16_cos(Modulation_Angle));
+	        RY_Carrier = fix16_smul(AIM_MODULATION_FACTOR , fix16_sin(Modulation_Angle));	
+	    }
+	    else
+	    {
+	        RY_Carrier = fix16_smul(AIM_MODULATION_FACTOR , fix16_cos(Modulation_Angle));
+	        RX_Carrier = fix16_smul(AIM_MODULATION_FACTOR , fix16_sin(Modulation_Angle));	
+	    }
+    }
+    else if(AIM_MODULATION == VERTICAL_MODULATION)
+    {
+    	RX_Carrier = 0;
+
+    	if(Toggle_ActiveTracking == 0)
+		{
+	        RY_Carrier = fix16_smul(AIM_MODULATION_FACTOR , fix16_sin(Modulation_Angle));	
+	    }
+	    else
+	    {
+	        RY_Carrier = fix16_smul(AIM_MODULATION_FACTOR , fix16_cos(Modulation_Angle));	
+	    }
+    }
+    else
+    {
+    	RY_Carrier = 0;
+
+    	if(Toggle_ActiveTracking == 0)
+		{
+	    	RX_Carrier = fix16_smul(AIM_MODULATION_FACTOR , fix16_cos(Modulation_Angle));	
+	    }
+	    else
+	    {
+	        RX_Carrier = fix16_smul(AIM_MODULATION_FACTOR , fix16_sin(Modulation_Angle));	
+	    }
+    }
+}
+
+//#################################################################################################
+
+int assist_angle, toggle_headshot, headshot_counter, active_scanning_angle, active_scanning_dec, 
+toggle_active_scanning, active_scanning_counter;
+function Sweet_EviL_Aim_Assist()
+{
+	if(Initial_Aim == 0)
+	{
+		Initial_Aim = 1;
+		angle = get_polar(POLAR_RS, POLAR_ANGLE);
+		radius = Rmin;
+        rx_radius = Rmin;
+        ry_radius = Rmin;
+        assist_angle = ANGLE;
+        toggle_headshot = 0;
+		headshot_counter = 0;
+		active_scanning_angle = 0;
+		active_scanning_dec = 0;
+		toggle_active_scanning = 0;
+		active_scanning_counter = 0;
+	}
+	else
+	{ 	
+	 	
+	 	if(USE_ACTIVE_SCANNING == OFF)
+	 	{
+		 	if(toggle_headshot == 1)
+			{
+				assist_angle = 2 * ANGLE;
+			}
+			else
+			{
+				assist_angle = ANGLE;
+			}
+		}
+		else
+		{
+			assist_angle = 0;
+		}
+	 	
+	 	if (Toggle_ActiveTracking == 0)
+	    {    	
+	    	angle = angle - (assist_angle + active_scanning_angle);
+	      
+		}
+		else
+		{
+			angle = angle + (assist_angle + active_scanning_angle);
+		}
+		
+		if(angle < 0)
+		{
+			angle += 360;
+		}
+		else if(angle > 360) 
+		{ 
+			angle = angle - 360; 
+		}
+		
+		//angle = (angle % 360);	
+		
+		if(USE_ACTIVE_SCANNING == ON)
+	    {  	
+	    	if(toggle_active_scanning)
+	    	{
+		    	if(ACTIVE_SCANNING_TYPE == AGRESSIVE_SCANNING)
+		    	{
+		    		active_scanning_angle += 1;
+		    		
+		    		if(active_scanning_angle > MAX_ACTIVE_SCANNING_SPEED)
+		    		{
+		    			active_scanning_angle = 0;
+		    		}
+		    	}
+		    	else
+		    	{
+		    		if(active_scanning_dec)
+		    		{
+		    			active_scanning_angle -= 1;
+		    		
+			    		if(active_scanning_angle <= 0)
+			    		{
+			    			active_scanning_dec = 0;
+			    		}
+		    		}
+		    		else
+		    		{
+		    			active_scanning_angle += 1;
+		    		
+			    		if(active_scanning_angle > MAX_ACTIVE_SCANNING_SPEED)
+			    		{
+			    			active_scanning_dec = 1;
+			    		}
+		    		}
+		    	}
+	    	}
+	    	
+	    	active_scanning_counter++;
+
+			if (active_scanning_counter == ACTIVE_SCANNING_REFESH_RATE)
+			{
+				active_scanning_counter = 0;
+				toggle_active_scanning = toggle_active_scanning ^ 1;
+			}   	
+	    }
+	}
+
+	Rumble = 0;
+
+	if(USE_RUMBLE_ASSIST == 1 && (AIM_ASSIST_TYPE != SPIRAL_TRACKING))	
+	{
+		Rumble = fix16_sdiv(fix16_from_int(get_rumble(RUMBLE_A) + get_rumble(RUMBLE_B)),fix16_from_int(20)); 
+		
+		if(RUMBLE_ASSIST_TYPE == INCREASE_PRECISION)
+		{
+			Rumble = fix16_smul(Rumble, fix16_from_int(inv(1)));
+		}	
+		
+		radius = fix16_sadd(AimAssistRadius, Rumble);		
+	}	
+
+	switch(AIM_ASSIST_TYPE)
+	{
+		case REGULAR
+		{
+			X_Aim_Assist = fix16_smul(radius , fix16_cos(angle));
+			Y_Aim_Assist = fix16_smul(radius , fix16_sin(angle));
+		break;
+		}
+
+		case ENHANCE_X_TRACKING
+		{
+			X_Aim_Assist = fix16_smul(radius , fix16_cos(angle));
+			Y_Aim_Assist = fix16_smul(radius , fix16_sin(angle));
+			Y_Aim_Assist = fix16_smul(Y_Aim_Assist , ENHANCE_SCALE_FACTOR);	
+		break;
+		}
+
+		case ENHANCE_Y_TRACKING
+		{
+			X_Aim_Assist = fix16_smul(radius , fix16_cos(angle));
+			Y_Aim_Assist = fix16_smul(radius , fix16_sin(angle));
+			X_Aim_Assist = fix16_smul(X_Aim_Assist , ENHANCE_SCALE_FACTOR);	
+		break;
+		}
+
+		case DYNAMIC_LINEAR_TRACKING
+		{
+			if(Toggle_ActiveTracking == 0)
+			{
+				X_Aim_Assist = fix16_smul(radius , fix16_cos(angle));
+				Y_Aim_Assist = fix16_smul(radius , fix16_sin(angle));
+				Y_Aim_Assist = fix16_smul(Y_Aim_Assist , ENHANCE_SCALE_FACTOR);	
+			}
+			else
+			{
+				X_Aim_Assist = fix16_smul(radius , fix16_cos(angle));
+				Y_Aim_Assist = fix16_smul(radius , fix16_sin(angle));
+				X_Aim_Assist = fix16_smul(X_Aim_Assist , ENHANCE_SCALE_FACTOR);	
+			}
+		break;
+		} 			
+
+		case SPIRAL_TRACKING
+		{
+			X_Aim_Assist = fix16_smul(radius , fix16_cos(angle));
+			Y_Aim_Assist = fix16_smul(radius , fix16_sin(angle));
+			radius = fix16_sadd(radius, FIX16_HALF);
+	        // If radius exceeds Rmax, reset to Rmin
+	        if (radius > Rmax)
+	        {
+	            radius = Rmin;
+	        }		
+		break;
+		}
+
+		case DYNAMIC_OVAL_TRACKING
+		{
+			X_Aim_Assist = fix16_smul(rx_radius , fix16_cos(angle));
+			Y_Aim_Assist = fix16_smul(ry_radius , fix16_sin(angle));
+			
+			if(Toggle_ActiveTracking == 0)
+			{
+				rx_radius = fix16_sadd(rx_radius, FIX16_HALF);
+				ry_radius = fix16_sadd(ry_radius, fix16_one);
+				
+				if (ry_radius > Rmax)
+		        {
+		            rx_radius = Rmin;
+		            ry_radius = Rmin;
+		        }
+			}
+			else
+			{
+				rx_radius = fix16_sadd(rx_radius, fix16_one);
+				ry_radius = fix16_sadd(ry_radius, FIX16_HALF);
+				
+				if (rx_radius > Rmax)
+		        {
+		            rx_radius = Rmin;
+		            ry_radius = Rmin;
+		        }
+			}			
+			
+		break;
+		}
+	}
+	
+	ActiveTracking_Counter++;
+	
+	if(ActiveTracking == ActiveTracking_Counter)
+	{
+		ActiveTracking_Counter = 0;
+		Toggle_ActiveTracking  = Toggle_ActiveTracking ^ 1;
+	}
+	
+	if(HEADSHOT_HUNTER != 0)
+	{		
+		headshot_counter++;
+
+		if (headshot_counter == HEADSHOT_HUNTER)
+		{
+			headshot_counter = 0;
+			toggle_headshot = toggle_headshot ^ 1;
+		}
+		
+		if(toggle_headshot == 1)
+		{
+			//X_Aim_Assist = inv(abs(X_Aim_Assist));
+			Y_Aim_Assist = inv(fix16_smul(abs(Y_Aim_Assist), HEADSHOT_FACTOR));
+		}
+	}
+}
+
+//#################################################################################################
+
+int normalized_value, interpolated_value, ret_Interpolate; 
+
+function Sweet_EviL_Interpolate(int value, int max_value, int exponent)
+{
+    if(value != 0)
+    {
+	    normalized_value = fix16_sdiv(abs(value), max_value);
+	    ret_Interpolate = fix16_log(normalized_value);
+	    ret_Interpolate = fix16_smul(ret_Interpolate , exponent);
+	    ret_Interpolate = fix16_exp(ret_Interpolate);
+	    interpolated_value = fix16_smul(ret_Interpolate, max_value);
+		interpolated_value =  clamp(interpolated_value, 0, Fix16MaxJoystick);
+		
+		if(value < 0)
+			interpolated_value = inv(interpolated_value);
+	}
+	else
+	{
+		interpolated_value = 0;
+	}
+	
+    return interpolated_value;
+}
+
+//#################################################################################################
+
+function Sweet_EviL_Strafe()
+{
+	if(Initial_Strafe == 0)
+	{
+		Initial_Strafe = 1;
+		Strafe_Speed = get_polar(POLAR_LS,POLAR_ANGLE);
+	}
+	else
+	{
+		Strafe_Speed = Strafe_Speed + STRAFE_SPEED;
+		//Strafe_Speed = (Strafe_Speed % 360);
+		
+		if(Strafe_Speed > 360) 
+		{ 
+			Strafe_Speed = Strafe_Speed - 360; 
+		}
+	}
+		
+	Rumble = 0;
+	
+	if(USE_RUMBLE_STRAFE == 1)	
+	{
+		Rumble = fix16_sdiv(fix16_from_int(get_rumble(RUMBLE_A) + get_rumble(RUMBLE_B)),fix16_from_int(20)); 
+		
+		if(RUMBLE_STRAFE_TYPE == INCREASE_PRECISION)
+		{
+			Rumble = -Rumble;
+		}		
+	}
+	
+	Strafe_Width = fix16_sadd(StrafeAssist , Rumble);
+	
+
+	if(Toggle_ActiveStrafing == 0)
+	{	
+		LX_Strafe = fix16_smul(Strafe_Width , fix16_cos(Strafe_Speed));
+		LY_Strafe = fix16_smul(Strafe_Width , fix16_sin(Strafe_Speed));
+	}
+	else
+	{		
+		LX_Strafe = fix16_smul(Strafe_Width , fix16_sin(Strafe_Speed));
+		LY_Strafe = fix16_smul(Strafe_Width , fix16_cos(Strafe_Speed));
+	}
+	
+	ActiveStrafing_Counter++;
+	
+	if(ActiveStrafing == ActiveStrafing_Counter)
+	{
+		ActiveStrafing_Counter = 0;
+		Toggle_ActiveStrafing  = Toggle_ActiveStrafing ^^ 1;
+	}
+	
+	LX_Strafe = fix16_into_int(LX_Strafe);
+	LY_Strafe = fix16_into_int(LY_Strafe);
+}
+
+
+//#################################################################################################
+
+// Update the state of the system based on the measured position and elapsed time
+function Sweet_EviL_Movement_Predict(int x_position, int y_position)
+{
+    // Compute the predicted state and error covariance
+    X_Pred = fix16_sadd(X_Pred_Position , X_Velocity) ;
+    XP_Pred = fix16_sadd(Kalman_PX , KalmanQX);
+
+    // Compute the Kalman gain
+    Kalman_KX = fix16_sdiv(XP_Pred , fix16_sadd(XP_Pred, KalmanRX));
+
+    // Update the estimated state and error covariance
+    Kalman_X = fix16_sadd(X_Pred , fix16_smul(Kalman_KX , fix16_ssub(x_position , X_Pred)));
+    Kalman_PX = fix16_smul(fix16_ssub(fix16_one, Kalman_KX) , XP_Pred);
+
+    // Update the state of the system
+    X_Pred_Position = clamp(Kalman_X, Fix16MinJoystick, Fix16MaxJoystick);
+    X_Velocity = fix16_sadd(X_Velocity , fix16_smul(Kalman_KX , fix16_ssub(x_position , X_Pred)));
+	
+	// Compute the predicted state and error covariance
+    Y_Pred = fix16_sadd(Y_Pred_Position , Y_Velocity);
+    YP_Pred = fix16_sadd(Kalman_PY , KalmanQY);
+
+    // Compute the Kalman gain
+    Kalman_KY = fix16_sdiv(YP_Pred , fix16_sadd(YP_Pred, KalmanRY));
+
+    // Update the estimated state and error covariance
+	Kalman_Y = fix16_sadd(Y_Pred , fix16_smul(Kalman_KY , fix16_ssub(y_position , Y_Pred)));
+    Kalman_PY = fix16_smul(fix16_ssub(fix16_one, Kalman_KY) , YP_Pred);
+
+    // Update the state of the system
+    Y_Pred_Position = clamp(Kalman_Y, Fix16MinJoystick, Fix16MaxJoystick);
+	Y_Velocity = fix16_sadd(Y_Velocity , fix16_smul(Kalman_KY , fix16_ssub(y_position , Y_Pred)));
+}
+
+//#################################################################################################
+
+/*
+int sa_mod;
+int sa_ret;
+int abs_axis_val;
+*/
+
+int axis, ret;
+function Sweet_EviL_Steady_Aim(int axis, int resolution)
+{	
+		if(axis >= 0)
+	{
+		ret = (axis % resolution);
+	
+		if(ret >= (resolution / 2))
+		{
+			axis = axis + (resolution - ret);
+		}
+		else
+		{
+			axis -= ret;
+		}
+	}
+	else
+	{
+		ret = (axis % resolution);
+	
+		if( abs(ret) >= (resolution / 2))
+		{
+			axis = axis - (resolution + ret);
+		}
+		else
+		{
+			axis += abs(ret);
+		}
+	}
+	
+	if(axis > 100)
+	{
+		axis = 100;
+	}
+	else if(axis < -100)
+	{
+		axis = -100;
+	}
+	
+	return axis;
+	
+	/*
+	abs_axis_val = fix16_abs(axis_val);
+	sa_mod = abs_axis_val%resolution;
+		
+	sa_ret = fix16_ssub(abs_axis_val, sa_mod);
+		
+	if(sa_mod >= fix16_sdiv(resolution, Fix16Two))
+	{
+		sa_ret = fix16_sadd(sa_ret , resolution);
+	}		
+
+	if(axis_val < 0)
+		sa_ret = -sa_ret;
+	
+	return sa_ret;
+	*/
+}
+//#################################################################################################
+
+int Col_ind	;
+    function colourled(Colour) 
+    {                         
+        Col_ind=(Colour*4)- 3;                              
+        set_led(LED_1,duint8(Col_ind  ));                    
+        set_led(LED_2,duint8(Col_ind+ 1));                   
+        set_led(LED_3,duint8(Col_ind+ 2));                   
+        set_led(LED_4,duint8(Col_ind+ 3));                   
+    }  
+
+data(1,// begin of data segment--------              
+      1,0,0,0, //1. Light_Blue                           
+      0,1,0,0, //2. Light_Red                            
+      0,0,1,0, //3. Light_Green                          
+      0,0,0,1, //4. Light_Pink                           
+      1,0,1,0, //5. Light_SkyBlue                        
+      0,1,1,0, //6. Light_Yellow                         
+      1,1,1,1, //7. Light_White                          
+      2,0,0,0, //1. Blue                                 
+      0,2,0,0, //2. Red                                  
+      0,0,2,0, //3. Green                                
+      0,0,0,2, //4. Pink                                 
+      2,0,2,0, //5. SkyBlue                              
+      0,2,2,0, //6. Yellow                               
+      2,2,2,2, //7. White                                
+      3,0,0,0, //1. Dim_Blue                             
+      0,3,0,0, //2. Dim_Red                              
+      0,0,3,0, //3. Dim_Green                            
+      0,0,0,3, //4. Dim_Pink                             
+      3,0,3,0, //5. Dim_SkyBlue                          
+      0,3,3,0, //6. Dim_Yellow                           
+      3,3,3,3  //7. Dim_White                            
+); // end of data segment--------------
+
+define LED_OFF       				= -2;                           
+define Light_Blue   		 		=  1;                           
+define Light_Red     				=  2;                           
+define Light_Green   				=  3;                           
+define Light_Pink    				=  4;                           
+define Light_SkyBlue 				=  5;                           
+define Light_Yellow  				=  6;                           
+define Light_White   				=  7;                           
+define Blue          				=  8;                           
+define Red           				=  9;                           
+define Green         				= 10;                           
+define Pink          				= 11;                           
+define SkyBlue       				= 12;                           
+define Yellow        				= 13;                           
+define White         				= 14;                           
+define Dim_Blue      				= 15;                           
+define Dim_Red       				= 16;                           
+define Dim_Green     				= 17;                           
+define Dim_Pink      				= 18;                           
+define Dim_SkyBlue   				= 19;                           
+define Dim_Yellow    				= 20;                           
+define Dim_White     				= 21; 
+
+
+function print_progress_bar( val, max_val) {
+	rect_oled(14, 45, ((val * 100) / max_val), 15, 1, 1);
+	rect_oled(14, 45, 100, 15, 0, 1);
+}
+
+function block_btn() 
+{
+	set_val(PS4_UP     , 0 ); 	set_val(PS4_DOWN  , 0 ); 	set_val(PS4_LEFT  , 0 );	set_val(PS4_RIGHT   , 0);
+	set_val(PS4_CROSS  , 0 ); 	set_val(PS4_CIRCLE, 0 ); 	set_val(PS4_SQUARE, 0 ); 	set_val(PS4_TRIANGLE, 0);
+	set_val(PS4_L1     , 0 ); 	set_val(PS4_R1    , 0 ); 	set_val(PS4_L3    , 0 ); 	set_val(PS4_R3      , 0);
+	set_val(PS4_OPTIONS, 0 ); 	set_val(PS4_SHARE , 0 );	set_val(PS4_TOUCH , 0 );	set_val(PS4_PS      , 0);
+	set_val(XB1_PL1    , 0 ); 	set_val(XB1_PL2   , 0 );	set_val(XB1_PR1   , 0 );	set_val(XB1_PR2     , 0);
+	set_val(PS4_LX, 0); 		set_val(PS4_LY, 0); 		set_val(PS4_RX, 0); 		set_val(PS4_RY, 0);
+	set_val(PS4_L2, 0); 		set_val(PS4_R2, 0);
+}
+const string LOADING[] = { "Loading", "NECROSIS AIM", ""};
+function get_loading( x ) {
+	if (LOADING[x + 1] != -1)
+		return LOADING[x + 1] - LOADING[x] - 1;
+	return sizeof(LOADING) - LOADING[x];
+}
+function center_y( f_size) {
+	return (OLED_HEIGHT / 2) - (f_size + 12 / 2);
+}
+function center_x( f_chars, f_font) {
+	return (OLED_WIDTH / 2) - ((f_chars * f_font) / 2);
+}
+
+const image NECROSIS = {117, 64, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFC, 0x3F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xED, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFE, 0x67, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xF8, 0x7F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0x9F, 0xFF, 0xC3, 0xFF, 0xF9, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xF8, 0x7F, 0xFF, 0x3F, 0xFF, 0x87, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0x9B, 0x00, 0x09, 0x00, 0x0D, 0x9F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFC, 0xC0, 0x00, 0x48, 0x00, 0x0C, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xE0, 0xFF, 0xF2, 0x4F, 0xFF, 0x0F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFC, 0x4F, 0xFF, 0x92, 0x7F, 0xFC, 0x8F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xC1, 0xFF, 0xFC, 0x93, 0xFF, 0xF9, 0x3F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFE, 0xC0, 0x00, 0x64, 0x98, 0x00, 0x1D, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xF2, 0x7C, 0x03, 0x24, 0xC0, 0x7E, 0x4F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0x80, 0x7F, 0x99, 0x26, 0x7F, 0x80, 0x7F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0x93, 0xE4, 0xC9, 0x32, 0x7C, 0x9F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFD, 0xC0, 0x26, 0x49, 0xB0, 0x0E, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xF7, 0xFF, 0xFF, 0xFF, 0xE4, 0xFD, 0x32, 0x4D, 0xBF, 0x27, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0x8F, 0xFF, 0xFF, 0xFF, 0x8F, 0xE9, 0x00, 0x2D, 0xF8, 0x7F, 0xFF, 0xFF, 0xFC, 0x7F, 0xF8, 0x78, 0x00, 0xFF, 0xFF, 0xFF, 0x00, 0x00, 0x0F, 0xFF, 0xFF, 0xF0, 0x01, 0xCB, 0xFF, 0xD8, 0x00, 0x03, 0xFF, 0xFF, 0xC0, 0x00, 0x04, 0x0F, 0xFF, 0xFF, 0x00, 0x00, 0xEF, 0xFE, 0x0F, 0xFF, 0x8F, 0xFF, 0xF8, 0x70, 0xFF, 0x0E, 0x1F, 0xFF, 0xF1, 0xFF, 0xF2, 0x7F, 0xF9, 0x0F, 0xFE, 0x3F, 0xFF, 0x0E, 0x20, 0xFF, 0x1C, 0x3F, 0xFF, 0x1F, 0xFC, 0x47, 0xFF, 0xF8, 0x7F, 0xF8, 0xFF, 0xE1, 0xE3, 0x03, 0xFC, 0x78, 0x7F, 0xF1, 0xFF, 0xE1, 0xFF, 0xFF, 0xD8, 0x00, 0x63, 0xFC, 0x3F, 0x38, 0x3F, 0xF3, 0xF0, 0xFF, 0x18, 0x00, 0x6F, 0xFF, 0xFE, 0x1F, 0xC1, 0x8F, 0xC7, 0xF3, 0xF9, 0xFF, 0xCF, 0xE3, 0xF1, 0x83, 0xFA, 0x7F, 0xFF, 0x90, 0xFF, 0xC6, 0x38, 0xFF, 0x3F, 0xC0, 0xFF, 0x3F, 0x8F, 0x18, 0xFF, 0xC3, 0xFF, 0xF8, 0x3F, 0xFF, 0x18, 0x8F, 0xF9, 0xF8, 0x01, 0xF9, 0xFF, 0x11, 0x8F, 0xFF, 0xC3, 0xFF, 0xD8, 0x00, 0x04, 0x30, 0xFF, 0x83, 0x80, 0x07, 0xE7, 0xFC, 0x31, 0x80, 0x00, 0x4F, 0xFE, 0x00, 0x00, 0x18, 0x8F, 0xFC, 0x00, 0x00, 0x3F, 0x3F, 0xF1, 0x18, 0x00, 0x02, 0x7F, 0xF8, 0xFF, 0xFC, 0x61, 0xFF, 0xE4, 0x00, 0x80, 0xF9, 0xFF, 0xC1, 0x8F, 0xFF, 0x87, 0xFF, 0xFF, 0xFF, 0xF1, 0x8F, 0xFF, 0x26, 0x04, 0x07, 0xEF, 0xFF, 0x18, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xC0, 0x7F, 0xF8, 0x30, 0x20, 0x30, 0x7F, 0xF8, 0x0F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0x19, 0xFF, 0xC3, 0x8F, 0xE1, 0x83, 0xFF, 0x98, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xF0, 0x1F, 0xFE, 0xFC, 0x08, 0x0C, 0x9F, 0xFE, 0x03, 0xFF, 0xFF, 0xFF, 0xFF, 0x7F, 0xFF, 0x18, 0xFF, 0xF7, 0xE0, 0x40, 0x04, 0xFF, 0xF1, 0x8F, 0xFF, 0xF7, 0xFF, 0xE3, 0xFF, 0xF1, 0x87, 0xFF, 0xBF, 0x02, 0x00, 0x07, 0xFF, 0x86, 0x3F, 0xFE, 0x1F, 0xFE, 0x40, 0x00, 0x18, 0x8F, 0xFC, 0xFC, 0x00, 0x30, 0x3F, 0xF1, 0x18, 0x00, 0x02, 0x7F, 0xF4, 0x00, 0x01, 0x0C, 0x3F, 0xE7, 0xE0, 0x01, 0xF9, 0xFF, 0x0C, 0x60, 0x00, 0x13, 0xFF, 0x83, 0xFF, 0xF1, 0x88, 0xFF, 0x9F, 0x80, 0x1F, 0x9F, 0xF1, 0x18, 0xFF, 0xFC, 0x3F, 0xFE, 0x43, 0xFF, 0x18, 0xE3, 0xFC, 0xFF, 0x03, 0xFC, 0xFF, 0x1C, 0x63, 0xFF, 0x8B, 0xFF, 0xFE, 0x1F, 0xC1, 0x8F, 0xC7, 0xF3, 0xF8, 0x1F, 0xCF, 0xE3, 0xF1, 0x83, 0xF8, 0x7F, 0xFF, 0xF6, 0x00, 0x18, 0xFF, 0x0F, 0xCF, 0xC0, 0xFC, 0xFC, 0x3F, 0xC6, 0x00, 0x1B, 0xFF, 0xFD, 0x87, 0xFF, 0x8F, 0xFE, 0x3E, 0x3F, 0xC7, 0xC7, 0xC7, 0xFF, 0x1F, 0xFE, 0x1F, 0xFF, 0xE0, 0x3F, 0xF8, 0xFF, 0xF8, 0x78, 0xFE, 0x7C, 0x70, 0xFF, 0xFC, 0x7F, 0xF9, 0x3F, 0xFE, 0x0F, 0xFF, 0x8F, 0xFF, 0xF0, 0x71, 0xF3, 0x0E, 0x0F, 0xFF, 0xF1, 0xFF, 0xF0, 0xFF, 0xF4, 0x00, 0x00, 0xFF, 0xFF, 0xF0, 0x00, 0x01, 0x03, 0xFF, 0xFF, 0xC0, 0x00, 0x37, 0xFF, 0x93, 0x80, 0x0F, 0xFF, 0xFF, 0xF0, 0x00, 0x00, 0xFF, 0xFF, 0xFF, 0x00, 0x1C, 0x3F, 0xFE, 0x3F, 0xFF, 0xFF, 0xFE, 0x3F, 0xA4, 0x00, 0xB7, 0xE1, 0xFF, 0xFF, 0xFF, 0xF3, 0xFF, 0xFB, 0xFF, 0xFF, 0xFF, 0xE4, 0xFD, 0x32, 0x4D, 0xBF, 0x27, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0x70, 0x09, 0x92, 0x6C, 0x03, 0xBF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xF9, 0x3F, 0xCC, 0x93, 0x3F, 0xC9, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFE, 0x01, 0xFE, 0x64, 0x99, 0xFE, 0x01, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xF2, 0x7C, 0x03, 0x24, 0xC0, 0x7E, 0x4F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xB8, 0x00, 0x19, 0x26, 0x00, 0x07, 0x7F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFC, 0x9F, 0xFF, 0xC9, 0x3F, 0xFF, 0x93, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xF0, 0x3F, 0xFE, 0x49, 0xFF, 0xF2, 0x3F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xE0, 0xFF, 0xF2, 0x4F, 0xFF, 0x0F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0x30, 0x00, 0x12, 0x00, 0x03, 0x3F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xF9, 0xB8, 0x00, 0x90, 0x01, 0xD9, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xE1, 0xFF, 0xFC, 0xFF, 0xFE, 0x1F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0x9F, 0xFF, 0xC3, 0xFF, 0xF9, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFE, 0x1F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xE6, 0x7F, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0x87, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF};
+
+//#################################################################################################
+
+const uint8 ButtonLayout[][] = {
+     //Fire    Ads_BTN    Lethal Tactical     Jump        Crouch       Melee        Sprint  Reload      Weapon Swap     
+    { PS4_R2, PS4_L2, PS4_R1, PS4_L1, 	  PS4_CROSS,  PS4_CIRCLE,  PS4_R3, 		PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // DEFAULT = 0
+    { PS4_R2, PS4_L2, PS4_R1, PS4_L1, 	  PS4_CROSS,  PS4_R3, 	   PS4_CIRCLE,  PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // Tactical_BTN = 1
+    { PS4_L2, PS4_R2, PS4_L1, PS4_R1, 	  PS4_CROSS,  PS4_CIRCLE,  PS4_L3, 		PS4_R3 ,PS4_SQUARE, PS4_TRIANGLE }, // LEFTY = 2
+    { PS4_R2, PS4_R1, PS4_L2, PS4_L1, 	  PS4_CROSS,  PS4_CIRCLE,  PS4_R3, 		PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // N0M4D/CHARLIE = 3
+    { PS4_R2, PS4_R1, PS4_L2, PS4_L1, 	  PS4_CROSS,  PS4_R3, 	   PS4_CIRCLE,  PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // N0M4D/CHARLIE Tactical_BTN = 4
+    { PS4_L2, PS4_L1, PS4_R2, PS4_R1, 	  PS4_CROSS,  PS4_CIRCLE,  PS4_L3, 		PS4_R3 ,PS4_SQUARE, PS4_TRIANGLE }, // N0M4D/CHARLIE LEFTY = 5
+    { PS4_R2, PS4_L2, PS4_R1, PS4_CROSS,  PS4_L1, 	  PS4_CIRCLE,  PS4_R3, 		PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // BUMPER JUMPER = 6 
+    { PS4_R2, PS4_L2, PS4_R1, PS4_CROSS,  PS4_L1, 	  PS4_R3, 	   PS4_CIRCLE,  PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // BUMPER JUMPER Tactical_BTN = 7
+    { PS4_L1, PS4_L2, PS4_R2, PS4_R1, 	  PS4_CROSS,  PS4_CIRCLE,  PS4_R3, 		PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // ONE-HAND GUNSLINGER = 8
+    { PS4_R2, PS4_L2, PS4_R1, PS4_L1, 	  PS4_R3, 	  PS4_CIRCLE,  PS4_CROSS,   PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // STICK AND MOVE = 9
+    { PS4_R2, PS4_L2, PS4_R1, PS4_L1, 	  PS4_CROSS,  PS4_CIRCLE,  PS4_R3, 		PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // BRAWLER = 10
+    { PS4_R2, PS4_L2, PS4_R3, PS4_CROSS,  PS4_L1, 	  PS4_CIRCLE,  PS4_R1, 		PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // BEASTY = 11
+    { PS4_R2, PS4_L2, PS4_R1, PS4_R1, 	  PS4_CROSS,  PS4_CIRCLE,  PS4_R3, 		PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // BUMPER Ping_BTN = 12
+    { PS4_R2, PS4_L2, PS4_R1, PS4_R1, 	  PS4_CROSS,  PS4_R3, 	   PS4_CIRCLE,  PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // BUMPER Ping_BTN Tactical_BTN = 13
+    { PS4_R1, PS4_L1, PS4_R2, PS4_L2, 	  PS4_CROSS,  PS4_CIRCLE,  PS4_R3, 		PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // DEFAULT SWAPPED = 14
+    { PS4_R1, PS4_L1, PS4_R2, PS4_L2, 	  PS4_CROSS,  PS4_R3,	   PS4_CIRCLE,  PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // Tactical_BTN SWAPPED = 15
+    { PS4_R1, PS4_L1, PS4_R2, PS4_CROSS,  PS4_L2, 	  PS4_CIRCLE,  PS4_R3, 		PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // BUMPER JUMPER SWAPPED = 16 
+    { PS4_R1, PS4_L1, PS4_R2, PS4_CROSS,  PS4_L2, 	  PS4_R3,	   PS4_CIRCLE,  PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // BUMPER JUMPER Tactical_BTN SWAPPED = 17 
+    { PS4_R1, PS4_L1, PS4_R2, PS4_L2, 	  PS4_R3, 	  PS4_CIRCLE,  PS4_CROSS,   PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // STICK AND MOVE SWAPPED = 18
+    { PS4_R1, PS4_L1, PS4_R3, PS4_CROSS,  PS4_L1, 	  PS4_CIRCLE,  PS4_R1, 		PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // BEASTY SWAPPED 19
+    { PS4_R1, PS4_L1, PS4_R2, PS4_R2, 	  PS4_CROSS,  PS4_CIRCLE,  PS4_R3, 		PS4_L3, PS4_SQUARE, PS4_TRIANGLE }, // BUMPER Ping_BTN = 20
+    { PS4_R1, PS4_L1, PS4_R2, PS4_R2, 	  PS4_CROSS,  PS4_R3,	   PS4_CIRCLE,  PS4_L3, PS4_SQUARE, PS4_TRIANGLE }  // BUMPER Ping_BTN Tactical_BTN = 21
+};
+
+const uint8 StickLayouts[][] = {
+	// AimY    AimX    Walk   Strafe
+	{ PS4_RY, PS4_RX, PS4_LY, PS4_LX }, // Default Sticks
+	{ PS4_LY, PS4_LX, PS4_RY, PS4_RX }, // South Paw
+	{ PS4_RY, PS4_LX, PS4_LY, PS4_RX }, // Legacy
+	{ PS4_LY, PS4_RX, PS4_LY, PS4_LX }  // Legacy South Paw
+};
+
+int RY_AXIS, RX_AXIS, LY_AXIS, LX_AXIS;
+int ADS_BTN, FIRE_BTN, LETHAL_BTN, TACTICAL_BTN, JUMP_BTN, CROUCH_BTN, MELEE_BTN, SPRINT_BTN, RELOAD_BTN, SWAP_BTN;
+
+function ControllerConfiguration(ButtonType, StickAxis) {
+	FIRE_BTN		= ButtonLayout[ButtonType][0];
+	ADS_BTN			= ButtonLayout[ButtonType][1];
+	LETHAL_BTN		= ButtonLayout[ButtonType][2];
+	TACTICAL_BTN	= ButtonLayout[ButtonType][3];
+	JUMP_BTN		= ButtonLayout[ButtonType][4];
+	CROUCH_BTN		= ButtonLayout[ButtonType][5];
+	MELEE_BTN		= ButtonLayout[ButtonType][6];
+	SPRINT_BTN		= ButtonLayout[ButtonType][7];
+	RELOAD_BTN		= ButtonLayout[ButtonType][8];
+	SWAP_BTN		= ButtonLayout[ButtonType][9];
+
+	RY_AXIS			= StickLayouts[StickAxis][0];
+	RX_AXIS			= StickLayouts[StickAxis][1];
+	LY_AXIS			= StickLayouts[StickAxis][2];
+	LX_AXIS			= StickLayouts[StickAxis][3];
+}
+
+//#################################################################################################
+//################### Floating point library for zen by Sweet_EviL_14 2023 ########################
+//#################################################################################################
+
+/*
+
+						#### PLEASE READ BEFORE USE ###
+Calling fix16 functions in a nested manner can produce erroneous results 
+because the Cronus Zen does not manage the stack for memory allocation within functions 
+and instead uses global variables.
+
+
+The range of fix16 format in integer is from -32768 to 32767. 
+allowing for a range of -2^16  to 2^16-1  to be represented. 
+The fractional part of a signed Q16.16 number is represented using 16bit 
+The integer part of a signed Q16.16 number is represented using 16bit signed
+
+*/
+
+define fix16_maximum = 0x7FFFFFFF; /*!< the maximum value of fix16_t */
+define fix16_minimum = 0x80000000; /*!< the minimum value of fix16_t */
+define fix16_overflow = 0x80000000; /*!< the value used to indicate overflows when FIXMATH_NO_OVERFLOW is not specified */
+
+define fix16_e = 178145; /*!< fix16_t value of e */
+define fix16_one  = 0x00010000; /*!< fix16_t value of 1 */
+define fix16_1000 = 0x03E80000;
+
+
+//#################################################################################################
+
+
+/**
+@brief 	Converts a signed 32-bit integer to a fix16 value.
+@param 	value the 32-bit integer to be converted to fix16
+@return the fix16 value of the input integer, multiplied by fix16_ONE
+*/
+function fix16_from_int(int a)
+{
+  return clamp(a, -32768, 32767) * fix16_one;
+}
+
+//#################################################################################################
+
+/**
+@brief 	Converts a fix16 value to a signed integer.
+@param 	value the fix16 value to be converted to integer
+@return the integer value of the input fix16, obtained by right-shifting the value by fix16_BITS
+*/
+function fix16_into_int(int a)
+{
+  return (a >> 16);
+}
+
+//#################################################################################################
+
+/**
+@brief 	Converts a floating point value represented by an integer part and a fractional part
+@		to a fix_t value and returns the result.
+@param 	integer_part the integer part of the floating point value
+@param 	fractional_part the fractional part of the floating point value
+@return the fix_t value representing the input floating point value
+*/
+
+int fix_result_float;
+int fix_float_sign;
+function fix16_from_float(int integer_part, int fractional_part)
+{
+     if(integer_part < 0)
+     	fix_float_sign = -1;
+     else
+     	fix_float_sign = 1;
+     
+     fix_result_float = fix16_from_int(abs(integer_part))
+        + fix16_sdiv(fix16_from_int(clamp(fractional_part, 0, 1000)), fix16_1000);
+    return fix_result_float * fix_float_sign;
+}
+
+//#################################################################################################
+
+/**
+@brief 	Adds two fix16 values and returns the result as a fix16 value.
+@param 	a the first fix16 value to be added
+@param 	b the second fix16 value to be added
+@return the sum of the input fix16 values as a fix16 value
+*/
+
+int sum_add; 
+
+function fix16_add(int a, int b)
+{
+  sum_add = a + b;
+	
+  // Overflow can only happen if sign of a == sign of b, and then
+  // it causes sign of sum != sign of a.
+  if (a > 0 && b > (fix16_maximum - a)) 
+  {
+     // Overflow
+     return fix16_overflow;
+  }
+  if (a < 0 && b < (fix16_maximum - a)) 
+  {
+     // Overflow
+     return fix16_overflow;
+  }
+	  
+  return sum_add;
+}
+
+int result_sadd;
+
+/* Saturating arithmetic */
+function fix16_sadd(int a, int b)
+{
+  result_sadd = fix16_add(a, b);
+	
+  if (result_sadd == fix16_overflow)
+  {
+  	if(a >= 0)
+  	  result_sadd = fix16_maximum;
+  	else
+  	  result_sadd = fix16_minimum;
+  }
+	
+  return result_sadd;
+}
+
+//#################################################################################################
+
+/**
+@brief 	Sub two fix16 values and returns the result as a fix16 value.
+@param 	a the first fix16 value to be added
+@param 	b the second fix16 value to be added
+@return the sub of the input fix16 values as a fix16 value
+*/
+
+int diff_sub = 0;
+int inv_b_sub = 0;
+function fix16_sub(int a, int b)
+{
+  diff_sub = a - b;
+
+ inv_b_sub = -b;
+  // Overflow can only happen if sign of a != sign of b, and then
+  // it causes sign of diff != sign of a.
+  if (a > 0 && inv_b_sub > (fix16_maximum - a)) 
+  {
+     // Overflow
+     return fix16_overflow;
+  }
+  if (a < 0 && inv_b_sub < (fix16_maximum - a)) 
+  {
+     // Overflow
+     return fix16_overflow;
+  }
+	  
+  return diff_sub;
+}
+
+int result_ssub = 0;
+
+function fix16_ssub(int a, int b)
+{
+  result_ssub = fix16_sub(a, b);
+
+  if (result_ssub == fix16_overflow)
+    if(result_ssub >= 0)
+      result_ssub = fix16_maximum;
+    else
+      result_ssub = fix16_minimum;
+
+  return result_ssub;
+}
+
+//#################################################################################################
+
+/**
+@brief 	Multiplies two fix16 values and returns the result as a fix16 value.
+@param 	a the first fix16 value to be multiplied
+@param 	b the second fix16 value to be multiplied
+@return the product of the input fix16 values as a fix16 value
+*/
+
+int a_mul;
+int b_mul;
+int v_a0_mul, v_a1_mul, v_a2_mul, v_a3_mul;
+int v_b0_mul, v_b1_mul, v_b2_mul, v_b3_mul;
+int low_mul;
+int mid_mul;
+int result_mul;
+
+function fix16_mul(int inArg0, int inArg1)
+{
+	if(inArg0 >= 0)
+	{
+		a_mul = inArg0;
+	}
+	else
+	{
+		a_mul = -inArg0;
+	}
+
+	if(inArg1 >= 0)
+	{
+		b_mul = inArg1;
+	}
+	else
+	{
+		b_mul = -inArg1;
+	}
+	
+	v_a0_mul = 0x000000FF & a_mul;
+	v_a1_mul = 0x000000FF & (a_mul >> 8);
+	v_a2_mul = 0x000000FF & (a_mul >> 16);
+	v_a3_mul = 0x000000FF & (a_mul >> 24);
+	
+	v_b0_mul = 0x000000FF & b_mul;
+	v_b1_mul = 0x000000FF & (b_mul >> 8);
+	v_b2_mul = 0x000000FF & (b_mul >> 16);
+	v_b3_mul = 0x000000FF & (b_mul >> 24);
+	
+
+	  
+	low_mul = 0;
+	mid_mul = 0;
+	
+	// Result column i depends on va[0..i] and vb[i..0]
+
+
+	// i = 6
+	if (v_a3_mul != 0 && v_b3_mul !=0 ) return fix16_overflow;
+
+	
+	// i = 5
+	if (v_a2_mul && v_b3_mul) mid_mul = mid_mul + ((v_a2_mul * v_b3_mul) & 0x0000FFFF);
+	if (v_a3_mul && v_b2_mul) mid_mul = mid_mul + ((v_a3_mul * v_b2_mul) & 0x0000FFFF);
+	mid_mul = mid_mul<<8;
+	
+	
+	
+	// i = 4
+	if (v_a1_mul && v_b3_mul) mid_mul = mid_mul + ((v_a1_mul * v_b3_mul) & 0x0000FFFF);
+	if (v_a2_mul && v_b2_mul) mid_mul = mid_mul + ((v_a2_mul * v_b2_mul) & 0x0000FFFF);
+	if (v_a3_mul && v_b1_mul) mid_mul = mid_mul + ((v_a3_mul * v_b1_mul) & 0x0000FFFF);
+	
+
+	if (mid_mul & 0xFF000000) return fix16_overflow;
+
+	mid_mul = mid_mul<<8;
+	
+	// i = 3
+	if (v_a0_mul && v_b3_mul) mid_mul = mid_mul + ((v_a0_mul * v_b3_mul) & 0x0000FFFF);
+	if (v_a1_mul && v_b2_mul) mid_mul = mid_mul + ((v_a1_mul * v_b2_mul) & 0x0000FFFF);
+	if (v_a2_mul && v_b1_mul) mid_mul = mid_mul + ((v_a2_mul * v_b1_mul) & 0x0000FFFF);
+	if (v_a3_mul && v_b0_mul) mid_mul = mid_mul + ((v_a3_mul * v_b0_mul) & 0x0000FFFF);
+	
+
+	if (mid_mul & 0xFF000000) return fix16_overflow;
+
+	mid_mul = mid_mul<<8;
+	
+	// i = 2
+	if (v_a0_mul && v_b2_mul) mid_mul = mid_mul + ((v_a0_mul * v_b2_mul) & 0x0000FFFF);
+	if (v_a1_mul && v_b1_mul) mid_mul = mid_mul + ((v_a1_mul * v_b1_mul) & 0x0000FFFF);
+	if (v_a2_mul && v_b0_mul) mid_mul = mid_mul + ((v_a2_mul * v_b0_mul) & 0x0000FFFF);		
+	
+	// i = 1
+	if (v_a0_mul && v_b1_mul) low_mul = low_mul + ((v_a0_mul * v_b1_mul) & 0x0000FFFF);
+	if (v_a1_mul && v_b0_mul) low_mul = low_mul + ((v_a1_mul * v_b0_mul) & 0x0000FFFF);
+	low_mul = low_mul<<8;
+	
+	// i = 0
+	if (v_a0_mul && v_b0_mul) low_mul = low_mul + ((v_a0_mul * v_b0_mul) & 0x0000FFFF);
+	
+
+	mid_mul = mid_mul + (low_mul >> 16);
+	
+
+	if (mid_mul & 0x80000000)
+		return fix16_overflow;
+
+	
+	result_mul = mid_mul;
+	
+	/* Figure out the sign of result */
+	if ((inArg0 >= 0) != (inArg1 >= 0))
+	{
+		result_mul = -result_mul;
+	}
+	
+	return result_mul;
+}
+
+
+int result_smul;
+
+function fix16_smul(int inArg0, int inArg1)
+{
+  result_smul = fix16_mul(inArg0, inArg1);
+
+  if (result_smul == fix16_overflow)
+  {
+    if ((inArg0 >= 0) == (inArg1 >= 0))
+      return fix16_maximum;
+    else
+      return fix16_minimum;
+  }
+
+  return result_smul;
+}
+
+//#################################################################################################
+
+/**
+@brief 	Divides two fix16 values and returns the result as a fix16 value.
+@param 	a the numerator fix16 value
+@param 	b the denominator fix16 value
+@return the quotient of the input fix16 values as a fix16 value
+*/
+
+int remainder_div;
+int divider_div;
+int quotient_div;
+int bit_div;
+int result_div;
+
+function fix16_div(int a, int b)
+{
+  // This uses the basic binary restoring division algorithm.
+  // It appears to be faster to do the whole division manually than
+  // trying to compose a 64-bit divide out of 32-bit divisions on
+  // platforms without hardware divide.
+
+  if (b == 0)
+    return fix16_minimum;
+
+  if(a >= 0)
+  {
+  	remainder_div = a;
+  }
+  else
+  {
+  	remainder_div = -a;
+  }
+  
+  if(b >= 0)
+  {
+  	divider_div = b;
+  }
+  else
+  {
+  	divider_div = -b;
+  }
+
+  quotient_div = 0;
+  bit_div = 0x10000;
+
+  /* The algorithm requires D >= R */
+  while (divider_div < remainder_div)
+  {
+    divider_div = divider_div<<1;
+    bit_div = bit_div<<1;
+  }
+
+  if (!bit_div)
+    return fix16_overflow;
+
+  if (divider_div & 0x80000000)
+  {
+    // Perform one step manually to avoid overflows later.
+    // We know that divider_div's bottom bit_div is 0 here.
+    if (remainder_div >= divider_div)
+    {
+      quotient_div = quotient_div | bit_div;
+      remainder_div = remainder_div - divider_div;
+    }
+    divider_div = divider_div>>1;
+    bit_div = bit_div>>1;
+  }
+
+  /* Main division loop */
+  while (bit_div && remainder_div)
+  {
+    if (remainder_div >= divider_div)
+    {
+      quotient_div = quotient_div | bit_div;
+      remainder_div = remainder_div - divider_div;
+    }
+
+    remainder_div = remainder_div<<1;
+    bit_div = bit_div>>1;
+  }
+
+  result_div = quotient_div;
+
+  /* Figure out the sign of result_div */
+  if ((a ^ b) & 0x80000000)
+  {
+
+    if (result_div == fix16_minimum)
+      return fix16_overflow;
+
+    result_div = -result_div;
+  }
+
+  return result_div;
+}
+
+int result_sdiv;
+function fix16_sdiv(int inArg0, int inArg1)
+{
+  result_sdiv = fix16_div(inArg0, inArg1);
+
+  if (result_sdiv == fix16_overflow)
+  {
+    if ((inArg0 >= 0) == (inArg1 >= 0))
+      return fix16_maximum;
+    else
+      return fix16_minimum;
+  }
+
+  return result_sdiv;
+}
+
+//#################################################################################################
+
+/**
+@brief 	Computes the absolute value of a fix16 value and returns the result as a fix16 value.
+@param 	x the input fix16 value
+@return the absolute value of the input fix16 value as a fix16 value
+*/
+function fix16_abs(int x)
+{
+    if (x < 0)
+    {
+        return -x;
+    }
+    return x;
+}
+
+//#################################################################################################
+
+/**
+@brief 	Computes the power of a fix_t base to a fix_t exponent and returns the result as a fix_t value.
+@		If the exponent is negative, the function computes the reciprocal of the base raised to the absolute 
+@		value of the exponent.
+@param 	base the base of the power operation as a fix_t value
+@param 	exponent the exponent of the power operation as a int value
+@return the result of the power operation as a fix_t value
+*/
+
+int abs_base_pow = 0;
+int abs_exponent_pow = 0;
+int sign_base_pow = 0;
+int break_pow = 0;
+int result_pow = 0;
+int new_result_pow = 0;
+int new_base = 0;
+
+function fix16_pow(int base, int exponent)
+{
+    result_pow = fix16_one;
+    
+    
+    abs_base_pow = abs(base);
+    
+    sign_base_pow = 1;
+    break_pow = 0;
+
+    if(base < 0)
+    {
+    	sign_base_pow = -1;
+    }
+    
+    abs_exponent_pow = abs(exponent);
+   	
+    while (abs_exponent_pow)
+    {
+        if (abs_exponent_pow & 1)
+        {
+            // Check for overflow
+            new_result_pow = fix16_smul(result_pow, abs_base_pow);
+            if (new_result_pow < result_pow || new_result_pow < abs_base_pow)
+            {
+                // Overflow occurred, return the maximum value
+                result_pow =  fix16_maximum;
+                break_pow = 1;
+            }
+            else
+            {
+            	result_pow = new_result_pow;
+            }
+        }
+        
+        if(!break_pow)
+        {
+	        // Check for overflow
+	        new_base = fix16_smul(abs_base_pow, abs_base_pow);
+	        if (new_base < abs_base_pow)
+	        {
+	            // Overflow occurred, return the maximum value
+	            result_pow =  fix16_maximum;
+	            break_pow = 1;
+	        }
+	        else
+	        {
+				abs_base_pow = new_base;
+	        	abs_exponent_pow = abs_exponent_pow>> 1;
+	        }  
+        }
+        else
+        {
+        	abs_exponent_pow = 0;
+        }
+    }
+    
+    if(exponent < 0)
+    {
+    	if(break_pow)
+    		return 0;
+    	else
+    		return fix16_sdiv(fix16_one, result_pow ) * sign_base_pow;
+    }
+    
+    return result_pow * sign_base_pow;
+}
+
+//#################################################################################################
+
+/**
+@brief 	Computes the square root of a fix16 value and returns the result as a fix16 value.
+@		If the input value is negative, returns 0.
+@param 	x the input fix16 value
+@return the square root of the input fix16 value as a fix16 value
+*/
+int neg_sqrt;
+int num_sqrt;
+int result_sqrt;
+int bit_sqrt;
+int n_sqrt;
+
+function fix16_sqrt(int inValue)
+{
+  if(inValue < 0)
+  	neg_sqrt = 1;
+  else
+  	neg_sqrt = 0;
+  	
+  if(neg_sqrt)
+  	num_sqrt = -inValue;
+  else
+  	num_sqrt = inValue;
+  
+  result_sqrt = 0;
+
+  // Many numbers will be less than 15, so
+  // this gives a good balance between time spent
+  // in if vs. time spent in the while loop
+  // when searching for the starting value.
+  if (num_sqrt & 0xFFF00000)
+    bit_sqrt = 1 << 30;
+  else
+    bit_sqrt = 1 << 18;
+
+  while (bit_sqrt > num_sqrt)
+    bit_sqrt = bit_sqrt>>2;
+
+  // The main part is executed twice, in order to avoid
+  // using 64 bit_sqrt values in computations.
+  for (n_sqrt = 0; n_sqrt < 2; n_sqrt++)
+  {
+    // First we get the top 24 bit_sqrts of the answer.
+    while (bit_sqrt)
+    {
+      if (num_sqrt >= result_sqrt + bit_sqrt)
+      {
+        num_sqrt = num_sqrt - (result_sqrt + bit_sqrt);
+        result_sqrt = (result_sqrt >> 1) + bit_sqrt;
+      } else
+      {
+        result_sqrt = (result_sqrt >> 1);
+      }
+      bit_sqrt = bit_sqrt>>2;
+    }
+
+    if (n_sqrt == 0)
+    {
+      // Then process it again to get the lowest 8 bit_sqrts.
+      if (num_sqrt > 65535)
+      {
+        // The remainder 'num_sqrt' is too large to be shifted left
+        // by 16, so we have to add 1 to result_sqrt manually and
+        // adjust 'num_sqrt' accordingly.
+        // num_sqrt = a - (result_sqrt + 0.5)^2
+        //   = num_sqrt + result_sqrt^2 - (result_sqrt + 0.5)^2
+        //   = num_sqrt - result_sqrt - 0.5
+        num_sqrt = num_sqrt - result_sqrt;
+        num_sqrt = (num_sqrt << 16) - 0x8000;
+        result_sqrt = (result_sqrt << 16) + 0x8000;
+      } else
+      {
+        num_sqrt = num_sqrt<<16;
+        result_sqrt = result_sqrt<<16;
+      }
+
+      bit_sqrt = 1 << 14;
+    }
+  }
+
+  if(neg_sqrt)  
+  	result_sqrt = -result_sqrt;
+  
+  
+  return result_sqrt;
+}
+
+//#################################################################################################
+
+/**
+@brief 	Computes exponential of a fix16 value and returns the result as a fix16 value.
+@param 	x the input fix16 value
+@return the exponentialof the input fix16 value as a fix16 value
+*/
+
+int neg_exp;
+int result_exp;
+int term_exp;
+int i_exp;
+
+function fix16_exp(int inValue)
+{
+  if (inValue == 0)
+    return fix16_one;
+  if (inValue == fix16_one)
+    return fix16_e;
+  if (inValue >= 681391)
+    return fix16_maximum;
+  if (inValue <= -772243)
+    return 0;
+
+  if(inValue < 0)
+  	neg_exp = 1;
+  else
+  	neg_exp = 0;
+  	
+  if (neg_exp)
+    inValue = -inValue;
+
+  result_exp = inValue + fix16_one;
+  term_exp = inValue;
+
+  for (i_exp = 2; i_exp < 30; i_exp++)
+  {
+    term_exp = fix16_mul(term_exp, fix16_div(inValue, fix16_from_int(i_exp)));
+    result_exp = result_exp + term_exp;
+
+    if ((term_exp < 500) && ((i_exp > 15) || (term_exp < 20)))
+    {
+    	i_exp = 100;
+    }
+  }
+
+  if (neg_exp)
+    result_exp = fix16_div(fix16_one, result_exp);
+
+  return result_exp;
+}
+
+//#################################################################################################
+
+/**
+@brief 	Computes  the natural logarithm (ln) of a fix16 value and returns the result as a fix16 value.
+@		If the input value is negative, returns MIN.
+@param 	x the input fix16 value
+@return the the natural logarithm (ln) of the input fix16 value as a fix16 value
+*/
+int guess_exp 
+int delta_exp;
+int scaling_exp;
+int count_exp;
+int e_exp;
+int e_to_fourth = 3578144;
+
+function fix16_ln(int inValue)
+{
+  guess_exp = fix16_from_int(2);
+  delta_exp = 0;
+  scaling_exp = 0;
+  count_exp = 0;
+
+  if (inValue <= 0)
+    return fix16_minimum;
+
+  // Bring the value to the most accurate range (1 < x < 100)
+  e_to_fourth = 3578144;
+  while (inValue > fix16_from_int(100))
+  {
+    inValue = fix16_div(inValue, e_to_fourth);
+    scaling_exp = scaling_exp + 4;
+  }
+
+  while (inValue < fix16_one)
+  {
+    inValue = fix16_mul(inValue, e_to_fourth);
+    scaling_exp = scaling_exp - 4;
+  }
+
+  do
+  {
+    // Solving e_exp(x) = y using Newton's method
+    // f(x) = e_exp(x) - y
+    // f'(x) = e_exp(x)
+    e_exp = fix16_exp(guess_exp);
+    delta_exp = fix16_div(inValue - e_exp, e_exp);
+
+    // It's unlikely that logarithm is very large, so avoid overshooting.
+    if (delta_exp > fix16_from_int(3))
+      delta_exp = fix16_from_int(3);
+
+    guess_exp = guess_exp + delta_exp;
+  } while ((count_exp++ < 10) && ((delta_exp > 1) || (delta_exp < -1)));
+
+  return guess_exp + fix16_from_int(scaling_exp);
+}
+
+//#################################################################################################
+
+/**
+@brief 	Computes  log 10 of a fix_t value and returns the result as a fix_t value.
+@		If the input value is negative, returns FIX_MIN.
+@param 	x the input fix_t value
+@return the the natural logarithm (ln) of the input fix_t value as a fix_t value
+*/
+function fix16_log(int x_log) 
+{
+    return fix16_sdiv(fix16_ln(x_log), fix16_ln(fix16_from_int(10))) ;
+}
+
+//#################################################################################################
+
+/**
+@brief 	Computes  mod a fix_t value and returns the result as a fix_t value.
+@param 	x the input fix_t value
+@param 	x the input fix_t value
+@return mod value as a fix_t value
+*/
+function fix16_mod(int x, int y)
+{
+  return x%y;
+}
+
+//#################################################################################################
+
+const int32 Lookup_Table_sin[] =
+{
+	0x0, 0x477, 0x8ef, 0xd65, 0x11db, 0x164f, 0x1ac2, 0x1f32, 0x23a0, 0x280c, 0x2c74, 
+	0x30d8, 0x3539, 0x3996, 0x3dee, 0x4241, 0x4690, 0x4ad8, 0x4f1b, 0x5358, 0x578e, 
+	0x5bbe, 0x5fe6, 0x6406, 0x681f, 0x6c30, 0x7039, 0x7438, 0x782f, 0x7c1c, 0x8000, 
+	0x83d9, 0x87a8, 0x8b6d, 0x8f27, 0x92d5, 0x9679, 0x9a10, 0x9d9b, 0xa11b, 0xa48d, 
+	0xa7f3, 0xab4c, 0xae97, 0xb1d5, 0xb504, 0xb826, 0xbb39, 0xbe3e, 0xc134, 0xc41b, 
+	0xc6f3, 0xc9bb, 0xcc73, 0xcf1b, 0xd1b3, 0xd43b, 0xd6b3, 0xd919, 0xdb6f, 0xddb3, 
+	0xdfe7, 0xe208, 0xe419, 0xe617, 0xe803, 0xe9de, 0xeba6, 0xed5b, 0xeeff, 0xf08f, 
+	0xf20d, 0xf378, 0xf4d0, 0xf615, 0xf746, 0xf865, 0xf970, 0xfa67, 0xfb4b, 0xfc1c, 
+	0xfcd9, 0xfd82, 0xfe17, 0xfe98, 0xff06, 0xff60, 0xffa6, 0xffd8, 0xfff6, 0x10000, 
+	0xfff6, 0xffd8, 0xffa6, 0xff60, 0xff06, 0xfe98, 0xfe17, 0xfd82, 0xfcd9, 0xfc1c, 
+	0xfb4b, 0xfa67, 0xf970, 0xf865, 0xf746, 0xf615, 0xf4d0, 0xf378, 0xf20d, 0xf08f, 
+	0xeeff, 0xed5b, 0xeba6, 0xe9de, 0xe803, 0xe617, 0xe419, 0xe208, 0xdfe7, 0xddb3, 
+	0xdb6f, 0xd919, 0xd6b3, 0xd43b, 0xd1b3, 0xcf1b, 0xcc73, 0xc9bb, 0xc6f3, 0xc41b, 
+	0xc134, 0xbe3e, 0xbb39, 0xb826, 0xb504, 0xb1d5, 0xae97, 0xab4c, 0xa7f3, 0xa48d, 
+	0xa11b, 0x9d9b, 0x9a10, 0x9679, 0x92d5, 0x8f27, 0x8b6d, 0x87a8, 0x83d9, 0x8000, 
+	0x7c1c, 0x782f, 0x7438, 0x7039, 0x6c30, 0x681f, 0x6406, 0x5fe6, 0x5bbe, 0x578e, 
+	0x5358, 0x4f1b, 0x4ad8, 0x4690, 0x4241, 0x3dee, 0x3996, 0x3539, 0x30d8, 0x2c74, 
+	0x280c, 0x23a0, 0x1f32, 0x1ac2, 0x164f, 0x11db, 0xd65, 0x8ef, 0x477, 0x0, 
+	0xfffffb89, 0xfffff711, 0xfffff29b, 0xffffee25, 0xffffe9b1, 0xffffe53e, 0xffffe0ce, 0xffffdc60, 0xffffd7f4, 0xffffd38c, 
+	0xffffcf28, 0xffffcac7, 0xffffc66a, 0xffffc212, 0xffffbdbf, 0xffffb970, 0xffffb528, 0xffffb0e5, 0xffffaca8, 0xffffa872, 
+	0xffffa442, 0xffffa01a, 0xffff9bfa, 0xffff97e1, 0xffff93d0, 0xffff8fc7, 0xffff8bc8, 0xffff87d1, 0xffff83e4, 0xffff8000, 
+	0xffff7c27, 0xffff7858, 0xffff7493, 0xffff70d9, 0xffff6d2b, 0xffff6987, 0xffff65f0, 0xffff6265, 0xffff5ee5, 0xffff5b73, 
+	0xffff580d, 0xffff54b4, 0xffff5169, 0xffff4e2b, 0xffff4afc, 0xffff47da, 0xffff44c7, 0xffff41c2, 0xffff3ecc, 0xffff3be5, 
+	0xffff390d, 0xffff3645, 0xffff338d, 0xffff30e5, 0xffff2e4d, 0xffff2bc5, 0xffff294d, 0xffff26e7, 0xffff2491, 0xffff224d, 
+	0xffff2019, 0xffff1df8, 0xffff1be7, 0xffff19e9, 0xffff17fd, 0xffff1622, 0xffff145a, 0xffff12a5, 0xffff1101, 0xffff0f71, 
+	0xffff0df3, 0xffff0c88, 0xffff0b30, 0xffff09eb, 0xffff08ba, 0xffff079b, 0xffff0690, 0xffff0599, 0xffff04b5, 0xffff03e4, 
+	0xffff0327, 0xffff027e, 0xffff01e9, 0xffff0168, 0xffff00fa, 0xffff00a0, 0xffff005a, 0xffff0028, 0xffff000a, 0xffff0000, 
+	0xffff000a, 0xffff0028, 0xffff005a, 0xffff00a0, 0xffff00fa, 0xffff0168, 0xffff01e9, 0xffff027e, 0xffff0327, 0xffff03e4, 
+	0xffff04b5, 0xffff0599, 0xffff0690, 0xffff079b, 0xffff08ba, 0xffff09eb, 0xffff0b30, 0xffff0c88, 0xffff0df3, 0xffff0f71, 
+	0xffff1101, 0xffff12a5, 0xffff145a, 0xffff1622, 0xffff17fd, 0xffff19e9, 0xffff1be7, 0xffff1df8, 0xffff2019, 0xffff224d, 
+	0xffff2491, 0xffff26e7, 0xffff294d, 0xffff2bc5, 0xffff2e4d, 0xffff30e5, 0xffff338d, 0xffff3645, 0xffff390d, 0xffff3be5, 
+	0xffff3ecc, 0xffff41c2, 0xffff44c7, 0xffff47da, 0xffff4afc, 0xffff4e2b, 0xffff5169, 0xffff54b4, 0xffff580d, 0xffff5b73, 
+	0xffff5ee5, 0xffff6265, 0xffff65f0, 0xffff6987, 0xffff6d2b, 0xffff70d9, 0xffff7493, 0xffff7858, 0xffff7c27, 0xffff8000, 
+	0xffff83e4, 0xffff87d1, 0xffff8bc8, 0xffff8fc7, 0xffff93d0, 0xffff97e1, 0xffff9bfa, 0xffffa01a, 0xffffa442, 0xffffa872, 
+	0xffffaca8, 0xffffb0e5, 0xffffb528, 0xffffb970, 0xffffbdbf, 0xffffc212, 0xffffc66a, 0xffffcac7, 0xffffcf28, 0xffffd38c, 
+	0xffffd7f4, 0xffffdc60, 0xffffe0ce, 0xffffe53e, 0xffffe9b1, 0xffffee25, 0xfffff29b, 0xfffff711, 0xfffffb89, 0x0
+};
+
+const int32 Lookup_Table_cos[] =
+{
+	0x10000, 0xfff6, 0xffd8, 0xffa6, 0xff60, 0xff06, 0xfe98, 0xfe17, 0xfd82, 0xfcd9, 0xfc1c, 
+	0xfb4b, 0xfa67, 0xf970, 0xf865, 0xf746, 0xf615, 0xf4d0, 0xf378, 0xf20d, 0xf08f, 
+	0xeeff, 0xed5b, 0xeba6, 0xe9de, 0xe803, 0xe617, 0xe419, 0xe208, 0xdfe7, 0xddb3, 
+	0xdb6f, 0xd919, 0xd6b3, 0xd43b, 0xd1b3, 0xcf1b, 0xcc73, 0xc9bb, 0xc6f3, 0xc41b, 
+	0xc134, 0xbe3e, 0xbb39, 0xb826, 0xb504, 0xb1d5, 0xae97, 0xab4c, 0xa7f3, 0xa48d, 
+	0xa11b, 0x9d9b, 0x9a10, 0x9679, 0x92d5, 0x8f27, 0x8b6d, 0x87a8, 0x83d9, 0x8000, 
+	0x7c1c, 0x782f, 0x7438, 0x7039, 0x6c30, 0x681f, 0x6406, 0x5fe6, 0x5bbe, 0x578e, 
+	0x5358, 0x4f1b, 0x4ad8, 0x4690, 0x4241, 0x3dee, 0x3996, 0x3539, 0x30d8, 0x2c74, 
+	0x280c, 0x23a0, 0x1f32, 0x1ac2, 0x164f, 0x11db, 0xd65, 0x8ef, 0x477, 0x0, 
+	0xfffffb89, 0xfffff711, 0xfffff29b, 0xffffee25, 0xffffe9b1, 0xffffe53e, 0xffffe0ce, 0xffffdc60, 0xffffd7f4, 0xffffd38c, 
+	0xffffcf28, 0xffffcac7, 0xffffc66a, 0xffffc212, 0xffffbdbf, 0xffffb970, 0xffffb528, 0xffffb0e5, 0xffffaca8, 0xffffa872, 
+	0xffffa442, 0xffffa01a, 0xffff9bfa, 0xffff97e1, 0xffff93d0, 0xffff8fc7, 0xffff8bc8, 0xffff87d1, 0xffff83e4, 0xffff8000, 
+	0xffff7c27, 0xffff7858, 0xffff7493, 0xffff70d9, 0xffff6d2b, 0xffff6987, 0xffff65f0, 0xffff6265, 0xffff5ee5, 0xffff5b73, 
+	0xffff580d, 0xffff54b4, 0xffff5169, 0xffff4e2b, 0xffff4afc, 0xffff47da, 0xffff44c7, 0xffff41c2, 0xffff3ecc, 0xffff3be5, 
+	0xffff390d, 0xffff3645, 0xffff338d, 0xffff30e5, 0xffff2e4d, 0xffff2bc5, 0xffff294d, 0xffff26e7, 0xffff2491, 0xffff224d, 
+	0xffff2019, 0xffff1df8, 0xffff1be7, 0xffff19e9, 0xffff17fd, 0xffff1622, 0xffff145a, 0xffff12a5, 0xffff1101, 0xffff0f71, 
+	0xffff0df3, 0xffff0c88, 0xffff0b30, 0xffff09eb, 0xffff08ba, 0xffff079b, 0xffff0690, 0xffff0599, 0xffff04b5, 0xffff03e4, 
+	0xffff0327, 0xffff027e, 0xffff01e9, 0xffff0168, 0xffff00fa, 0xffff00a0, 0xffff005a, 0xffff0028, 0xffff000a, 0xffff0000, 
+	0xffff000a, 0xffff0028, 0xffff005a, 0xffff00a0, 0xffff00fa, 0xffff0168, 0xffff01e9, 0xffff027e, 0xffff0327, 0xffff03e4, 
+	0xffff04b5, 0xffff0599, 0xffff0690, 0xffff079b, 0xffff08ba, 0xffff09eb, 0xffff0b30, 0xffff0c88, 0xffff0df3, 0xffff0f71, 
+	0xffff1101, 0xffff12a5, 0xffff145a, 0xffff1622, 0xffff17fd, 0xffff19e9, 0xffff1be7, 0xffff1df8, 0xffff2019, 0xffff224d, 
+	0xffff2491, 0xffff26e7, 0xffff294d, 0xffff2bc5, 0xffff2e4d, 0xffff30e5, 0xffff338d, 0xffff3645, 0xffff390d, 0xffff3be5, 
+	0xffff3ecc, 0xffff41c2, 0xffff44c7, 0xffff47da, 0xffff4afc, 0xffff4e2b, 0xffff5169, 0xffff54b4, 0xffff580d, 0xffff5b73, 
+	0xffff5ee5, 0xffff6265, 0xffff65f0, 0xffff6987, 0xffff6d2b, 0xffff70d9, 0xffff7493, 0xffff7858, 0xffff7c27, 0xffff8000, 
+	0xffff83e4, 0xffff87d1, 0xffff8bc8, 0xffff8fc7, 0xffff93d0, 0xffff97e1, 0xffff9bfa, 0xffffa01a, 0xffffa442, 0xffffa872, 
+	0xffffaca8, 0xffffb0e5, 0xffffb528, 0xffffb970, 0xffffbdbf, 0xffffc212, 0xffffc66a, 0xffffcac7, 0xffffcf28, 0xffffd38c, 
+	0xffffd7f4, 0xffffdc60, 0xffffe0ce, 0xffffe53e, 0xffffe9b1, 0xffffee25, 0xfffff29b, 0xfffff711, 0xfffffb89, 0x0, 
+	0x477, 0x8ef, 0xd65, 0x11db, 0x164f, 0x1ac2, 0x1f32, 0x23a0, 0x280c, 0x2c74, 
+	0x30d8, 0x3539, 0x3996, 0x3dee, 0x4241, 0x4690, 0x4ad8, 0x4f1b, 0x5358, 0x578e, 
+	0x5bbe, 0x5fe6, 0x6406, 0x681f, 0x6c30, 0x7039, 0x7438, 0x782f, 0x7c1c, 0x8000, 
+	0x83d9, 0x87a8, 0x8b6d, 0x8f27, 0x92d5, 0x9679, 0x9a10, 0x9d9b, 0xa11b, 0xa48d, 
+	0xa7f3, 0xab4c, 0xae97, 0xb1d5, 0xb504, 0xb826, 0xbb39, 0xbe3e, 0xc134, 0xc41b, 
+	0xc6f3, 0xc9bb, 0xcc73, 0xcf1b, 0xd1b3, 0xd43b, 0xd6b3, 0xd919, 0xdb6f, 0xddb3, 
+	0xdfe7, 0xe208, 0xe419, 0xe617, 0xe803, 0xe9de, 0xeba6, 0xed5b, 0xeeff, 0xf08f, 
+	0xf20d, 0xf378, 0xf4d0, 0xf615, 0xf746, 0xf865, 0xf970, 0xfa67, 0xfb4b, 0xfc1c, 
+	0xfcd9, 0xfd82, 0xfe17, 0xfe98, 0xff06, 0xff60, 0xffa6, 0xffd8, 0xfff6, 0x10000
+};
+
+//#################################################################################################
+
+/**
+@brief 	Computes the sine of int degree angle and returns the result as a fix16 value.
+@param 	deg_angle the angle in degrees as a int value
+@return the sine of the input angle as a fix16 value
+*/
+function fix16_sin(int deg_angle)
+{
+    return Lookup_Table_sin[deg_angle]; 
+}
+
+//#################################################################################################
+
+/**
+@brief 	Computes the cosinus of int degree angle and returns the result as a fix16 value.
+@param 	deg_angle the angle in degrees as a int value
+@return the sine of the input angle as a fix16 value
+*/
+
+function fix16_cos(int deg_angle)
+{
+	return Lookup_Table_cos[deg_angle];
+}
+
+//#################################################################################################
+//###################################### Sweet_EviL_14 2023 #######################################
+//#################################################################################################

@@ -1,0 +1,425 @@
+int delay_duration = 40;
+int sprint_block = 0;
+int STICK_DOWN_VALUE = 100;
+int remap_square_active = 0;
+int menu_enabled = 0;
+int page = 1;
+int menuSelection;
+int pageChg_s;
+int numpgs = 5;
+int goto_active = 0;
+int goto_delay = 45;
+int goto_hold_ry = -100;
+int goto_hold_rx = -20;
+int goto_enabled = 1;
+int square_is_remap = 0;
+int meter_dunk_active = 0;
+
+int anim_timer = 0;
+int p = 0;
+int cb_x[5];
+int cb_y[5];
+int t_x;
+int t_y;
+
+int current_profile = 0;
+
+const string profiles[] = {
+    "5'9", "5'10", "5'11", "6'0", "6'1", 
+    "6'2", "6'3", "6'4", "6'5", "6'6", 
+    "6'7", "6'8", "6'9", "6'10", "6'11", 
+    "7'0", "7'1", "7'2", "7'3", "7'4"
+};
+
+const string menu_header[] = {
+    "Profile",
+    "Tempo Speed",
+    "Remap Stick",
+    "Shot Style",
+    "Dunk Meter"
+};
+
+const string shotMode[] = {
+    "Hop",
+    "GoTo And Fades"
+};
+
+const string onOff[] = {
+    "OFF",
+    "ON"
+};
+
+const string sticks[] = {
+    "L3",
+    "R3"
+};
+
+init {
+    if (get_pvar(0, 0, 1, 0) == 0) {
+        set_pvar(0, 1);
+        for (p = 0; p < 20; p++) {
+            set_pvar(p + 2, 40);
+        }
+    }
+
+    current_profile = get_pvar(1, 0, 19, 0);
+    delay_duration = get_pvar(current_profile + 2, 0, 300, 40);
+
+    set_led(LED_1, 1);
+    set_led(LED_2, 1);
+    set_led(LED_3, 0);
+    set_led(LED_4, 0);
+
+    cb_x[0] = 10; cb_y[0] = 0;
+    cb_x[1] = 40; cb_y[1] = 20;
+    cb_x[2] = 70; cb_y[2] = 40;
+    cb_x[3] = 100; cb_y[3] = 10;
+    cb_x[4] = 120; cb_y[4] = 50;
+}
+
+main {
+    anim_timer += get_rtime();
+    if (anim_timer > 50) {
+        anim_timer = 0;
+        for (p = 0; p < 5; p++) {
+            cb_y[p] += 2;
+            cb_x[p] += 1;
+            if (cb_y[p] > 64) {
+                cb_y[p] = -5;
+                cb_x[p] = (cb_x[p] * 3 + 17) % 128;
+            }
+        }
+    }
+
+    if (get_val(PS4_L2) && event_press(PS4_OPTIONS)) {
+        menu_enabled = !menu_enabled;
+        cls_oled(OLED_BLACK);
+
+        if (menu_enabled) {
+            page = 1;
+        }
+    }
+
+    if (menu_enabled) {
+        cls_oled(OLED_BLACK);
+        
+        line_oled(0, 0, 127, 0, 1, 1);
+        line_oled(0, 63, 127, 63, 1, 1);
+        line_oled(0, 0, 0, 63, 1, 1);
+        line_oled(127, 0, 127, 63, 1, 1);
+        line_oled(0, 18, 127, 18, 1, 1);
+
+        for (p = 0; p < 5; p++) {
+            t_x = cb_x[p];
+            t_y = cb_y[p];
+            pixel_oled(t_x, t_y, OLED_WHITE);
+            pixel_oled(t_x + 1, t_y, OLED_WHITE);
+            pixel_oled(t_x, t_y + 1, OLED_WHITE);
+            pixel_oled(t_x + 1, t_y + 1, OLED_WHITE);
+        }
+
+        print(
+            center_x(get_string_length(menu_header[page - 1]), 6),
+            6,
+            OLED_FONT_SMALL,
+            OLED_WHITE,
+            menu_header[page - 1]
+        );
+
+        if (get_val(PS4_L2) && event_press(PS4_LEFT))  page--;
+        if (get_val(PS4_L2) && event_press(PS4_RIGHT)) page++;
+
+        if (page < 1) page = 1;
+        if (page > numpgs) page = numpgs;
+
+        if (page == 1) {
+            print(
+                center_x(get_string_length(profiles[current_profile]), 8),
+                32,
+                OLED_FONT_MEDIUM,
+                OLED_WHITE,
+                profiles[current_profile]
+            );
+
+            if (get_val(PS4_L2)) {
+                if (event_press(PS4_UP)) {
+                    current_profile++;
+                    if (current_profile > 19) current_profile = 0;
+                    delay_duration = get_pvar(current_profile + 2, 0, 300, 40);
+                }
+                if (event_press(PS4_DOWN)) {
+                    current_profile--;
+                    if (current_profile < 0) current_profile = 19;
+                    delay_duration = get_pvar(current_profile + 2, 0, 300, 40);
+                }
+                if (event_release(PS4_UP) || event_release(PS4_DOWN)) {
+                    set_pvar(1, current_profile);
+                }
+            }
+        }
+
+        if (page == 2) {
+            NumberToStringXY(delay_duration, FindDigits(delay_duration), 32);
+
+            if (get_val(PS4_L2)) {
+                if (event_press(PS4_UP)) {
+                    delay_duration++;
+                    if (delay_duration > 300) delay_duration = 300;
+                }
+                if (event_press(PS4_DOWN)) {
+                    delay_duration--;
+                    if (delay_duration < 0) delay_duration = 0;
+                }
+                if (event_release(PS4_UP) || event_release(PS4_DOWN)) {
+                    set_pvar(current_profile + 2, delay_duration);
+                }
+            }
+
+            if (delay_duration < 0)   delay_duration = 0;
+            if (delay_duration > 300) delay_duration = 300;
+        }
+
+        if (page == 3) {
+            print(
+                center_x(get_string_length(sticks[remap_square_active]), 8),
+                32,
+                OLED_FONT_MEDIUM,
+                OLED_WHITE,
+                sticks[remap_square_active]
+            );
+
+            if (get_val(PS4_L2) && event_press(PS4_UP))   remap_square_active = 1;
+            if (get_val(PS4_L2) && event_press(PS4_DOWN)) remap_square_active = 0;
+        }
+        
+        if (page == 4) {
+            print(
+                center_x(get_string_length(shotMode[goto_enabled]), 6),
+                32,
+                OLED_FONT_SMALL,
+                OLED_WHITE,
+                shotMode[goto_enabled]
+            );
+
+            if (get_val(PS4_L2) && event_press(PS4_UP))   goto_enabled = 1; 
+            if (get_val(PS4_L2) && event_press(PS4_DOWN)) goto_enabled = 0; 
+        }
+
+        if (page == 5) {
+            print(
+                center_x(get_string_length(onOff[meter_dunk_active]), 6),
+                32,
+                OLED_FONT_SMALL,
+                OLED_WHITE,
+                onOff[meter_dunk_active]
+            );
+
+            if (get_val(PS4_L2) && event_press(PS4_UP))   meter_dunk_active = 1; 
+            if (get_val(PS4_L2) && event_press(PS4_DOWN)) meter_dunk_active = 0; 
+        }
+    }
+
+    square_is_remap = 0;
+
+    if (remap_square_active == 0) {
+        if (get_val(PS4_L3)) {
+            set_val(PS4_SQUARE, 100);
+            square_is_remap = 1;
+        }
+    }
+    else {
+        if (get_val(PS4_R3)) {
+            set_val(PS4_SQUARE, 100);
+            square_is_remap = 1;
+        }
+    }
+
+    if (get_val(PS4_SQUARE) && !square_is_remap) {
+        if (goto_enabled && get_val(PS4_R2)) goto_active = 1;
+        else                                 goto_active = 0;
+
+        if (goto_active) {
+            set_val(PS4_RY, goto_hold_ry);
+            set_val(PS4_RX, goto_hold_rx);
+        } else {
+            set_val(PS4_RY, STICK_DOWN_VALUE);
+            set_val(PS4_RX, 0);
+        }
+
+        set_val(PS4_SQUARE, 0);
+    }
+
+    if (event_release(PS4_SQUARE) && !square_is_remap) {
+        if (goto_active) combo_run(goto_release);
+        else             combo_run(flick_up_rs_smooth);
+
+        goto_active = 0;
+    }
+
+    if (meter_dunk_active) {
+        if (get_val(PS4_L1)) {
+            set_val(PS4_RY, 100);
+            set_val(PS4_R2, 100);
+        } else if (event_release(PS4_L1)) {
+            set_val(PS4_RY, 0);
+            set_val(PS4_R2, 0);
+        }
+    }
+
+    if (!menu_enabled) {
+        cls_oled(OLED_BLACK);
+        myPrint();
+        
+        for (p = 0; p < 5; p++) {
+            t_x = cb_x[p];
+            t_y = cb_y[p];
+            pixel_oled(t_x, t_y, OLED_WHITE);
+            pixel_oled(t_x + 1, t_y, OLED_WHITE);
+            pixel_oled(t_x, t_y + 1, OLED_WHITE);
+            pixel_oled(t_x + 1, t_y + 1, OLED_WHITE);
+        }
+    }
+}
+
+combo flick_up_rs_smooth {
+    sprint_block = 1;
+
+    set_val(PS4_RY, 10);
+    set_val(PS4_RX, 50);
+    wait(10);   
+
+    wait(delay_duration);
+
+    set_val(PS4_RY, -100);
+    set_val(PS4_RX, 0);
+    wait(175);
+
+    set_val(PS4_RY, 0);
+    set_val(PS4_RX, 0);
+
+    sprint_block = 0;
+}
+
+combo goto_release {
+    set_val(PS4_RY, 0);
+    set_val(PS4_RX, -20);
+    wait(goto_delay);
+
+    set_val(PS4_RY, 95);     
+    set_val(PS4_RX, -25);
+    wait(120);
+
+    set_val(PS4_RY, 0);
+    set_val(PS4_RX, 0);
+}
+
+function center_x(f_chars, f_font) {
+    return (OLED_WIDTH / 2) - ((f_chars * f_font) / 2);
+}
+
+int bufferIndex, digitIndex, charIndex;
+
+function NumberToStringXY(f_val, f_digits, posY) {
+    bufferIndex = 1; 
+    digitIndex = 10000;
+
+    if (f_val < 0) {
+        putc_oled(bufferIndex, 45);
+        bufferIndex += 1;
+        f_val = abs(f_val);
+    }
+
+    for (charIndex = 5; charIndex >= 1; charIndex--) {
+        if (f_digits >= charIndex) {
+            putc_oled(bufferIndex, (f_val / digitIndex) + 48);
+            f_val %= digitIndex;
+            bufferIndex++;
+        }
+        digitIndex /= 10;
+    }
+
+    puts_oled(
+        center_x(bufferIndex - 1, 8),   
+        posY,
+        OLED_FONT_MEDIUM,                
+        bufferIndex - 1,
+        OLED_WHITE
+    );
+}
+
+int logVal;
+function FindDigits(num) { 
+    logVal = 0; 
+    do { 
+        num /= 10; 
+        logVal++; 
+    } while (num); 
+    return logVal; 
+}
+
+int stringLength;
+function get_string_length(offset) { 
+    stringLength = 0; 
+    while (duint8(offset++)) { 
+        stringLength++; 
+    } 
+    return stringLength + 1; 
+}
+
+function myPrint(){
+    line_oled(7, 3, 8, 3, 1, 1); pixel_oled(25, 3, 1);
+    line_oled(5, 4, 8, 4, 1, 1); pixel_oled(13, 4, 1); line_oled(16, 4, 17, 4, 1, 1); pixel_oled(19, 4, 1); line_oled(21, 4, 26, 4, 1, 1); line_oled(29, 4, 31, 4, 1, 1); line_oled(36, 4, 38, 4, 1, 1); line_oled(40, 4, 41, 4, 1, 1); line_oled(45, 4, 46, 4, 1, 1); line_oled(50, 4, 52, 4, 1, 1); line_oled(58, 4, 60, 4, 1, 1); line_oled(67, 4, 69, 4, 1, 1); pixel_oled(72, 4, 1);
+    line_oled(5, 5, 7, 5, 1, 1); line_oled(9, 5, 10, 5, 1, 1); pixel_oled(12, 5, 1); line_oled(16, 5, 23, 5, 1, 1); pixel_oled(25, 5, 1); line_oled(28, 5, 31, 5, 1, 1); line_oled(35, 5, 37, 5, 1, 1); line_oled(39, 5, 42, 5, 1, 1); line_oled(44, 5, 48, 5, 1, 1); pixel_oled(50, 5, 1); line_oled(52, 5, 53, 5, 1, 1); line_oled(58, 5, 62, 5, 1, 1); line_oled(67, 5, 69, 5, 1, 1); line_oled(71, 5, 73, 5, 1, 1); line_oled(77, 5, 78, 5, 1, 1); pixel_oled(85, 5, 1);
+    line_oled(5, 6, 6, 6, 1, 1); line_oled(8, 6, 12, 6, 1, 1); line_oled(18, 6, 20, 6, 1, 1); line_oled(22, 6, 24, 6, 1, 1); line_oled(28, 6, 33, 6, 1, 1); line_oled(39, 6, 43, 6, 1, 1); line_oled(45, 6, 53, 6, 1, 1); line_oled(56, 6, 58, 6, 1, 1); line_oled(60, 6, 63, 6, 1, 1); line_oled(65, 6, 73, 6, 1, 1); line_oled(76, 6, 79, 6, 1, 1); line_oled(84, 6, 86, 6, 1, 1);
+    line_oled(6, 7, 11, 7, 1, 1); line_oled(14, 7, 15, 7, 1, 1); line_oled(18, 7, 19, 7, 1, 1); line_oled(21, 7, 22, 7, 1, 1); pixel_oled(24, 7, 1); line_oled(26, 7, 27, 7, 1, 1); line_oled(30, 7, 34, 7, 1, 1); line_oled(38, 7, 42, 7, 1, 1); line_oled(45, 7, 51, 7, 1, 1); line_oled(56, 7, 62, 7, 1, 1); line_oled(65, 7, 71, 7, 1, 1); pixel_oled(78, 7, 1); line_oled(83, 7, 85, 7, 1, 1); line_oled(91, 7, 93, 7, 1, 1);
+    line_oled(6, 8, 8, 8, 1, 1); line_oled(10, 8, 15, 8, 1, 1); line_oled(23, 8, 27, 8, 1, 1); line_oled(29, 8, 30, 8, 1, 1); line_oled(32, 8, 35, 8, 1, 1); line_oled(38, 8, 43, 8, 1, 1); line_oled(45, 8, 47, 8, 1, 1); line_oled(49, 8, 50, 8, 1, 1); line_oled(57, 8, 60, 8, 1, 1); line_oled(65, 8, 69, 8, 1, 1); line_oled(72, 8, 73, 8, 1, 1); line_oled(79, 8, 80, 8, 1, 1); pixel_oled(84, 8, 1); pixel_oled(86, 8, 1); line_oled(91, 8, 93, 8, 1, 1); line_oled(104, 8, 106, 8, 1, 1);
+    line_oled(3, 9, 5, 9, 1, 1); pixel_oled(7, 9, 1); pixel_oled(10, 9, 1); line_oled(12, 9, 17, 9, 1, 1); line_oled(23, 9, 27, 9, 1, 1); line_oled(29, 9, 31, 9, 1, 1); line_oled(34, 9, 35, 9, 1, 1); pixel_oled(37, 9, 1); pixel_oled(40, 9, 1); pixel_oled(42, 9, 1); pixel_oled(45, 9, 1); line_oled(47, 9, 50, 9, 1, 1); line_oled(52, 9, 54, 9, 1, 1); line_oled(58, 9, 63, 9, 1, 1); line_oled(67, 9, 69, 9, 1, 1); line_oled(72, 9, 74, 9, 1, 1); line_oled(80, 9, 83, 9, 1, 1); pixel_oled(86, 9, 1); pixel_oled(88, 9, 1); line_oled(91, 9, 92, 9, 1, 1); pixel_oled(97, 9, 1); line_oled(104, 9, 106, 9, 1, 1);
+    line_oled(3, 10, 5, 10, 1, 1); pixel_oled(7, 10, 1); line_oled(10, 10, 11, 10, 1, 1); pixel_oled(13, 10, 1); line_oled(16, 10, 17, 10, 1, 1); line_oled(22, 10, 23, 10, 1, 1); line_oled(26, 10, 31, 10, 1, 1); line_oled(34, 10, 35, 10, 1, 1); line_oled(40, 10, 45, 10, 1, 1); line_oled(47, 10, 48, 10, 1, 1); line_oled(55, 10, 56, 10, 1, 1); line_oled(61, 10, 62, 10, 1, 1); pixel_oled(67, 10, 1); line_oled(71, 10, 73, 10, 1, 1); pixel_oled(76, 10, 1); line_oled(79, 10, 81, 10, 1, 1); line_oled(84, 10, 87, 10, 1, 1); line_oled(96, 10, 97, 10, 1, 1); pixel_oled(100, 10, 1); line_oled(103, 10, 105, 10, 1, 1);
+    line_oled(4, 11, 7, 11, 1, 1); line_oled(12, 11, 13, 11, 1, 1); line_oled(15, 11, 16, 11, 1, 1); line_oled(19, 11, 23, 11, 1, 1); line_oled(25, 11, 28, 11, 1, 1); line_oled(38, 11, 40, 11, 1, 1); line_oled(46, 11, 49, 11, 1, 1); line_oled(53, 11, 54, 11, 1, 1); line_oled(57, 11, 64, 11, 1, 1); line_oled(69, 11, 70, 11, 1, 1); line_oled(73, 11, 74, 11, 1, 1); line_oled(86, 11, 93, 11, 1, 1); pixel_oled(96, 11, 1); pixel_oled(99, 11, 1);
+    pixel_oled(2, 12, 1); line_oled(4, 12, 6, 12, 1, 1); line_oled(10, 12, 15, 12, 1, 1); line_oled(18, 12, 19, 12, 1, 1); pixel_oled(21, 12, 1); line_oled(23, 12, 31, 12, 1, 1); line_oled(35, 12, 38, 12, 1, 1); line_oled(46, 12, 50, 12, 1, 1); line_oled(52, 12, 55, 12, 1, 1); line_oled(60, 12, 61, 12, 1, 1); line_oled(65, 12, 70, 12, 1, 1); line_oled(78, 12, 82, 12, 1, 1); pixel_oled(84, 12, 1); line_oled(87, 12, 90, 12, 1, 1); pixel_oled(96, 12, 1); line_oled(98, 12, 99, 12, 1, 1); line_oled(101, 12, 103, 12, 1, 1); line_oled(106, 12, 109, 12, 1, 1);
+    line_oled(2, 13, 7, 13, 1, 1); line_oled(9, 13, 11, 13, 1, 1); pixel_oled(13, 13, 1); line_oled(15, 13, 24, 13, 1, 1); pixel_oled(43, 13, 1); line_oled(45, 13, 49, 13, 1, 1); line_oled(51, 13, 56, 13, 1, 1); line_oled(60, 13, 63, 13, 1, 1); line_oled(81, 13, 84, 13, 1, 1); line_oled(86, 13, 87, 13, 1, 1); pixel_oled(92, 13, 1); line_oled(100, 13, 104, 13, 1, 1); line_oled(107, 13, 109, 13, 1, 1);
+    line_oled(2, 14, 3, 14, 1, 1); line_oled(6, 14, 8, 14, 1, 1); pixel_oled(10, 14, 1); line_oled(12, 14, 14, 14, 1, 1); line_oled(16, 14, 17, 14, 1, 1); line_oled(19, 14, 21, 14, 1, 1); pixel_oled(24, 14, 1); line_oled(31, 14, 34, 14, 1, 1); pixel_oled(36, 14, 1); pixel_oled(38, 14, 1); pixel_oled(42, 14, 1); line_oled(46, 14, 49, 14, 1, 1); line_oled(51, 14, 56, 14, 1, 1); line_oled(58, 14, 59, 14, 1, 1); line_oled(61, 14, 63, 14, 1, 1); line_oled(72, 14, 74, 14, 1, 1); line_oled(83, 14, 85, 14, 1, 1); pixel_oled(87, 14, 1); line_oled(89, 14, 90, 14, 1, 1); line_oled(93, 14, 95, 14, 1, 1); line_oled(101, 14, 104, 14, 1, 1); line_oled(109, 14, 110, 14, 1, 1);
+    line_oled(9, 15, 14, 15, 1, 1); pixel_oled(17, 15, 1); line_oled(20, 15, 23, 15, 1, 1); line_oled(27, 15, 31, 15, 1, 1); line_oled(34, 15, 41, 15, 1, 1); line_oled(43, 15, 44, 15, 1, 1); pixel_oled(49, 15, 1); line_oled(51, 15, 52, 15, 1, 1); line_oled(54, 15, 55, 15, 1, 1); line_oled(57, 15, 63, 15, 1, 1); line_oled(68, 15, 76, 15, 1, 1); line_oled(78, 15, 79, 15, 1, 1); line_oled(84, 15, 90, 15, 1, 1); line_oled(96, 15, 97, 15, 1, 1); line_oled(103, 15, 104, 15, 1, 1);
+    line_oled(3, 16, 6, 16, 1, 1); line_oled(10, 16, 12, 16, 1, 1); pixel_oled(16, 16, 1); pixel_oled(20, 16, 1); pixel_oled(26, 16, 1); pixel_oled(40, 16, 1); line_oled(46, 16, 47, 16, 1, 1); line_oled(51, 16, 52, 16, 1, 1); line_oled(54, 16, 56, 16, 1, 1); pixel_oled(58, 16, 1); line_oled(60, 16, 66, 16, 1, 1); line_oled(71, 16, 72, 16, 1, 1); line_oled(74, 16, 77, 16, 1, 1); pixel_oled(79, 16, 1); pixel_oled(85, 16, 1); line_oled(87, 16, 90, 16, 1, 1); line_oled(94, 16, 97, 16, 1, 1);
+    line_oled(2, 17, 4, 17, 1, 1); pixel_oled(6, 17, 1); line_oled(8, 17, 12, 17, 1, 1); line_oled(15, 17, 17, 17, 1, 1); line_oled(19, 17, 21, 17, 1, 1); line_oled(24, 17, 25, 17, 1, 1); line_oled(40, 17, 42, 17, 1, 1); line_oled(49, 17, 53, 17, 1, 1); line_oled(55, 17, 56, 17, 1, 1); pixel_oled(58, 17, 1); line_oled(60, 17, 63, 17, 1, 1); line_oled(68, 17, 69, 17, 1, 1); line_oled(71, 17, 75, 17, 1, 1); line_oled(85, 17, 88, 17, 1, 1); line_oled(94, 17, 96, 17, 1, 1);
+    line_oled(3, 18, 4, 18, 1, 1); line_oled(6, 18, 9, 18, 1, 1); line_oled(14, 18, 17, 18, 1, 1); pixel_oled(19, 18, 1); pixel_oled(21, 18, 1); pixel_oled(23, 18, 1); line_oled(28, 18, 30, 18, 1, 1); line_oled(33, 18, 34, 18, 1, 1); line_oled(36, 18, 37, 18, 1, 1); line_oled(42, 18, 43, 18, 1, 1); line_oled(45, 18, 46, 18, 1, 1); line_oled(51, 18, 54, 18, 1, 1); line_oled(58, 18, 60, 18, 1, 1); pixel_oled(74, 18, 1); line_oled(77, 18, 80, 18, 1, 1); line_oled(85, 18, 86, 18, 1, 1); line_oled(88, 18, 89, 18, 1, 1); pixel_oled(95, 18, 1); line_oled(106, 18, 107, 18, 1, 1);
+    line_oled(4, 19, 7, 19, 1, 1); line_oled(9, 19, 10, 19, 1, 1); pixel_oled(13, 19, 1); pixel_oled(21, 19, 1); line_oled(24, 19, 26, 19, 1, 1); line_oled(32, 19, 34, 19, 1, 1); line_oled(36, 19, 37, 19, 1, 1); pixel_oled(44, 19, 1); pixel_oled(48, 19, 1); pixel_oled(53, 19, 1); pixel_oled(55, 19, 1); line_oled(59, 19, 60, 19, 1, 1); line_oled(78, 19, 81, 19, 1, 1); pixel_oled(88, 19, 1); line_oled(106, 19, 108, 19, 1, 1);
+    pixel_oled(5, 20, 1); line_oled(8, 20, 10, 20, 1, 1); pixel_oled(15, 20, 1); line_oled(17, 20, 18, 20, 1, 1); pixel_oled(25, 20, 1); line_oled(31, 20, 32, 20, 1, 1); line_oled(34, 20, 36, 20, 1, 1); line_oled(43, 20, 44, 20, 1, 1); line_oled(47, 20, 50, 20, 1, 1); line_oled(56, 20, 58, 20, 1, 1); line_oled(64, 20, 65, 20, 1, 1); line_oled(78, 20, 80, 20, 1, 1); line_oled(107, 20, 109, 20, 1, 1);
+    line_oled(4, 21, 7, 21, 1, 1); line_oled(9, 21, 10, 21, 1, 1); line_oled(12, 21, 14, 21, 1, 1); pixel_oled(17, 21, 1); pixel_oled(19, 21, 1); line_oled(23, 21, 27, 21, 1, 1); line_oled(31, 21, 37, 21, 1, 1); line_oled(47, 21, 50, 21, 1, 1); line_oled(52, 21, 53, 21, 1, 1); line_oled(57, 21, 58, 21, 1, 1); line_oled(65, 21, 66, 21, 1, 1);
+    line_oled(2, 22, 3, 22, 1, 1); line_oled(5, 22, 8, 22, 1, 1); pixel_oled(12, 22, 1); pixel_oled(14, 22, 1); pixel_oled(16, 22, 1); line_oled(21, 22, 26, 22, 1, 1); line_oled(28, 22, 30, 22, 1, 1); line_oled(33, 22, 34, 22, 1, 1); line_oled(36, 22, 37, 22, 1, 1); line_oled(49, 22, 50, 22, 1, 1); line_oled(52, 22, 54, 22, 1, 1); pixel_oled(58, 22, 1); pixel_oled(66, 22, 1); line_oled(91, 22, 92, 22, 1, 1);
+    line_oled(3, 23, 4, 23, 1, 1); line_oled(7, 23, 9, 23, 1, 1); line_oled(11, 23, 12, 23, 1, 1); pixel_oled(15, 23, 1); pixel_oled(17, 23, 1); line_oled(28, 23, 30, 23, 1, 1); line_oled(32, 23, 35, 23, 1, 1); line_oled(91, 23, 93, 23, 1, 1);
+    line_oled(3, 24, 6, 24, 1, 1); line_oled(8, 24, 9, 24, 1, 1); line_oled(11, 24, 14, 24, 1, 1); line_oled(16, 24, 17, 24, 1, 1); line_oled(21, 24, 22, 24, 1, 1); line_oled(28, 24, 30, 24, 1, 1); pixel_oled(33, 24, 1);
+    pixel_oled(11, 25, 1); line_oled(13, 25, 14, 25, 1, 1); pixel_oled(16, 25, 1); line_oled(20, 25, 24, 25, 1, 1); line_oled(29, 25, 30, 25, 1, 1);
+    line_oled(6, 26, 7, 26, 1, 1); line_oled(9, 26, 13, 26, 1, 1); line_oled(15, 26, 16, 26, 1, 1); line_oled(22, 26, 25, 26, 1, 1);
+    pixel_oled(10, 27, 1); pixel_oled(12, 27, 1); line_oled(19, 27, 25, 27, 1, 1); line_oled(36, 27, 38, 27, 1, 1); line_oled(41, 27, 42, 27, 1, 1); line_oled(46, 27, 47, 27, 1, 1); line_oled(49, 27, 54, 27, 1, 1); line_oled(56, 27, 60, 27, 1, 1); line_oled(64, 27, 67, 27, 1, 1); line_oled(70, 27, 72, 27, 1, 1); line_oled(76, 27, 84, 27, 1, 1); line_oled(86, 27, 91, 27, 1, 1); line_oled(93, 27, 95, 27, 1, 1); line_oled(99, 27, 101, 27, 1, 1); line_oled(104, 27, 107, 27, 1, 1); line_oled(113, 27, 116, 27, 1, 1);
+    line_oled(8, 28, 12, 28, 1, 1); pixel_oled(14, 28, 1); line_oled(19, 28, 22, 28, 1, 1); pixel_oled(24, 28, 1); line_oled(34, 28, 39, 28, 1, 1); line_oled(41, 28, 42, 28, 1, 1); line_oled(46, 28, 47, 28, 1, 1); line_oled(49, 28, 54, 28, 1, 1); line_oled(56, 28, 61, 28, 1, 1); line_oled(63, 28, 69, 28, 1, 1); line_oled(71, 28, 72, 28, 1, 1); line_oled(75, 28, 84, 28, 1, 1); line_oled(86, 28, 91, 28, 1, 1); line_oled(93, 28, 95, 28, 1, 1); line_oled(99, 28, 101, 28, 1, 1); line_oled(104, 28, 109, 28, 1, 1); line_oled(112, 28, 117, 28, 1, 1);
+    pixel_oled(7, 29, 1); pixel_oled(9, 29, 1); pixel_oled(11, 29, 1); line_oled(21, 29, 23, 29, 1, 1); line_oled(34, 29, 36, 29, 1, 1); line_oled(38, 29, 39, 29, 1, 1); line_oled(41, 29, 42, 29, 1, 1); line_oled(46, 29, 47, 29, 1, 1); line_oled(49, 29, 50, 29, 1, 1); pixel_oled(54, 29, 1); line_oled(56, 29, 57, 29, 1, 1); line_oled(59, 29, 61, 29, 1, 1); line_oled(63, 29, 65, 29, 1, 1); line_oled(67, 29, 69, 29, 1, 1); line_oled(71, 29, 73, 29, 1, 1); line_oled(75, 29, 76, 29, 1, 1); line_oled(78, 29, 84, 29, 1, 1); line_oled(86, 29, 91, 29, 1, 1); line_oled(93, 29, 96, 29, 1, 1); line_oled(98, 29, 101, 29, 1, 1); line_oled(104, 29, 109, 29, 1, 1); line_oled(111, 29, 114, 29, 1, 1); line_oled(116, 29, 118, 29, 1, 1);
+    pixel_oled(7, 30, 1); line_oled(9, 30, 11, 30, 1, 1); line_oled(34, 30, 35, 30, 1, 1); line_oled(41, 30, 42, 30, 1, 1); line_oled(46, 30, 47, 30, 1, 1); line_oled(49, 30, 50, 30, 1, 1); line_oled(56, 30, 57, 30, 1, 1); line_oled(60, 30, 61, 30, 1, 1); line_oled(63, 30, 65, 30, 1, 1); line_oled(68, 30, 69, 30, 1, 1); line_oled(72, 30, 76, 30, 1, 1); line_oled(81, 30, 82, 30, 1, 1); line_oled(86, 30, 87, 30, 1, 1); line_oled(93, 30, 96, 30, 1, 1); line_oled(98, 30, 101, 30, 1, 1); line_oled(104, 30, 105, 30, 1, 1); line_oled(108, 30, 109, 30, 1, 1); line_oled(111, 30, 112, 30, 1, 1); line_oled(117, 30, 118, 30, 1, 1);
+    line_oled(6, 31, 10, 31, 1, 1); pixel_oled(12, 31, 1); line_oled(34, 31, 35, 31, 1, 1); line_oled(41, 31, 47, 31, 1, 1); line_oled(49, 31, 53, 31, 1, 1); line_oled(56, 31, 57, 31, 1, 1); line_oled(60, 31, 61, 31, 1, 1); line_oled(63, 31, 65, 31, 1, 1); line_oled(67, 31, 69, 31, 1, 1); line_oled(72, 31, 75, 31, 1, 1); line_oled(81, 31, 82, 31, 1, 1); line_oled(86, 31, 90, 31, 1, 1); line_oled(93, 31, 94, 31, 1, 1); line_oled(96, 31, 101, 31, 1, 1); line_oled(104, 31, 105, 31, 1, 1); line_oled(108, 31, 109, 31, 1, 1); line_oled(111, 31, 112, 31, 1, 1); line_oled(117, 31, 119, 31, 1, 1);
+    line_oled(6, 32, 8, 32, 1, 1); pixel_oled(10, 32, 1); line_oled(33, 32, 35, 32, 1, 1); line_oled(41, 32, 47, 32, 1, 1); line_oled(49, 32, 53, 32, 1, 1); line_oled(56, 32, 61, 32, 1, 1); line_oled(63, 32, 69, 32, 1, 1); line_oled(73, 32, 75, 32, 1, 1); line_oled(81, 32, 82, 32, 1, 1); line_oled(86, 32, 90, 32, 1, 1); line_oled(93, 32, 94, 32, 1, 1); line_oled(96, 32, 98, 32, 1, 1); line_oled(100, 32, 101, 32, 1, 1); line_oled(104, 32, 109, 32, 1, 1); line_oled(111, 32, 112, 32, 1, 1); line_oled(117, 32, 119, 32, 1, 1);
+    pixel_oled(7, 33, 1); pixel_oled(12, 33, 1); line_oled(34, 33, 35, 33, 1, 1); line_oled(41, 33, 42, 33, 1, 1); line_oled(46, 33, 47, 33, 1, 1); line_oled(49, 33, 50, 33, 1, 1); line_oled(56, 33, 60, 33, 1, 1); line_oled(63, 33, 68, 33, 1, 1); line_oled(73, 33, 74, 33, 1, 1); line_oled(81, 33, 82, 33, 1, 1); line_oled(86, 33, 87, 33, 1, 1); line_oled(93, 33, 94, 33, 1, 1); line_oled(97, 33, 98, 33, 1, 1); line_oled(100, 33, 101, 33, 1, 1); line_oled(104, 33, 108, 33, 1, 1); line_oled(111, 33, 112, 33, 1, 1); line_oled(117, 33, 119, 33, 1, 1);
+    pixel_oled(6, 34, 1); line_oled(9, 34, 10, 34, 1, 1); pixel_oled(12, 34, 1); line_oled(24, 34, 25, 34, 1, 1); line_oled(34, 34, 36, 34, 1, 1); pixel_oled(39, 34, 1); line_oled(41, 34, 42, 34, 1, 1); line_oled(46, 34, 47, 34, 1, 1); line_oled(49, 34, 50, 34, 1, 1); line_oled(56, 34, 57, 34, 1, 1); line_oled(59, 34, 61, 34, 1, 1); line_oled(63, 34, 65, 34, 1, 1); line_oled(67, 34, 68, 34, 1, 1); line_oled(73, 34, 74, 34, 1, 1); line_oled(81, 34, 82, 34, 1, 1); line_oled(86, 34, 87, 34, 1, 1); line_oled(93, 34, 94, 34, 1, 1); pixel_oled(97, 34, 1); line_oled(100, 34, 101, 34, 1, 1); line_oled(104, 34, 105, 34, 1, 1); line_oled(111, 34, 113, 34, 1, 1); line_oled(116, 34, 118, 34, 1, 1);
+    line_oled(6, 35, 7, 35, 1, 1); line_oled(9, 35, 10, 35, 1, 1); pixel_oled(12, 35, 1); line_oled(16, 35, 17, 35, 1, 1); line_oled(24, 35, 26, 35, 1, 1); line_oled(34, 35, 39, 35, 1, 1); line_oled(41, 35, 42, 35, 1, 1); line_oled(46, 35, 47, 35, 1, 1); line_oled(49, 35, 54, 35, 1, 1); line_oled(56, 35, 57, 35, 1, 1); line_oled(60, 35, 61, 35, 1, 1); line_oled(63, 35, 65, 35, 1, 1); line_oled(67, 35, 69, 35, 1, 1); line_oled(73, 35, 74, 35, 1, 1); line_oled(81, 35, 82, 35, 1, 1); line_oled(86, 35, 91, 35, 1, 1); line_oled(93, 35, 94, 35, 1, 1); line_oled(100, 35, 101, 35, 1, 1); line_oled(104, 35, 105, 35, 1, 1); line_oled(112, 35, 118, 35, 1, 1);
+    line_oled(6, 36, 12, 36, 1, 1); line_oled(16, 36, 19, 36, 1, 1); line_oled(25, 36, 26, 36, 1, 1); line_oled(35, 36, 39, 36, 1, 1); line_oled(41, 36, 42, 36, 1, 1); line_oled(46, 36, 47, 36, 1, 1); line_oled(49, 36, 54, 36, 1, 1); line_oled(56, 36, 57, 36, 1, 1); line_oled(60, 36, 65, 36, 1, 1); line_oled(68, 36, 69, 36, 1, 1); line_oled(73, 36, 74, 36, 1, 1); line_oled(81, 36, 82, 36, 1, 1); line_oled(86, 36, 91, 36, 1, 1); line_oled(93, 36, 94, 36, 1, 1); line_oled(100, 36, 101, 36, 1, 1); line_oled(104, 36, 105, 36, 1, 1); line_oled(113, 36, 117, 36, 1, 1);
+    pixel_oled(6, 37, 1); pixel_oled(8, 37, 1); line_oled(10, 37, 12, 37, 1, 1); line_oled(16, 37, 19, 37, 1, 1);
+    line_oled(5, 38, 6, 38, 1, 1); pixel_oled(8, 38, 1); pixel_oled(10, 38, 1); pixel_oled(12, 38, 1); line_oled(17, 38, 20, 38, 1, 1);
+    line_oled(5, 39, 7, 39, 1, 1); pixel_oled(10, 39, 1); line_oled(19, 39, 20, 39, 1, 1);
+    line_oled(5, 40, 7, 40, 1, 1); line_oled(10, 40, 12, 40, 1, 1); line_oled(60, 40, 62, 40, 1, 1); pixel_oled(65, 40, 1); line_oled(70, 40, 72, 40, 1, 1); line_oled(75, 40, 77, 40, 1, 1); line_oled(80, 40, 81, 40, 1, 1); line_oled(84, 40, 86, 40, 1, 1); pixel_oled(89, 40, 1); line_oled(92, 40, 93, 40, 1, 1);
+    pixel_oled(4, 41, 1); pixel_oled(7, 41, 1); line_oled(9, 41, 10, 41, 1, 1); line_oled(12, 41, 13, 41, 1, 1); line_oled(60, 41, 63, 41, 1, 1); pixel_oled(65, 41, 1); pixel_oled(69, 41, 1); pixel_oled(72, 41, 1); pixel_oled(75, 41, 1); pixel_oled(79, 41, 1); pixel_oled(84, 41, 1); line_oled(86, 41, 87, 41, 1, 1); line_oled(89, 41, 90, 41, 1, 1); line_oled(92, 41, 93, 41, 1, 1);
+    line_oled(4, 42, 7, 42, 1, 1); line_oled(9, 42, 14, 42, 1, 1); line_oled(35, 42, 56, 42, 1, 1); line_oled(60, 42, 62, 42, 1, 1); pixel_oled(65, 42, 1); pixel_oled(69, 42, 1); pixel_oled(72, 42, 1); line_oled(75, 42, 77, 42, 1, 1); line_oled(80, 42, 81, 42, 1, 1); line_oled(83, 42, 84, 42, 1, 1); pixel_oled(87, 42, 1); pixel_oled(89, 42, 1); line_oled(91, 42, 93, 42, 1, 1); line_oled(97, 42, 117, 42, 1, 1);
+    line_oled(5, 43, 6, 43, 1, 1); line_oled(9, 43, 11, 43, 1, 1); line_oled(13, 43, 14, 43, 1, 1); line_oled(60, 43, 61, 43, 1, 1); pixel_oled(63, 43, 1); pixel_oled(65, 43, 1); line_oled(69, 43, 70, 43, 1, 1); pixel_oled(72, 43, 1); pixel_oled(77, 43, 1); pixel_oled(79, 43, 1); pixel_oled(81, 43, 1); pixel_oled(84, 43, 1); line_oled(86, 43, 87, 43, 1, 1); pixel_oled(89, 43, 1); line_oled(92, 43, 93, 43, 1, 1);
+    line_oled(3, 44, 4, 44, 1, 1); pixel_oled(6, 44, 1); pixel_oled(9, 44, 1); pixel_oled(11, 44, 1); line_oled(13, 44, 14, 44, 1, 1); line_oled(25, 44, 26, 44, 1, 1); line_oled(60, 44, 62, 44, 1, 1); line_oled(65, 44, 67, 44, 1, 1); line_oled(70, 44, 71, 44, 1, 1); line_oled(75, 44, 76, 44, 1, 1); pixel_oled(80, 44, 1); pixel_oled(85, 44, 1); pixel_oled(89, 44, 1); pixel_oled(92, 44, 1);
+    pixel_oled(2, 45, 1); pixel_oled(4, 45, 1); line_oled(8, 45, 9, 45, 1, 1); pixel_oled(12, 45, 1); line_oled(14, 45, 15, 45, 1, 1); line_oled(25, 45, 27, 45, 1, 1);
+    pixel_oled(4, 46, 1); pixel_oled(7, 46, 1); line_oled(9, 46, 10, 46, 1, 1); line_oled(14, 46, 16, 46, 1, 1); line_oled(26, 46, 27, 46, 1, 1);
+    pixel_oled(4, 47, 1); pixel_oled(7, 47, 1); line_oled(10, 47, 12, 47, 1, 1); pixel_oled(15, 47, 1); pixel_oled(17, 47, 1);
+    pixel_oled(3, 48, 1); line_oled(7, 48, 8, 48, 1, 1); pixel_oled(10, 48, 1); line_oled(12, 48, 13, 48, 1, 1); pixel_oled(16, 48, 1); line_oled(18, 48, 19, 48, 1, 1);
+    pixel_oled(3, 49, 1); pixel_oled(11, 49, 1); pixel_oled(13, 49, 1); line_oled(19, 49, 21, 49, 1, 1); line_oled(36, 49, 38, 49, 1, 1);
+    pixel_oled(2, 50, 1); pixel_oled(8, 50, 1); line_oled(10, 50, 11, 50, 1, 1); line_oled(13, 50, 16, 50, 1, 1); line_oled(19, 50, 22, 50, 1, 1); line_oled(36, 50, 39, 50, 1, 1);
+    pixel_oled(6, 51, 1); line_oled(8, 51, 9, 51, 1, 1); line_oled(14, 51, 16, 51, 1, 1); pixel_oled(21, 51, 1); line_oled(24, 51, 25, 51, 1, 1); line_oled(38, 51, 40, 51, 1, 1);
+    pixel_oled(2, 52, 1); line_oled(5, 52, 6, 52, 1, 1); pixel_oled(9, 52, 1); pixel_oled(12, 52, 1); line_oled(17, 52, 19, 52, 1, 1); line_oled(22, 52, 23, 52, 1, 1); line_oled(25, 52, 26, 52, 1, 1);
+    line_oled(4, 53, 6, 53, 1, 1); line_oled(10, 53, 11, 53, 1, 1); line_oled(17, 53, 18, 53, 1, 1); pixel_oled(20, 53, 1); pixel_oled(23, 53, 1); pixel_oled(25, 53, 1); line_oled(27, 53, 30, 53, 1, 1); line_oled(45, 53, 48, 53, 1, 1);
+    line_oled(4, 54, 5, 54, 1, 1); pixel_oled(9, 54, 1); line_oled(11, 54, 13, 54, 1, 1); line_oled(19, 54, 20, 54, 1, 1); line_oled(25, 54, 26, 54, 1, 1); line_oled(30, 54, 32, 54, 1, 1); line_oled(46, 54, 49, 54, 1, 1);
+    pixel_oled(11, 55, 1); pixel_oled(14, 55, 1); line_oled(20, 55, 21, 55, 1, 1); pixel_oled(23, 55, 1); pixel_oled(27, 55, 1); line_oled(34, 55, 37, 55, 1, 1); line_oled(47, 55, 50, 55, 1, 1);
+    pixel_oled(28, 56, 1);
+    pixel_oled(13, 57, 1); pixel_oled(29, 57, 1);
+}

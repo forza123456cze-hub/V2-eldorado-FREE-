@@ -1,0 +1,577 @@
+SMOSHIS SIEGE SETTINGS + ZEN ATTACHMNETS
+
+ 
+
+PLEASE NOTE: All the single fire guns such as secondary pistols and dmrs, have the muzzle break attachment on it! And every gun that has an ACOG, is used…
+
+ 
+CONTROLLER ROTATION CLASSIC!
+
+
+MAIN:
+
+ 
+
+Vertical - 40
+
+Horizontal - 65
+
+// discord.gg/orla
+Stick deadzones - 0
+
+Trigger deadzones - 0
+
+
+
+FOV:90
+
+ 
+
+ADS:
+
+ 
+
+1.0x - 24
+
+2.5x - 37
+
+// discord.gg/orla
+3.5x - 48
+
+5.0x - 50
+
+12.0x - 50
+
+ 
+
+OPTICS:
+
+ 
+
+Red, opacity - 80
+
+ 
+
+ 
+
+ATTACKERS:
+// discord.gg/orla
+
+ 
+
+STRIKER:
+
+M4-(primary) extended barrel, horizontal grip
+
+ 
+
+SLEDGE:
+
+L85A2-(primary) compensator, vertical grip
+
+ 
+
+THATCHER:
+
+AR33-(primary) compensator, vertical grip
+// discord.gg/orla
+
+ 
+
+ASH:
+
+R4-C-(primary) compensator, horizontal grip
+
+ 
+
+THERMITE:
+
+556XI-(primary) compensator, vertical grip
+
+ 
+
+TWITCH:
+
+F2-(primary) compensator,vertical grip
+// discord.gg/orla
+
+ 
+
+MONTAGNE:
+
+muzzle break
+
+ 
+
+GLAZ:
+
+(primary) suppressor, vertical grip
+
+BEARING 9-(secondary) compensator
+
+ 
+
+FUZE:
+// discord.gg/orla
+
+AK12-(primary) flash hider, vertical grip
+
+ 
+
+BLITZ:
+
+muzzle break
+
+ 
+
+IQ:
+
+G8A1-(primary)  flash hider, vertical grip
+
+ 
+
+BUCK:
+
+// discord.gg/orla
+C8-SFW-(primary) extended barrel
+
+ 
+
+BLACKBEARD:
+
+MK17 CQB-(primary) muzzle break, horizontal grip
+
+
+ 
+
+CAPITAO:
+
+PARA-308-(primary)  compensator , horizontal grip
+
+ 
+
+HIBANA:
+// discord.gg/orla
+
+TYPE-89-(primary)  compensator , vertical grip
+
+BEARING 9-(secondary) compensator
+
+ 
+
+JACKAL:
+
+C7E-(primary) compensator , vertical grip
+
+ 
+
+YING:
+
+SIX12-(primary) (NONE)
+
+ 
+// discord.gg/orla
+
+ZOFIA:
+
+M762-(primary) compensator, vertical grip
+
+ 
+
+DOKKAEBI:
+
+Mk14 EBR-(primary) muzzle break, horizontal grip
+
+SMG-12-(secondary) vertical grip
+
+ 
+
+LION:
+
+V308-(primary) compensator, horizontal grip
+// discord.gg/orla
+
+ 
+
+FINKA:
+
+SPEAR.308-(primary) compensator, vertical grip
+
+ 
+
+MAVERICK:
+
+M4-(primary) extended barrel, horizontal grip
+
+ 
+
+NOMAD:
+
+AK-74-(primary) compensator
+
+// discord.gg/orla
+ 
+
+GRIDLOCK:
+
+F90-(primary) flash hider, horizontal grip
+
+ 
+
+NOKK:
+
+FMG-9-(primary) compensator
+
+D-50-(secondary) muzzle break
+
+ 
+
+AMARU:
+
+// discord.gg/orla
+G8A1-(primary)  flash hider, vertical grip
+
+SMG-11-(secondary) compensator, vertical grip
+
+ 
+
+KALI:
+
+SPSMG9-(secondary) compensator
+
+ 
+
+IANA:
+
+ARX200-(primary) compensator, vertical grip
+
+ 
+
+// discord.gg/orla
+ACE:
+
+AK-12-(primary) flash hider, vertical grip
+
+ 
+
+ZERO:
+
+SC3000K-(primary) extended barrel, horizontal grip
+
+ 
+
+FLORES:
+
+AR33-(primary) suppressor, vertical grip
+
+ 
+
+// discord.gg/orla
+OSA:
+
+PDW9-(primary) compensator, vertical grip
+
+ 
+
+SENS:
+
+417-(primary) muzzle break, horizontal grip
+
+ 
+
+GRIM:
+
+552 COMMANDO-(primary) extended barrel, horizontal grip
+
+ 
+
+BRAVA:
+// discord.gg/orla
+
+PARA-308-(primary) compensator, horizontal grip
+
+ 
+
+RAM:
+
+R4-C-(primary) compensator, horizontal grip
+
+ 
+
+DEIMOS:
+
+AK-47M-(primary) compensator, horizontal grip
+
+
+RAUORA:
+
+// discord.gg/orla
+417-(primary) muzzle break, horizontal grip
+
+
+SOLID SNAKE:
+
+F2-(primary) compensator,vertical grip
+
+
+ 
+
+ 
+
+ 
+
+DEFENDERS:
+
+ 
+
+// discord.gg/orla
+SENTRY:
+
+COMMANDO 9-(primary) extended barrel, horizontal grip
+
+ 
+
+SMOKE:
+
+SMG-11-(secondary) compensator, vertical grip
+
+ 
+
+MUTE:
+
+SMG-11-(secondary) compensator, vertical grip
+
+ 
+
+// discord.gg/orla
+CASTLE:
+
+UMP45-(primary) compensator, horizontal grip
+
+ 
+
+PULSE:
+
+UMP45-(primary) compensator, horizontal grip
+
+ 
+
+DOC:
+
+MP5-(primary) compensator, horizontal grip
+
+ 
+
+// discord.gg/orla
+ROOK:
+
+MP5-(primary) compensator, horizontal grip
+ 
+
+KAPKAN:
+
+9x19VSN-(primary) extended barrel, horizontal grip
+
+ 
+
+TACHANKA:
+
+9x19VSN-(primary) extended barrel, horizontal grip
+BEARING 9-(secondary) compensator
+
+ 
+
+JAGER:
+// discord.gg/orla
+
+416-C CARBINE-(primary) extended barrel, horizontal grip
+
+ 
+
+BANDIT:
+
+MP7-(primary) compensator
+
+ 
+
+FROST:
+
+9mm C1-(primary) extended barrel, horizontal grip
+
+ 
+
+VALKYRIE:
+// discord.gg/orla
+
+MPX-(primary) suppressor, horizontal grip
+
+D-50-(secondary) muzzle break
+
+ 
+
+CAVEIRA:
+
+M12-(primary) suppresor
+
+ 
+
+ECHO:
+
+MP5SD-(primary) horizontal grip
+
+BEARING 9-(secondary) compensator
+// discord.gg/orla
+
+ 
+
+MIRA:
+
+VECTOR.45ACP-(primary) compensator, horizontal grip
+
+ 
+
+LESION:
+
+T-5 SMG-(primary) suppresor, horizontal grip
+
+ 
+
+ELA:
+
+SCORPION EVO 3 A1-(primary) compensator, horizontal grip
+// discord.gg/orla
+
+ 
+
+VIGIL:
+
+SMG-12-(secondary) vertical grip
+
+ 
+
+MAESTRO:
+
+ALDA5.56-(primary) compensator, horizontal grip
+
+ 
+
+ALIBI:
+
+Mx4 STORM-(primary) compensator, vertical grip
+
+// discord.gg/orla
+ 
+
+CLASH:
+
+SPSMG-(secondary) compensator
+
+ 
+
+KAID:
+
+TCSG12-(primary) suppressor, vertical grip
+
+ 
+
+MOZZIE:
+
+COMMANDO 9-(primary) extended barrel, horizontal grip
+
+// discord.gg/orla
+ 
+
+WARDEN:
+
+SMG-12-(secondary) vertical grip
+
+ 
+
+GOYO:
+
+VECTOR.45 ACP-(primary) compensator, vertical grip
+
+ 
+
+WAMAI:
+
+AUG A2-(primary) compensator
+
+// discord.gg/orla
+ 
+
+ORYX:
+
+T-5 SMG-(primary) suppressor, horizontal grip
+
+ 
+
+MELUSI:
+
+MP5-(primary) compensator, horizontal grip
+
+ 
+
+ARUNI:
+
+Mk 14 EBR-(primary) muzzle break, horizontal grip
+
+// discord.gg/orla
+ 
+
+THUNDERBIRD:
+
+SPEAR.308-(primary) suppressor, horizontal grip
+
+BEARING 9-(secondary) compensator
+
+ 
+
+THORN:
+
+UZK50GI-(primary) extended barrel, horizontal grip
+
+C75 AUTO-(secondary) suppresssor
+
+ 
+
+AZAMI:
+// discord.gg/orla
+
+ACS12-(primary) vertical grip
+
+D-50-(secondary) muzzle break
+
+ 
+
+SOLIS:
+
+P90-(primary) suppressor
+
+SMG-11-(secondary) compensator, vertical grip
+
+ 
+
+FENRIR:
+
+MP7-(primary) compensator
+// discord.gg/orla
+
+ 
+
+TUBARAO:
+
+AE-15.50-(primary) muzzle break, vertical grip
+
+ 
+
+SKOPOS:
+
+PCX-33-(primary) flash hider, horizontal grip
+
+
+
+DENARI:
+
+FMG-9-(primary) compensator 
+// discord.gg/orla

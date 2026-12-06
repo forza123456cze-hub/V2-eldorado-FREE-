@@ -1,0 +1,524 @@
+// ==================================================================================
+// Leaked By AbokiGen
+// Bot Made By shawn
+// anno is king
+// Tr1x is king
+// Aboki Runs Zens
+// 
+// ==================================================================================
+
+// https://discord.gg/orla
+
+define fpbga5qu = PS4_R2;
+define yveuc2v9  = PS4_L2;
+define oemxgbiu    = PS4_RX;
+define mqiy7ysj    = PS4_RY;
+define u43jrt90vc25655fgj5546gdbjl4      = PS4_L2;
+// discord.gg/orla
+define izp8w3pj     = PS4_OPTIONS;
+define ktms5107   = SPVAR_1;
+define asdro3m7  = SPVAR_2;
+define lv3wr9tk     = SPVAR_3;
+define z57sat3o     = SPVAR_4;
+define px55haxs   = SPVAR_5;
+define l9z15kwe      = SPVAR_6;
+define p73sa16s      = SPVAR_7;
+define z447eoeg    = SPVAR_8;
+
+const string wb05wsz1[] = {
+	"Aim Assist", "Anti-Recoil", "" 
+}
+;
+const string q7qbtph9[] = {
+	"AA Enabled",         "AA Strength",        "AA Speed",          "Deadzone",           "AR Enabled",         "AR Vertical",        "AR Horizontal",      "AR Invert",          ""
+}
+// discord.gg/orla
+;
+enum {
+	hit2o0ap = 0,    aoswu61u = 1
+}
+enum {
+	revryyio = 0,    jht8uytw,    p82xgypg,    fxtektbo,    q57l4tp9,    ggknfxk4,    el1waf3p,    sswebhw9
+}
+int ug7mzw1h;
+int e138lsl2;
+int v33wsal0 ;
+int bv7yrd6h;
+int s8bz239a;
+int pldy6e61;
+int dj66foks;
+int acbuaee4  = FALSE;
+int yodvvcfs = FALSE;
+// discord.gg/orla
+int t51mxf0f   = 0;
+int uz3bk14e  = 0;
+int fg2t39e2 = TRUE;
+const string ytd6fnjs[] = {
+	"Off", "On" 
+}
+;
+int e2gxd6r7;
+int po350t3t    = 5;
+int rwqns4mr, oeg5y7pa;
+int i10n8d95, c7tyuxpx;
+int r4sm9pum;
+int ks8qmls4;
+int ahsmfxqp;
+int dxmacbet;
+int rgk8lezd;
+int l03icpxn;
+// discord.gg/orla
+int wdsb3x3v;
+int ehsibf5k;
+int o45y01na, i1qo8kgr;
+int zwnhikh7, y2bbb70v;
+int v1nh4z9b;
+int j3h4vlmt, u3yabltb;
+int g87m46r2   = FALSE;
+const uint8 bv2z7ptw[]   = {
+	5,5,5,5,4,4,3,3,3,2,2,2,2,2,2,2,2,2,1,1 
+}
+;
+const uint8 z5gn926c[]  = {
+	1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2 
+}
+;
+int pt80jyed = FALSE;
+// discord.gg/orla
+int l650xb8j = FALSE;
+int y75nv4rh    = 0;
+init {
+	uyhg37tytki777th4242kjj422u8hf6jjj7hjk42252kh();
+	dsfg54drg6cugfhgft766hhu43jrt90vc2d();
+	}
+main {
+	if(!pt80jyed) {
+		a101EatsShit101AciatsShit101();
+		pt80jyed = TRUE;
+			}
+	if(l650xb8j) {
+		u43jrt90vc2d4jkj879hgjjh();
+		y75nv4rh += get_rtime();
+		EatsShit101AciatsShit101();
+		if(y75nv4rh >= tz42lf6a) {
+			l650xb8j = FALSE;
+// discord.gg/orla
+			fg2t39e2 = TRUE;
+					}
+			}
+	else {
+		if(get_ival(u43jrt90vc25655fgj5546gdbjl4) && event_press(izp8w3pj)) {
+			yodvvcfs = !yodvvcfs;
+			fg2t39e2 = TRUE;
+			if(yodvvcfs) {
+				uz3bk14e = 0;
+				t51mxf0f = 0;
+							}
+					}
+		if(yodvvcfs) {
+			u43jrt90vc2d4jkj879hgjjh();
+			if(event_press(PS4_CIRCLE)) {
+				yodvvcfs = FALSE;
+// discord.gg/orla
+				if(q0t2647g) {
+					dsfg54drg64gr43kegvhvcu43jrt90vc2d();
+					q0t2647g = FALSE;
+									}
+				l650xb8j = TRUE;
+				y75nv4rh = 0;
+				fg2t39e2 = TRUE;
+							}
+			if(get_ival(u43jrt90vc25655fgj5546gdbjl4)) {
+				if(event_press(PS4_LEFT))  {
+					t51mxf0f--;
+					uz3bk14e = 0;
+					fg2t39e2 = TRUE;
+									}
+				if(event_press(PS4_RIGHT)) {
+					t51mxf0f++;
+					uz3bk14e = 0;
+// discord.gg/orla
+					fg2t39e2 = TRUE;
+									}
+				t51mxf0f = rotateVar(t51mxf0f, 0, 1);
+							}
+			else {
+				if(event_press(PS4_UP))   {
+					uz3bk14e--;
+					fg2t39e2 = TRUE;
+									}
+				if(event_press(PS4_DOWN)) {
+					uz3bk14e++;
+					fg2t39e2 = TRUE;
+									}
+				uz3bk14e = rotateVar(uz3bk14e, 0, uyhg37tytki4248h4242kjj422u8hf6jjj7hjk42252kh(t51mxf0f) - 1);
+				f5hgffsgtm685jh349y8ghtd9uyhg37tytki(uyhg37tytki44252hn777th4242kjj422u8hf6jjj7hjk42252kh(t51mxf0f) + uz3bk14e);
+							}
+// discord.gg/orla
+			if(fg2t39e2) {
+				AcidEatsShit101AcidEatsShit101AcidEatsShit101(t51mxf0f, uyhg37tytki44252hn777th4242kjj422u8hf6jjj7hjk42252kh(t51mxf0f) + uz3bk14e);
+				fg2t39e2 = FALSE;
+							}
+					}
+		else {
+			f5hgffsgtm685jh349y8ghtdlk59045y5hggfmn54pouyhg37tytki();
+			j3h4vlmt = get_val(POLAR_RX);
+			u3yabltb = get_val(POLAR_RY);
+			if(ug7mzw1h) {
+				i10n8d95 = get_val(POLAR_RX);
+				c7tyuxpx = get_val(POLAR_RY);
+				l03icpxn = ar1c86s2v5pvvdzxc(POLAR_RS, POLAR_RADIUS);
+				if(po350t3t < 1) po350t3t = 1;
+				if(po350t3t > 20) po350t3t = 20;
+				if(bv7yrd6h < 1) bv7yrd6h = 1;
+				if(bv7yrd6h > 20) bv7yrd6h = 20;
+// discord.gg/orla
+				rgk8lezd  = bv2z7ptw[po350t3t - 1];
+				wdsb3x3v = z5gn926c[bv7yrd6h - 1];
+				ahsmfxqp   = Lot496or(rgk8lezd + wdsb3x3v);
+				dxmacbet = (ahsmfxqp + Lot496or(e138lsl2 * 3) >> 1);
+				r4sm9pum       = (ahsmfxqp + Lot496or(e138lsl2 * 2));
+				if(get_ival(yveuc2v9) || get_ival(fpbga5qu)) {
+					if(l03icpxn < Lot496or(10)) {
+						y2bbb70v += v33wsal0 + po350t3t + bv7yrd6h;
+						zwnhikh7 = dxmacbet >> 1;
+						ks8qmls4 += v33wsal0;
+											}
+					else {
+						y2bbb70v += ehsibf5k;
+						ehsibf5k =                    ((v33wsal0 + e138lsl2) *                    (100 + isqrt(pow(abs(get_val(PS4_RX)), 2) + pow(abs(get_val(PS4_RY)), 2)))) / 100;
+						if(!get_val(fpbga5qu)) {
+							zwnhikh7 =                        ((r4sm9pum >> 1) *                        (32767 - isqrt(pow(abs(get_val(POLAR_RX)), 25) + pow(abs(get_val(POLAR_RY)), 25))) +                        (r4sm9pum << 1)) / 32767;
+// discord.gg/orla
+													}
+											}
+					o45y01na = ((cos(y2bbb70v) * zwnhikh7) / 23170 << 1);
+					i1qo8kgr = ((sin(y2bbb70v) * zwnhikh7) / 23170 << 1);
+					j3h4vlmt = clamp(i10n8d95 + o45y01na, inv(32768), 32767);
+					u3yabltb = clamp(c7tyuxpx + i1qo8kgr, inv(32768), 32767);
+									}
+							}
+			if(s8bz239a) {
+				if(get_val(fpbga5qu) > 10) {
+					if(!g87m46r2 || get_val(yveuc2v9) > 10) {
+						rwqns4mr = pldy6e61;
+						if(acbuaee4) rwqns4mr = -rwqns4mr;
+						oeg5y7pa = dj66foks;
+						u3yabltb = clamp(u3yabltb + Lot496or(rwqns4mr), inv(32768), 32767);
+						j3h4vlmt = clamp(j3h4vlmt + Lot496or(oeg5y7pa), inv(32768), 32767);
+											}
+// discord.gg/orla
+									}
+							}
+			set_val(POLAR_RX, j3h4vlmt);
+			set_val(POLAR_RY, u3yabltb);
+			set_val(TRACE_1, j3h4vlmt / 327);
+			set_val(TRACE_2, u3yabltb / 327);
+					}
+			}
+	}
+int wzyv1r18 = FALSE;
+function dsfg54drg6cugfhgft766hhu43jrt90vc2d() {
+	ug7mzw1h = get_pvar(ktms5107,  0,   1,   cluu42h8);
+	e138lsl2 = get_pvar(asdro3m7, 0, 100,   obzpc72a);
+	v33wsal0         = get_pvar(lv3wr9tk,    0, 100,   up3w89f1);
+	bv7yrd6h    = get_pvar(z57sat3o,    1,  20,   h5658urc);
+	s8bz239a       = get_pvar(px55haxs,  0,   1,   jlkjt19e);
+// discord.gg/orla
+	pldy6e61      = get_pvar(l9z15kwe,     0, 100,   iqum8fts);
+	dj66foks    = get_pvar(p73sa16s,   -100,100,   xbhijbft);
+	acbuaee4   = get_pvar(z447eoeg,   0,   1,   ezcznasc);
+	}
+int q0t2647g = FALSE;
+function dsfg54drg64gr43kegvhvcu43jrt90vc2d() {
+	set_pvar(ktms5107,  ug7mzw1h);
+	set_pvar(asdro3m7, e138lsl2);
+	set_pvar(lv3wr9tk,    v33wsal0);
+	set_pvar(z57sat3o,    bv7yrd6h);
+	set_pvar(px55haxs,  s8bz239a);
+	set_pvar(l9z15kwe,     pldy6e61);
+	set_pvar(p73sa16s,     dj66foks);
+	set_pvar(z447eoeg,   acbuaee4);
+	}
+function Lot496or(r1khdrew) {
+	return (r1khdrew * 32767) / 100;
+// discord.gg/orla
+	}
+function ar1c86s2v5pvvdzxc(wy4d7qdc, q19gnmhu) {
+	if(q19gnmhu)        return get_polar(wy4d7qdc, POLAR_ANGLE);
+	return isqrt((get_val(wy4d7qdc + 42) * get_val(wy4d7qdc + 42)) + (get_val(wy4d7qdc + 43) * get_val(wy4d7qdc + 43)));
+	}
+function a1c2i3d_s1u2c3k4s(v6rc43kz) {
+	v6rc43kz = (v6rc43kz + 360) % 360;
+	return v6rc43kz;
+	}
+function sin(v6rc43kz) {
+	return lerp_16(ygwhq9k3[a1c2i3d_s1u2c3k4s(v6rc43kz - 1)],                   ygwhq9k3[a1c2i3d_s1u2c3k4s(v6rc43kz + 1)],                   0x8000);
+	}
+function cos(v6rc43kz) {
+	return lerp_16(ygwhq9k3[(a1c2i3d_s1u2c3k4s(v6rc43kz - 1) + 90) % 360],                   ygwhq9k3[(a1c2i3d_s1u2c3k4s(v6rc43kz + 1) + 90) % 360],                   0x8000);
+	}
+function lerp_16(lw8w6ait, d2wg0ob1, ba3ppd9y) {
+// discord.gg/orla
+	return FixToInt(lerp(IntToFix(lw8w6ait), IntToFix(d2wg0ob1), ba3ppd9y));
+	}
+function IntToFix(lw8w6ait) {
+	return lw8w6ait * 0x10000;
+	}
+function FixToInt(lw8w6ait) {
+	if(lw8w6ait >= 0) return (lw8w6ait + 0x10000 >> 1) / 0x10000;
+	return (lw8w6ait - 0x10000 >> 1) / 0x10000;
+	}
+function fix_mul(v1, v2) {
+	return ((v1 >> 8) * (v2 >> 8));
+	}
+function lerp(lw8w6ait, d2wg0ob1, u9dx9ef4) {
+	return fix_mul((0x10000 - u9dx9ef4), lw8w6ait) + fix_mul(u9dx9ef4, d2wg0ob1);
+	}
+function f5hgffsgtm685jh349y8ghtdlk59045y5hggfmn54pouyhg37tytki() {
+// discord.gg/orla
+	correctStickInput(POLAR_RX);
+	correctStickInput(POLAR_RY);
+	correctStickInput(POLAR_LX);
+	correctStickInput(POLAR_LY);
+	}
+function correctStickInput(wy4d7qdc) {
+	v1nh4z9b = get_ival(wy4d7qdc);
+	if(v1nh4z9b >= inv(Lot496or(12)) && v1nh4z9b <= Lot496or(12)) {
+		set_val(wy4d7qdc, 0);
+			}
+	else if(v1nh4z9b < inv(Lot496or(12))) {
+		set_val(wy4d7qdc, clamp((v1nh4z9b - inv(Lot496or(12))) - ((v1nh4z9b / 327) * inv(Lot496or(12))) / 100, inv(32768), 32767));
+			}
+	else if(v1nh4z9b > Lot496or(12)) {
+		set_val(wy4d7qdc, clamp((v1nh4z9b - Lot496or(12)) + ((v1nh4z9b / 327) * Lot496or(12)) / 100, inv(32768), 32767));
+			}
+	}
+// discord.gg/orla
+define cluu42h8   = 0; define obzpc72a  = 25; define up3w89f1     = 15;define h5658urc     = 5;
+define jlkjt19e   = 0;define iqum8fts      = 35;define xbhijbft      = 0;define ezcznasc    = 0;define tz42lf6a    = 50;	
+int qj2v5rjw;
+function f5hgffsgtm685jh349y8ghtd9uyhg37tytki(e8shwalr) {
+	if(event_press(PS4_CROSS)) {
+		if(e8shwalr == revryyio) {
+			ug7mzw1h = !ug7mzw1h;
+			fg2t39e2 = TRUE;
+			q0t2647g = TRUE;
+					}
+		if(e8shwalr == q57l4tp9) {
+			s8bz239a       = !s8bz239a;
+			fg2t39e2 = TRUE;
+			q0t2647g = TRUE;
+					}
+		if(e8shwalr == sswebhw9)  {
+// discord.gg/orla
+			acbuaee4   = !acbuaee4;
+			fg2t39e2 = TRUE;
+			q0t2647g = TRUE;
+					}
+			}
+	if(event_press(PS4_LEFT) || event_press(PS4_RIGHT)) {
+		qj2v5rjw = 0;
+		if(event_press(PS4_RIGHT)) qj2v5rjw = 1;
+		else if(event_press(PS4_LEFT)) qj2v5rjw = -1;
+		if(qj2v5rjw != 0) {
+			if(e8shwalr == jht8uytw) {
+				e138lsl2 += qj2v5rjw;
+				e138lsl2 = clamp(e138lsl2, 0, 100);
+				fg2t39e2 = TRUE;
+				q0t2647g = TRUE;
+							}
+			if(e8shwalr == p82xgypg)    {
+// discord.gg/orla
+				v33wsal0         += qj2v5rjw;
+				v33wsal0         = clamp(v33wsal0, 0, 100);
+				fg2t39e2 = TRUE;
+				q0t2647g = TRUE;
+							}
+			if(e8shwalr == fxtektbo)    {
+				bv7yrd6h    += qj2v5rjw;
+				bv7yrd6h    = clamp(bv7yrd6h, 0, 20);
+				fg2t39e2 = TRUE;
+				q0t2647g = TRUE;
+							}
+			if(e8shwalr == ggknfxk4)     {
+				pldy6e61      += qj2v5rjw;
+				pldy6e61      = clamp(pldy6e61, 0, 100);
+				fg2t39e2 = TRUE;
+				q0t2647g = TRUE;
+// discord.gg/orla
+							}
+			if(e8shwalr == el1waf3p)     {
+				dj66foks    += qj2v5rjw;
+				dj66foks    = clamp(dj66foks, -100, 100);
+				fg2t39e2 = TRUE;
+				q0t2647g = TRUE;
+							}
+					}
+			}
+	}
+function AcidEatsShit101AcidEatsShit101AcidEatsShit101(eg1ehnj9, e8shwalr) {
+	cls_oled(OLED_BLACK);
+	rect_oled(0,0, OLED_WIDTH, OLED_HEIGHT, OLED_BLACK, OLED_WHITE);
+	print(2, 3, OLED_FONT_SMALL, OLED_WHITE, wb05wsz1[eg1ehnj9]);
+	print(2, 16, OLED_FONT_SMALL, OLED_WHITE, q7qbtph9[e8shwalr]);
+	rect_oled(1, 27, OLED_WIDTH - 2, 10, OLED_BLACK, OLED_BLACK);
+	if(e8shwalr == revryyio) {
+// discord.gg/orla
+		if(ug7mzw1h) print(2, 30, OLED_FONT_MEDIUM, OLED_WHITE, ytd6fnjs[1]);
+		else                print(2, 30, OLED_FONT_MEDIUM, OLED_WHITE, ytd6fnjs[0]);
+			}
+	else if(e8shwalr == q57l4tp9) {
+		if(s8bz239a) print(2, 30, OLED_FONT_MEDIUM, OLED_WHITE, ytd6fnjs[1]);
+		else           print(2, 30, OLED_FONT_MEDIUM, OLED_WHITE, ytd6fnjs[0]);
+			}
+	else if(e8shwalr == sswebhw9) {
+		if(acbuaee4) print(2, 30, OLED_FONT_MEDIUM, OLED_WHITE, ytd6fnjs[1]);
+		else               print(2, 30, OLED_FONT_MEDIUM, OLED_WHITE, ytd6fnjs[0]);
+			}
+	else {
+		if(e8shwalr == jht8uytw)      f5hgffsgtm685td9uyhg37tytki4248hhjk42252kh(e138lsl2);
+		else if(e8shwalr == p82xgypg)    f5hgffsgtm685td9uyhg37tytki4248hhjk42252kh(v33wsal0);
+		else if(e8shwalr == fxtektbo)    f5hgffsgtm685td9uyhg37tytki4248hhjk42252kh(bv7yrd6h);
+		else if(e8shwalr == ggknfxk4)     f5hgffsgtm685td9uyhg37tytki4248hhjk42252kh(pldy6e61);
+// discord.gg/orla
+		else if(e8shwalr == el1waf3p)     f5hgffsgtm685td9uyhg37tytki4248hhjk42252kh(dj66foks);
+			}
+	}
+function rotateVar(m9ss6vxj, v9pypcc0, g46ubzrv){
+	if(m9ss6vxj > g46ubzrv) return v9pypcc0;
+	if(m9ss6vxj < v9pypcc0) return g46ubzrv;
+	return m9ss6vxj;
+	}
+const uint8 z4pa90u3[] = {
+	PS4_L2, PS4_OPTIONS, PS4_LEFT, PS4_RIGHT, PS4_UP, PS4_DOWN, PS4_CROSS, PS4_SQUARE, PS4_TRIANGLE, PS4_L1, PS4_R1, PS4_R2 
+}
+;
+function u43jrt90vc2d4jkj879hgjjh(){
+	for(e2gxd6r7 = 0;
+	e2gxd6r7 < 12;
+	e2gxd6r7++){
+		if(get_ival(z4pa90u3[e2gxd6r7]) || event_press(z4pa90u3[e2gxd6r7])) set_val(z4pa90u3[e2gxd6r7], 0);
+// discord.gg/orla
+			}
+	}
+int uyhg37tytki4248hhjk42252kh;
+int mnkf872w, digitIndex;
+int fxdx4ob0;
+function f5hgffsgtm685td9uyhg37tytki4242k27j88hhjk422522ghkh(c3wdeyt8) {
+	fxdx4ob0 = 0;
+	if(c3wdeyt8 == 0) return 1;
+	do {
+		c3wdeyt8 /= 10;
+		fxdx4ob0++;
+			}
+	while(c3wdeyt8);
+	return fxdx4ob0;
+	}
+int r6pfsqqv;
+// discord.gg/orla
+function f5hgffsgtm685td9uyhg37tytki4248hhjk42252kh(f_val) {
+	r6pfsqqv = f5hgffsgtm685td9uyhg37tytki4242k27j88hhjk422522ghkh(abs(f_val));
+	uyhg37tytki4248hhjk42252kh = 1;
+	digitIndex = 10000;
+	if(f_val < 0) {
+		putc_oled(uyhg37tytki4248hhjk42252kh, 45);
+		// '-'
+		uyhg37tytki4248hhjk42252kh++;
+		f_val = abs(f_val);
+			}
+	for(mnkf872w = 5;
+	mnkf872w >= 1;
+	mnkf872w--) {
+		if(r6pfsqqv >= mnkf872w) {
+			putc_oled(uyhg37tytki4248hhjk42252kh, (f_val / digitIndex) + 48);
+			f_val %= digitIndex;
+			uyhg37tytki4248hhjk42252kh++;
+// discord.gg/orla
+					}
+		digitIndex /= 10;
+			}
+	puts_oled(2, 30, OLED_FONT_MEDIUM, uyhg37tytki4248hhjk42252kh - 1, OLED_WHITE);
+	}
+function uyhg37tytki4248h4242kjj422u8hf6jjj7hjk42252kh(eg1ehnj9) {
+	if(eg1ehnj9 == hit2o0ap) return 4;
+	
+	return 4;
+	
+}
+function uyhg37tytki44252hn777th4242kjj422u8hf6jjj7hjk42252kh(eg1ehnj9) {
+	if(eg1ehnj9 == hit2o0ap) return 0;
+	return 4;
+	}
+int wpfbfvmv = FALSE;
+// discord.gg/orla
+function uyhg37tytki777th4242kjj422u8hf6jjj7hjk42252kh() {
+	if(wpfbfvmv) return;
+	if(get_pvar(asdro3m7, 0, 100, 0) == 0) {
+		set_pvar(ktms5107,  cluu42h8);
+		set_pvar(asdro3m7, obzpc72a);
+		set_pvar(lv3wr9tk,    up3w89f1);
+		set_pvar(z57sat3o,    h5658urc);
+		set_pvar(px55haxs,  jlkjt19e);
+		set_pvar(l9z15kwe,     iqum8fts);
+		set_pvar(p73sa16s,     xbhijbft);
+		set_pvar(z447eoeg,   ezcznasc);
+			}
+	wpfbfvmv = TRUE;
+	}
+int yx4ojik8, sai7940l, yf7ffjwf, tdg193o0, __ToxicArcRaidersBit, gj21y58b, __ToxicArcRaidersData;
+int __ToxicArcRaidersX2, __ToxicArcRaidersY2;
+function draw_ToxicArcRaiders(axp8kqo2, rogfti6b) {
+// discord.gg/orla
+	gj21y58b = 1;
+	__ToxicArcRaidersBit = 0;
+	yx4ojik8 = x9714355[0];
+	yf7ffjwf = x9714355[1];
+	for (tdg193o0 = 0;
+	tdg193o0 < yf7ffjwf;
+	tdg193o0++) {
+		__ToxicArcRaidersY2 = rogfti6b + tdg193o0;
+		if (__ToxicArcRaidersY2 < 0 || __ToxicArcRaidersY2 >= 64) {
+			__ToxicArcRaidersY2 -= 64;
+					}
+		for (sai7940l = 0;
+		sai7940l < yx4ojik8;
+		sai7940l++) {
+			if (!__ToxicArcRaidersBit) {
+				__ToxicArcRaidersBit = 16;
+// discord.gg/orla
+				gj21y58b++;
+				__ToxicArcRaidersData = x9714355[gj21y58b];
+							}
+			__ToxicArcRaidersBit--;
+			__ToxicArcRaidersX2 = axp8kqo2 + sai7940l;
+			if (__ToxicArcRaidersX2 < 0 || __ToxicArcRaidersX2 >= 128) {
+				__ToxicArcRaidersX2 -= 128;
+							}
+			pixel_oled(__ToxicArcRaidersX2, __ToxicArcRaidersY2, test_bit(__ToxicArcRaidersData, __ToxicArcRaidersBit));
+					}
+			}
+	}
+function EatsShit101AciatsShit101() {
+	cls_oled(OLED_BLACK);
+	rect_oled(0,0, OLED_WIDTH, OLED_HEIGHT, OLED_BLACK, OLED_WHITE);
+	draw_ToxicArcRaiders(0, 0);
+	}
+// discord.gg/orla
+function a101EatsShit101AciatsShit101() {
+	cls_oled(OLED_BLACK);
+	draw_ToxicArcRaiders(2, 0);
+	}
+const int16 ygwhq9k3[] = {
+	23170,  23167,  23156,  23139,  23114,  23082,  23044,  22998,  22945,  22885,  22818,  22745,  22664,  22577,  22482,  22381,  22273,  22158,  22036,  21908,  21773,  21632,  21483,  21329,  21167,  21000,  20825,  20645,  20458,  20265,  20066,  19861,  19650,  19432,  19209,  18980,  18745,  18505,  18259,  18007,  17750,  17487,  17219,  16946,  16667,  16384,  16096,  15802,  15504,  15201,  14894,  14582,  14265,  13944,  13619,  13290,  12957,  12620,  12278,  11934,  11585,  11233,  10878,  10519,  10157,  9792,  9424,  9053,  8680,  8304,  7925,  7544,  7160,  6774,  6387,  5997,  5605,  5212,  4817,  4421,  4024,  3625,  3225,  2824,  2422,  2019,  1616,  1213,  809,  404,  0,  -404,  -809,  -1213,  -1616,  -2019,  -2422,  -2824,  -3225,  -3625,  -4024,  -4421,  -4817,  -5212,  -5605,  -5997,  -6387,  -6774,  -7160,  -7544,  -7925,  -8304,  -8680,  -9053,  -9424,  -9792,  -10157,  -10519,  -10878,  -11233,  -11585,  -11934,  -12278,  -12620,  -12957,  -13290,  -13619,  -13944,  -14265,  -14582,  -14894,  -15201,  -15504,  -15802,  -16096,  -16384,  -16667,  -16946,  -17219,  -17487,  -17750,  -18007,  -18259,  -18505,  -18745,  -18980,  -19209,  -19432,  -19650,  -19861,  -20066,  -20265,  -20458,  -20645,  -20825,  -21000,  -21167,  -21329,  -21483,  -21632,  -21773,  -21908,  -22036,  -22158,  -22273,  -22381,  -22482,  -22577,  -22664,  -22745,  -22818,  -22885,  -22945,  -22998,  -23044,  -23082,  -23114,  -23139,  -23156,  -23167,  -23170,  -23167,  -23156,  -23139,  -23114,  -23082,  -23044,  -22998,  -22945,  -22885,  -22818,  -22745,  -22664,  -22577,  -22482,  -22381,  -22273,  -22158,  -22036,  -21908,  -21773,  -21632,  -21483,  -21329,  -21167,  -21000,  -20825,  -20645,  -20458,  -20265,  -20066,  -19861,  -19650,  -19432,  -19209,  -18980,  -18745,  -18505,  -18259,  -18007,  -17750,  -17487,  -17219,  -16946,  -16667,  -16384,  -16096,  -15802,  -15504,  -15201,  -14894,  -14582,  -14265,  -13944,  -13619,  -13290,  -12957,  -12620,  -12278,  -11934,  -11585,  -11233,  -10878,  -10519,  -10157,  -9792,  -9424,  -9053,  -8680,  -8304,  -7925,  -7544,  -7160,  -6774,  -6387,  -5997,  -5605,  -5212,  -4817,  -4421,  -4024,  -3625,  -3225,  -2824,  -2422,  -2019,  -1616,  -1213,  -809,  -404,  0,  404,  809,  1213,  1616,  2019,  2422,  2824,  3225,  3625,  4024,  4421,  4817,  5212,  5605,  5997,  6387,  6774,  7160,  7544,  7925,  8304,  8680,  9053,  9424,  9792,  10157,  10519,  10878,  11233,  11585,  11934,  12278,  12620,  12957,  13290,  13619,  13944,  14265,  14582,  14894,  15201,  15504,  15802,  16096,  16384,  16667,  16946,  17219,  17487,  17750,  18007,  18259,  18505,  18745,  18980,  19209,  19432,  19650,  19861,  20066,  20265,  20458,  20645,  20825,  21000,  21167,  21329,  21483,  21632,  21773,  21908,  22036,  22158,  22273,  22381,  22482,  22577,  22664,  22745,  22818,  22885,  22945,  22998,  23044,  23082,  23114,  23139,  23156,  23167,  23170
+}
+;
+const int x9714355[] = {
+	124, 64, 0x0608, 0x3800, 0x0000, 0x0000, 0x0000, 0x0000, 0x00F2, 0x0000, 0x2207, 0x8000, 0x0000, 0x6000, 0x0000, 0x0000, 0x0DF0, 0x0000, 0x0470, 0x0023, 0xFFFC, 0x0000, 0x0200, 0x01FC, 0x4F88, 0x004C, 0x663B, 0xFFFF, 0xFC00, 0x400F, 0xEE01, 0xFFE0, 0xEF80, 0x00EE, 0x03FF, 0xFFFE, 0x0C7E, 0x00FC, 0xF03F, 0xFF01, 0xF000, 0x01E0, 0x7FFF, 0xFF0F, 0xF3F0, 0x3F9F, 0x0FFF, 0xF81C, 0x0000, 0x1E0F, 0xFFFE, 0x07FF, 0x9F83, 0xF1F0, 0xFFFF, 0x81C0, 0xC000, 0xE0FF, 0xFF83, 0xFF99, 0xFC7E, 0x1F1F, 0xC1F0, 0x1EC8, 0x006C, 0x1BC1, 0xF83F, 0xD3CF, 0xEFE1, 0xF1F8, 0x0C00, 0x0600, 0x07C3, 0x001F, 0x87F0, 0x7C7F, 0xFC1F, 0x3F00, 0x0002, 0x6000, 0xF800, 0x01F0, 0xFC07, 0xC3FF, 0x81F3, 0xF000, 0x007F, 0x70FE, 0x0000, 0x1F1F, 0x807C, 0x3FF0, 0x3F3F, 0x0004, 0x0638, 0x0FF8, 0x0103, 0xF1F8, 0x07C1, 0xFE03, 0xF3E0, 0x0000, 0x1F80, 0xCFC0, 0x003F, 0x1F00, 0xFC1F, 0xE03F, 0x3E00, 0x0007, 0xB801, 0xFE00, 0x03F1, 0xF00F, 0x83FF, 0x03F3, 0xE000, 0x001F, 0xE01F, 0xC600, 0x3E1F, 0x01F8, 0x7FF8, 0x3F3F, 0x0060, 0x07FF, 0x01EF, 0x8003, 0xE1F0, 0x1F87, 0xFFC3, 0xF3F0, 0x0F00, 0xE700, 0xC0F0, 0x803E, 0x1F03, 0xF0FC, 0xFE3E, 0x3F01, 0xF80E, 0x7E00, 0x2FC0, 0x0761, 0xF8FF, 0x1F87, 0xE2E1, 0xFEF5, 0x81F9, 0xC02C, 0x7800, 0x6E1E, 0xFFE3, 0xF83F, 0x1E1E, 0x7FF0, 0x0FC0, 0x0CF6, 0x0007, 0xE0FF, 0xFC7F, 0x0178, 0xE0E7, 0xFE00, 0x5240, 0x0640, 0x2076, 0x0FFF, 0x0FE0, 0x0F46, 0x067F, 0xC001, 0x0000, 0x000C, 0x07E0, 0x7FC1, 0xFC00, 0x7F20, 0x07F8, 0x3008, 0x0082, 0x90C0, 0x6C01, 0xF03F, 0x8003, 0xF800, 0x3E06, 0x0200, 0x07F0, 0x0000, 0x0000, 0x0790, 0x0000, 0x0000, 0x0040, 0x0800, 0x3F00, 0x0000, 0x0000, 0x0000, 0x0000, 0x4000, 0x0400, 0x0003, 0x6000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0xC0FC, 0x07F8, 0x7E3C, 0xBE3F, 0xEC00, 0x1000, 0x1867, 0x71FF, 0x1FE0, 0x7FC7, 0xE3CB, 0xF1FE, 0xDF07, 0xE000, 0x8E67, 0x1FFB, 0xFF07, 0xFC7F, 0x3CFF, 0x9FEF, 0xF8FE, 0x0001, 0xC771, 0xFFBC, 0xF071, 0xC7F3, 0xCE79, 0xFEFF, 0xDFF0, 0x0018, 0x7F1E, 0x7BCF, 0x071C, 0x7F1C, 0xE39C, 0x0F3D, 0xFF80, 0x0067, 0xF1E7, 0xBC60, 0x71C7, 0x71CE, 0x39C0, 0xF3DA, 0x7800, 0x0CFF, 0x1E7B, 0xC007, 0xFC77, 0x1CE3, 0x9C0F, 0x1D82, 0x0000, 0xCFF1, 0xE7BC, 0x807F, 0x8F79, 0xCE39, 0xFCF1, 0xDE38, 0x0000, 0xFF1E, 0xFBC0, 0x07F8, 0xF79C, 0xE39F, 0xCF3D, 0xE3C0, 0x000F, 0xF1FF, 0x3C00, 0x778F, 0xF9CE, 0x39FC, 0xFFCF, 0x0000, 0x01E7, 0x9FE3, 0xC007, 0x78FF, 0x9CE3, 0x9ECF, 0xFCF8, 0x0000, 0x1E79, 0xFE3C, 0xF073, 0x8FF9, 0xCE39, 0xC0FF, 0x87C8, 0x0001, 0xEFBD, 0xE3CF, 0x073D, 0xE39C, 0xE39C, 0x0F78, 0x3E40, 0x009E, 0x7BCF, 0x3CF0, 0x73DE, 0x39CF, 0xF9C0, 0xF781, 0xF300, 0x1BCF, 0xBCF3, 0xFE07, 0x1FE3, 0xFCFF, 0x9F8F, 0x380B, 0x9803, 0x3FFB, 0xCF3F, 0xE0F1, 0x4001, 0xCFF1, 0xFE73, 0xC079, 0xC073, 0xFFBC, 0xF1FC, 0x0000, 0x0000, 0x003F, 0xA73D, 0xE7C6, 0x0C3F, 0xFB87, 0x8F00, 0x0400, 0x0000, 0x007E, 0x71DE, 0x3C10, 0x07FF, 0xBC78, 0x0000, 0x0000, 0x0000, 0x002F, 0x1F23, 0xE000, 0x6C7B, 0xC0C0, 0x0000, 0x0000, 0x0000, 0x0011, 0x6F1E, 0x0007, 0x87F0, 0x0000, 0x0000, 0x0100, 0x0000, 0x001E, 0xF3E0, 0x0058, 0x7800, 0x0000, 0x0610, 0x1324, 0x8000, 0x0027, 0xFE00, 0x0586, 0x0000, 0x00F6, 0x6181, 0x337C, 0x1000, 0x003F, 0x6000, 0xF800, 0x0005, 0x1FEF, 0x9813, 0x97C0, 0xC000, 0x03F6, 0x000F, 0x0000, 0x2195, 0xFEF9, 0x833B, 0xEE42, 0x0000, 0x1F60, 0x00F0, 0x0004, 0x3BBB, 0xFFF8, 0x3F7E, 0xF7B8, 0x4000, 0xFC00, 0x1B00, 0x0083, 0xF3FB, 0xFF83, 0xEFFF, 0x7F43, 0x0003, 0xC001, 0xA000, 0x127F, 0x877F, 0xE1BF, 0xF37E, 0xB380, 0x0006, 0x001C, 0x0000, 0xCF18, 0xB3FF, 0xBBBF, 0x3040, 0x8600, 0x0060, 0x0380, 0x0018, 0x6175, 0x3FFB, 0xBFFF, 0x0408, 0x3000, 0x0200, 0x3000, 0x0304, 0x2002, 0xFFFB, 0xFFC0, 0x2041, 0x8000, 0x0803, 0x0000, 0x2000, 0x0007, 0xFFBF, 0x3F00, 0x0004, 0x0000, 0xC060, 0x0000, 0x0000, 0x007F, 0xFBF2, 0x0400, 0x0000, 0x000C, 0x0400, 0x0000, 0x0000, 0x07DB, 0xBE00, 0x0000, 0x0000, 0x0040, 0x4000, 0x0000, 0x0000, 0x2839, 0xE000, 0x0000, 0x0000, 0x0200, 0x0000, 0x0000, 0x0000, 0x8380, 0x0000, 0x0000, 0x0000, 0x2000, 0x0000, 0x0000, 0x0008, 0x1800, 0x0000, 0x0000, 0x0000
+}
+;
+
+
+// 67
+
+// discord.gg/orla

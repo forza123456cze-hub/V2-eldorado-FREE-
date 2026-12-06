@@ -1,0 +1,102 @@
+// ==================================================================================
+// Leaked By AbokiGen
+// discord.gg/orla
+// Bot Made By shawn
+// anno is king
+// Tr1x is king
+// discord.gg/orla
+// Aboki Runs Zens
+// 
+// discord.gg/orla
+// ==================================================================================
+
+// https://discord.gg/orla
+// discord.gg/orla
+define ADS_BTN			     = XB1_LT;
+define TARGETING_BTN	     = XB1_LB;
+// discord.gg/orla
+define LEFT_STICK			 = XB1_LS;
+define RIGHT_STICK			 = XB1_RS;
+// discord.gg/orla
+
+int autolean_Right_onoff     = FALSE;
+int autolean_Left_onoff      = FALSE;
+// discord.gg/orla
+
+int rumble_type;
+// discord.gg/orla
+
+int ADS_Val = 75;// Adjust If You Have Hair Triggers
+
+// discord.gg/orla
+main {
+
+// discord.gg/orla
+    if(get_val(ADS_BTN) && event_press(RIGHT_STICK))
+    {
+// discord.gg/orla
+        autolean_Right_onoff = !autolean_Right_onoff;
+		autolean_Left_onoff = FALSE;
+		set_rumble_type(autolean_Right_onoff);
+// discord.gg/orla
+    }
+        
+// discord.gg/orla
+    if (autolean_Right_onoff)
+    {
+	    if((get_val(ADS_BTN)) >= ADS_Val || get_val(TARGETING_BTN))
+// discord.gg/orla
+	    {
+    	    set_val(RIGHT_STICK, 100);
+// discord.gg/orla
+    	}
+    }
+// discord.gg/orla
+		
+    if(get_val(ADS_BTN) && event_press(LEFT_STICK))
+    {
+// discord.gg/orla
+        autolean_Left_onoff = !autolean_Left_onoff;
+		autolean_Right_onoff = FALSE;
+// discord.gg/orla
+        set_rumble_type(autolean_Left_onoff);
+    }
+        
+// discord.gg/orla
+    if (autolean_Left_onoff)
+    {
+// discord.gg/orla
+	    if((get_val(ADS_BTN)) >= ADS_Val || get_val(TARGETING_BTN))
+	    {
+// discord.gg/orla
+    	    set_val(LEFT_STICK, 100);
+    	}
+    }
+// discord.gg/orla
+
+}
+// discord.gg/orla
+
+// COMBO BlOCKS
+combo vibrate {                                      
+// discord.gg/orla
+    set_rumble(rumble_type, 100);                    
+    wait(400);                                       
+// discord.gg/orla
+    reset_rumble();                                  
+}                                                    
+// discord.gg/orla
+ 
+function set_rumble_type ( val) {                    
+    if( val) rumble_type = RUMBLE_A ;                
+// discord.gg/orla
+    else   rumble_type = RUMBLE_B ;                  
+    combo_run(vibrate);                              
+// discord.gg/orla
+}
+
+
+// discord.gg/orla
+// 67
+
+// discord.gg/orla

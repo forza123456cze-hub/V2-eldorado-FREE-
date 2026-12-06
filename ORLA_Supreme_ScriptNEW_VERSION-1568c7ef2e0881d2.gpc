@@ -1,0 +1,477 @@
+// =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+//  - The code below was created and distributed by the Orla Helper v3 bot
+//  - Everything below is 100% original work
+//  - This is part of the "Free" section of Orla
+//  - If you'd like to get the BEST scripts at the best price,
+//  - check out https://whop.com/checkout/plan_s2Kg7X4YsqUzR?d2c=true today! 
+// =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+/* 
+
+                                      ,----,         ,----,                                                                                                           ,----,         
+    ,----..        ,----..          ,/   .`|       ,/   .`|                                                                                       ,-.----.          ,/   .`|         
+   /   /   \      /   /   \       ,`   .'  :     ,`   .'  :    ,---,           ,---,                  .--.--.      ,----..   ,-.----.       ,---, \    /  \       ,`   .'  :         
+  /   .     :    /   .     :    ;    ;     /   ;    ;     /   '  .' \         '  .' \                /  /    '.   /   /   \  \    /  \   ,`--.' | |   :    \    ;    ;     /         
+ .   /   ;.  \  .   /   ;.  \ .'___,/    ,'  .'___,/    ,'   /  ;    '.      /  ;    '.             |  :  /`. /  |   :     : ;   :    \  |   :  : |   |  .\ : .'___,/    ,'          
+.   ;   /  ` ; .   ;   /  ` ; |    :     |   |    :     |   :  :       \    :  :       \            ;  |  |--`   .   |  ;. / |   | .\ :  :   |  ' .   :  |: | |    :     |           
+;   |  ; \ ; | ;   |  ; \ ; | ;    |.';  ;   ;    |.';  ;   :  |   /\   \   :  |   /\   \           |  :  ;_     .   ; /--`  .   : |: |  |   :  | |   |   \ : ;    |.';  ;           
+|   :  | ; | ' |   :  | ; | ' `----'  |  |   `----'  |  |   |  :  ' ;.   :  |  :  ' ;.   :           \  \    `.  ;   | ;     |   |  \ :  '   '  ; |   : .   / `----'  |  |           
+.   |  ' ' ' : .   |  ' ' ' :     '   :  ;       '   :  ;   |  |  ;/  \   \ |  |  ;/  \   \           `----.   \ |   : |     |   : .  /  |   |  | ;   | |`-'      '   :  ;           
+'   ;  \; /  | '   ;  \; /  |     |   |  '       |   |  '   '  :  | \  \ ,' '  :  | \  \ ,'           __ \  \  | .   | '___  ;   | |  \  '   :  ; |   | ;         |   |  '           
+ \   \  ',  /   \   \  ',  /      '   :  |       '   :  |   |  |  '  '--'   |  |  '  '--'            /  /`--'  / '   ; : .'| |   | ;\  \ |   |  ' :   ' |         '   :  |           
+  ;   :    /     ;   :    /       ;   |.'        ;   |.'    |  :  :         |  :  :                 '--'.     /  '   | '/  : :   ' | \.' '   :  | :   : :         ;   |.'            
+   \   \ .'       \   \ .'        '---'          '---'      |  | ,'         |  | ,'                   `--'---'   |   :    /  :   : :-'   ;   |.'  |   | :         '---'              
+    `---`          `---`                                    `--''           `--''                                 \   \ .'   |   |.'     '---'    `---'.|                            
+                                                                                                                   `---`     `---'                  `---`                            
+                                                                                                                                                                                     
+*/ 
+/*
+               ,--,                                                                                                           ,--,                                  
+,-.----.    ,---.'|                                                                 ,--.                       ,-.----.    ,---.'|                                  
+\    /  \   |   | :                     ,----..               ,---,               ,--.'|     ,---,             \    /  \   |   | :       ,---,                      
+|   :    \  :   : |             ,--,   /   /   \             '  .' \          ,--,:  : |   .'  .' `\           |   :    \  :   : |      '  .' \               ,---, 
+|   |  .\ : |   ' :           ,'_ /|  |   :     :           /  ;    '.     ,`--.'`|  ' : ,---.'     \          |   |  .\ : |   ' :     /  ;    '.            /_ ./| 
+.   :  |: | ;   ; '      .--. |  | :  .   |  ;. /          :  :       \    |   :  :  | | |   |  .`\  |         .   :  |: | ;   ; '    :  :       \     ,---, |  ' : 
+|   |   \ : '   | |__  ,'_ /| :  . |  .   ; /--`           :  |   /\   \   :   |   \ | : :   : |  '  |         |   |   \ : '   | |__  :  |   /\   \   /___/ \.  : | 
+|   : .   / |   | :.'| |  ' | |  . .  ;   | ;  __          |  :  ' ;.   :  |   : '  '; | |   ' '  ;  :         |   : .   / |   | :.'| |  :  ' ;.   :   .  \  \ ,' ' 
+;   | |`-'  '   :    ; |  | ' |  | |  |   : |.' .'         |  |  ;/  \   \ '   ' ;.    ; '   | ;  .  |         ;   | |`-'  '   :    ; |  |  ;/  \   \   \  ;  `  ,' 
+|   | ;     |   |  ./  :  | | :  ' ;  .   | '_.' :         '  :  | \  \ ,' |   | | \   | |   | :  |  '         |   | ;     |   |  ./  '  :  | \  \ ,'    \  \    '  
+:   ' |     ;   : ;    |  ; ' |  | '  '   ; : \  |         |  |  '  '--'   '   : |  ; .' '   : | /  ;          :   ' |     ;   : ;    |  |  '  '--'       '  \   |  
+:   : :     |   ,/     :  | : ;  ; |  '   | '/  .'         |  :  :         |   | '`--'   |   | '` ,/           :   : :     |   ,/     |  :  :              \  ;  ;  
+|   | :     '---'      '  :  `--'   \ |   :    /           |  | ,'         '   : |       ;   :  .'             |   | :     '---'      |  | ,'               :  \  \ 
+`---'.|                :  ,      .-./  \   \ .'            `--''           ;   |.'       |   ,.'               `---'.|                `--''                  \  ' ; 
+  `---`                 `--`----'       `---`                              '---'         '---'                   `---`                                        `--`  
+                                                                                                                                                                    
+*/
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             int Reducer = TRUE;     int DeadZone = 6;      int AimAssistStrength  = 22;   int Delayd = 4;        int AAV = 4;   int CountPower,power,Power,Ypower,Xpower,Increment;       int Increments = 7;        int Strengths = 25;    int Profile = 40;   int ottaxy; int ottaAimAssist3 = TRUE;   int ottaAimAssist2 = TRUE;       int ottaAimAssist = TRUE;         int Fire = TRUE;  int ADS = TRUE;    int SlideTrackingToggle = TRUE;         int BuildTracker = FALSE;  define  BraveAimHeadShotAssistPower  = -4; int AimMagnet = TRUE; int AV,AH; define BAHHAP = 2;  int WaitExpo = 8;   int StrengthExpo = 10;              int Expo = TRUE; int aabooster = TRUE;                  int aaboostotta = 6;                      int F1 = 8;       int does = TRUE         int AutoTracking       = 9;         int AimAssistSize = 6;                int AimAssistTime = 10;          int StickyAim = TRUE;    int LessInputDelay = TRUE;define InputDelay = 5; int HairTrigger = TRUE; define Walk     = PS4_LY;define Strafe   = PS4_LX;int InstaReset = TRUE;int pickupComboActivated = FALSE;int AutoAim = TRUE;int AntiRecoil = FALSE;int antirecoilstrength = 14;int ENEMY_TRACKER=TRUE define AIM_X 	= PS4_RX;define LX 		= PS4_LX;define LY 		= PS4_LY;define AIM_Y 	= PS4_RY;int Delay 	= 12; int _v = DZ_R ; int Release = DZ_R + 1; int _strafe = DZ_L; define DZ_L 	= 1;  define invDZ_L 	= -1;	define DZ_R 	= 1; define invDZ_R 	= -1;define AdsBtn = PS4_L2 define FireBtn = PS4_R2 define Interact = PS4_SQUARE;define Wall     = PS4_R2;define Floor    = PS4_R1; define Ramp     = PS4_L2; define Trap     = PS4_SQUARE; define Roof     = PS4_L1;define Edit = PS4_CIRCLE; define Reset = PS4_R1; define Pickaxe    = PS4_L3; define Switch   = PS4_CIRCLE; define Build = PS4_CIRCLE; define instareset =  FALSE;define AimBot  = TRUE int Aa1=16,Aa2=16,Aa3=16  int DELAY2=8int BuildTrack,BuildCount;int BuildSyncTime;define AimPX1    = POLAR_RX;define AimPY2   = POLAR_RY;int AR_Ver;int AR_Horiz;int AntirecoilVertical,AntirecoilHorizontal define On       = TRUE;define Off      = FALSE;define PP1  = Off;define PP2 = 360,PP3 = 90,PP4 = 327,PP5 = 8,PP6 = 32767,PP7 = -32768,PP8 = 65536,PP9 = 23170; int PP10 = TRUE;int PP11            = 41;int PP12       = 15;int PP13      = On;int PP14,PP15,PP16;int PP17,PP18,PP19,PP20,PP21,PP22,PP23,PP24,PP25,PP26,PP27;
+const int16 PP28[] = { 
+	23170,  23167,  23156,  23139,  23114,  23082,  23044,  22998,  22945,  22885,  22818,  22745,  22664,  22577,  22482,  22381,  22273,  22158,  22036,  21908,  21773,  21632,  21483,  21329,  21167,  21000,  20825,  20645,  20458,  20265,  20066,  19861,  19650,  19432,  19209,  18980,  18745,  18505,  18259,  18007,  17750,  17487,  17219,  16946,  16667,  16384,  16096,  15802,  15504,  15201,  14894,  14582,  14265,  13944,  13619,  13290,  12957,  12620,  12278,  11934,  11585,  11233,  10878,  10519,  10157,  9792,  9424,  9053,  8680,  8304,  7925,  7544,  7160,  6774,  6387,  5997,  5605,  5212,  4817,  4421,  4024,  3625,  3225,  2824,  2422,  2019,  1616,  1213,  809,  404,  00,  -404,  -809,  -1213,  -1616,  -2019,  -2422,  -2824,  -3225,  -3625,  -4024,  -4421,  -4817,  -5212,  -5605,  -5997,  -6387,  -6774,  -7160,  -7544,  -7925,  -8304,  -8680,  -9053,  -9424,  -9792,  -10157,  -10519,  -10878,  -11233,  -11585,  -11934,  -12278,  -12620,  -12957,  -13290,  -13619,  -13944,  -14265,  -14582,  -14894,  -15201,  -15504,  -15802,  -16096,  -16384,  -16667,  -16946,  -17219,  -17487,  -17750,  -18007,  -18259,  -18505,  -18745,  -18980,  -19209,  -19432,  -19650,  -19861,  -20066,  -20265,  -20458,  -20645,  -20825,  -21000,  -21167,  -21329,  -21483,  -21632,  -21773,  -21908,  -22036,  -22158,  -22273,  -22381,  -22482,  -22577,  -22664,  -22745,  -22818,  -22885,  -22945,  -22998,  -23044,  -23082,  -23114,  -23139,  -23156,  -23167,  -23170,  -23167,  -23156,  -23139,  -23114,  -23082,  -23044,  -22998,  -22945,  -22885,  -22818,  -22745,  -22664,  -22577,  -22482,  -22381,  -22273,  -22158,  -22036,  -21908,  -21773,  -21632,  -21483,  -21329,  -21167,  -21000,  -20825,  -20645,  -20458,  -20265,  -20066,  -19861,  -19650,  -19432,  -19209,  -18980,  -18745,  -18505,  -18259,  -18007,  -17750,  -17487,  -17219,  -16946,  -16667,  -16384,  -16096,  -15802,  -15504,  -15201,  -14894,  -14582,  -14265,  -13944,  -13619,  -13290,  -12957,  -12620,  -12278,  -11934,  -11585,  -11233,  -10878,  -10519,  -10157,  -9792,  -9424,  -9053,  -8680,  -8304,  -7925,  -7544,  -7160,  -6774,  -6387,  -5997,  -5605,  -5212,  -4817,  -4421,  -4024,  -3625,  -3225,  -2824,  -2422,  -2019,  -1616,  -1213,  -809,  -404,  00,  404,  809,  1213,  1616,  2019,  2422,  2824,  3225,  3625,  4024,  4421,  4817,  5212,  5605,  5997,  6387,  6774,  7160,  7544,  7925,  8304,  8680,  9053,  9424,  9792,  10157,  10519,  10878,  11233,  11585,  11934,  12278,  12620,  12957,  13290,  13619,  13944,  14265,  14582,  14894,  15201,  15504,  15802,  16096,  16384,  16667,  16946,  17219,  17487,  17750,  18007,  18259,  18505,  18745,  18980,  19209,  19432,  19650,  19861,  20066,  20265,  20458,  20645,  20825,  21000,  21167,  21329,  21483,  21632,  21773,  21908,  22036,  22158,  22273,  22381,  22482,  22577,  22664,  22745,  22818,  22885,  22945,  22998,  23044,  23082,  23114,  23139,  23156,  23167,  23170 
+};
+
+const uint16 PP29[] = { 10, 20, 55, 80, 30, 65, 265, 90, 285, 290, 105, 15, 155, 85, 20, 35, 40, 70, 350, 160, 190, 280, 45, 30, 5, 35, 80, 165, 360, 165, 175, 85, 335, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 };
+
+const int16 PP30[] = { 
+	-23170, -22913, -22655, -22398, -22140, -21883, -21625, -21368, -21110, -20853, -20596, -20338, -20081, -19823, -19566, -19308, -19051, -18793, -18536, -18279, -18021, -17764, -17506, -17249, -16991, -16734, -16476, -16219, -15962, -15704, -15447, -15189, -14932, -14674, -14417, -14159, -13902, -13645, -13387, -13130, -12872, -12615, -12357, -12100, -11842, -11585, -11328, -11070, -10813, -10555, -10298, -10040, -9783, -9525, -9268, -9011, -8753, -8496, -8238, -7981, -7723, -7466, -7208, -6951, -6694, -6436, -6179, -5921, -5664, -5406, -5149, -4891, -4634, -4377, -4119, -3862, -3604, -3347, -3089, -2832, -2574, -2317, -2060, -1802, -1545, -1287, -1030, -772, -515, 257, 257, 515, 772, 1030, 1287, 1545, 1802, 2060, 2317, 2574, 2832, 3089, 3347, 3604, 3862, 4119, 4377, 4634, 4891, 5149, 5406, 5664, 5921, 6179, 6436, 6694, 6951, 7208, 7466, 7723, 7981, 8238, 8496, 8753, 9011, 9268, 9525, 9783, 10040, 10298, 10555, 10813, 11070, 11328, 11585, 11842, 12100, 12357, 12615, 12872, 13130, 13387, 13645, 13902, 14159, 14417, 14674, 14932, 15189, 15447, 15704, 15962, 16219, 16476, 16734, 16991, 17249, 17506, 17764, 18021, 18279, 18536, 18793, 19051, 19308, 19566, 19823, 20081, 20338, 20596, 20853, 21110, 21368, 21625, 21883, 22140, 22398, 22655, 22913, 23170, 23170, 22913, 22655, 22398, 22140, 21883, 21625, 21368, 21110, 20853, 20596, 20338, 20081, 19823, 19566, 19308, 19051, 18793, 18536, 18279, 18021, 17764, 17506, 17249, 16991, 16734, 16476, 16219, 15962, 15704, 15447, 15189, 14932, 14674, 14417, 14159, 13902, 13645, 13387, 13130, 12872, 12615, 12357, 12100, 11842, 11585, 11328, 11070, 10813, 10555, 10298, 10040, 9783, 9525, 9268, 9011, 8753, 8496, 8238, 7981, 7723, 7466, 7208, 6951, 6694, 6436, 6179, 5921, 5664, 5406, 5149, 4891, 4634, 4377, 4119, 3862, 3604, 3347, 3089, 2832, 2574, 2317, 2060, 1802, 1545, 1287, 1030, 772, 515, 257, -257, -515, -772, -1030, -1287, -1545, -1802, -2060, -2317, -2574, -2832, -3089, -3347, -3604, -3862, -4119, -4377, -4634, -4891, -5149, -5406, -5664, -5921, -6179, -6436, -6694, -6951, -7208, -7466, -7723, -7981, -8238, -8496, -8753, -9011, -9268, -9525, -9783, -10040, -10298, -10555, -10813, -11070, -11328, -11585, -11842, -12100, -12357, -12615, -12872, -13130, -13387, -13645, -13902, -14159, -14417, -14674, -14932, -15189, -15447, -15704, -15962, -16219, -16476, -16734, -16991, -17249, -17506, -17764, -18021, -18279, -18536, -18793, -19051, -19308, -19566, -19823, -20081, -20338, -20596, -20853, -21110, -21368, -21625, -21883, -22140, -22398, -22655, -22913, -23170
+};
+init{AntiRecoil=get_pvar(SPVAR_3,1,1,1); AR_Ver=get_pvar(SPVAR_11,1,99,antirecoilstrength);AR_Horiz=get_pvar(SPVAR_12,-99,99,0);}
+
+
+main{
+if(Expo) {
+    
+    if(get_ival(PS4_L2)) 
+    {
+
+        combo_run(Aim_Expo);
+
+        } else {
+
+        combo_stop(Aim_Expo);   
+    }
+}}
+
+
+main{
+if(aabooster){
+        combo_run(oottaaimbot);
+        if(abs(get_val(PS4_RX)) >= 15 || abs(get_val(PS4_LY)) <= 15 || abs(get_val(PS4_LX)) <= 15) {
+            combo_stop(oottaaimbot);
+        }
+        combo_run(Expo2);
+        if(abs(get_val(PS4_RX)) > 16 || abs(get_val(PS4_RY)) > 16) {
+            combo_stop(Expo2);
+        }
+        combo_run(Expo3);
+        if(abs(get_val(PS4_RX)) > 17 || abs(get_val(PS4_RY)) > 17) {
+            combo_stop(Expo3);
+        }
+    }
+ }
+
+
+
+main {
+	if(HairTrigger){
+		if(get_val(PS4_R2))set_val(PS4_R2,100); 
+		if(get_val(PS4_L2))set_val(PS4_L2,100)
+		if(get_val(PS4_R1))set_val(PS4_R1,100); 
+		if(get_val(PS4_L1))set_val(PS4_L1,100)
+		if(get_val(PS4_L3))set_val(PS4_L3,100); 
+		if(get_val(PS4_R3))set_val(PS4_R3,100)
+		if(get_val(PS4_CIRCLE))set_val(PS4_CIRCLE,100); 
+		if(get_val(PS4_CROSS))set_val(PS4_CROSS,100)
+		if(get_val(PS4_TRIANGLE))set_val(PS4_TRIANGLE,100); 
+		if(get_val(PS4_SQUARE))set_val(PS4_SQUARE,100)
+}}
+
+main{
+	if(LessInputDelay) {
+		VM(InputDelay);
+			}}
+main{
+  	if(InstaReset){
+ 		if(get_val(instareset))
+ 		combo_run(insta);}		
+    if (get_ival(PS4_R1) && get_ival(PS4_L1)) {
+		       if (!pickupComboActivated) {
+		                    pickupComboActivated = TRUE;
+		                          combo_run(PickUpMacro);  
+		                  }
+		            } else {
+		       pickupComboActivated = FALSE;  
+		    }
+
+if (BuildTracker) 
+{
+
+        
+    if (event_press(Build)) 
+    {
+            
+        BuildTrack = !BuildTrack;
+    }
+    
+        if (BuildTrack) 
+        {
+            
+            BuildCount += get_rtime();
+            
+            if (event_press(Pickaxe) || BuildCount == BuildSyncTime) 
+            {
+                
+                BuildTrack = FALSE;
+                BuildCount = 0;
+            }
+            
+            if (get_ival(Roof) || get_ival(Floor) || get_ival(Ramp) || get_ival(Wall) || get_ival(Trap)) 
+                
+                BuildCount = 0;
+        }
+    }
+    if (!BuildTrack) {
+        if (PP10) {
+        if (PP11 == 41 || PP11 == 42) {
+        		
+        		if (get_ival(AdsBtn) || PP13 && get_ival(FireBtn)) {
+            		
+            		if (PP11 == 41) {
+        		
+        				if (PP12 >= 10) PP17 = PP12 / 10;
+        			
+        				else PP17 = 10 / 10;
+        			
+        				PP18 = 50;
+        			}
+            	
+            		if (PP11 == 42) {
+        		
+        				if (PP12 >= 10) PP17 = PP12 / 10;
+        			
+        				else PP17 = 10 / 10;
+        			
+        				PP18 = 2;
+        			}
+            		
+            		PP31();
+            	}
+            
+            	if (!get_ival(AdsBtn) && !get_ival(FireBtn)) {
+            
+            		PP21 = 0;
+            		PP22 = 0;
+            	}
+        	}       	
+        }
+    
+
+	if(AntiRecoil){
+		if(get_ival(AdsBtn) && get_ival(FireBtn)){
+			combo_run(AntiRecoil);}}
+	
+		if(AutoAim){
+			combo_run(StrafeShot)}
+		if(AutoAim){
+			if(AutoAim && abs(get_ival(Strafe)) <= 22 && abs(get_ival(Walk)) <= 22){
+				combo_run(StrafeShot);}
+			else{
+				combo_stop(StrafeShot);}}
+}
+if (AimBot) {
+combo_run(AA1)if(abs(get_val(PS4_RX)) > 30 || abs(get_val(PS4_RY)) > 30)combo_stop(AA1)
+combo_run(AA2)if(abs(get_val(PS4_RX)) > 30 || abs(get_val(PS4_RY)) > 30)combo_stop(AA2)
+combo_run(AA3)if(abs(get_val(PS4_RX)) > 30 || abs(get_val(PS4_RY)) > 30)combo_stop(AA3)}}
+main	{
+if(ENEMY_TRACKER){
+		combo_run(ENEMY_TRACKER);
+		}}
+		combo ENEMY_TRACKER { 
+	    
+	  	set_val(AIM_Y,xy_val(AIM_Y, _v)); 
+		wait(Delay);
+		set_val(AIM_X,xy_val(AIM_X, _v)); 
+		set_val(LX,xy_val(LX, _strafe));
+		wait(6);
+		set_val(LY,xy_val(LY, _strafe));
+		wait(Delay); 
+		set_val(AIM_Y,xy_val(AIM_Y, _v * -1)); 
+		wait(Delay);
+		set_val(AIM_X,xy_val(AIM_X, _v * -1)); 
+		set_val(LX,xy_val(LX, _strafe * -1)); 
+		wait(6);
+		set_val(LY,xy_val(LY, _strafe * -1)); 
+		wait(Delay);
+}
+combo AA1{set_val(PS4_RX,Aa1)wait(DELAY2)set_val(PS4_RY,Aa1)set_val(PS4_RX,-Aa1)wait(DELAY2)set_val(PS4_RY,-Aa1)}
+combo AA2{set_val(PS4_RX,Aa2)              set_val(PS4_RY,Aa2)set_val(PS4_RX,-Aa2)wait(DELAY2)set_val(PS4_RY,-Aa2)}
+combo AA3{set_val(PS4_RX,Aa3)wait(DELAY2)set_val(PS4_RY,Aa3)set_val(PS4_RX,-Aa3)set_val(PS4_RY,-Aa3)}
+function xy_val(f_axis,f_val) { 
+	
+	if(abs(get_val(f_axis)) < Release) 
+	
+		return f_val; 
+		return get_val(f_axis); 
+} 
+function VM (f_speed) {
+	if (f_speed == 0) vm_tctrl(-0);
+	else if(f_speed == 1) vm_tctrl(-2);
+	else if(f_speed == 2) vm_tctrl(-4);
+	else if(f_speed == 3) vm_tctrl(-6);
+	else if(f_speed == 4) vm_tctrl(-8);
+	else if(f_speed == 5) vm_tctrl(-9);
+	}
+
+	
+combo AntiRecoil{
+AntirecoilVertical = get_val(PS4_RY) + AR_Ver;
+if(AntirecoilVertical > 100) AntirecoilVertical = 100;
+if(abs(get_val(PS4_RY)) < abs(AR_Ver) +  5) set_val(PS4_RY, (AntirecoilVertical));
+AntirecoilHorizontal = get_val(PS4_RX) + AR_Horiz;    if(AntirecoilHorizontal > 100) AntirecoilHorizontal = 100;
+if(abs(get_val(PS4_RX)) < abs(AR_Horiz)  + 5) set_val(PS4_RX, AntirecoilHorizontal);}
+
+combo PickUpMacro {                            
+
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8);
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8)
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);
+    wait(8)
+    set_val(PS4_SQUARE, 100);
+    wait(8);
+    set_val(PS4_SQUARE, 0);  
+}
+main {
+if (get_ival(PS4_DOWN)){
+combo_run (Macro)}}
+main { 
+if(StickyAim){
+if(get_ival(PS4_R2))
+combo_run(StickyAim);
+   }
+ }
+combo Macro{
+set_val(PS4_R2, 100)
+wait(20)
+set_val(PS4_CIRCLE, 100)
+wait(20)
+set_val(PS4_R2, 100)
+wait(20)
+set_val(PS4_TRIANGLE, 100)
+}
+main{ 
+if (AimMagnet) { 
+ if(get_ival(PS4_R2)) { 
+ combo_run(AimMagnet); 
+      }  
+  }}
+combo StrafeShot{
+	set_val(Strafe,-100);
+	wait(1);
+	set_val(Strafe,100);}
+	combo Aim_Expo {
+
+    set_val(PS4_RY,AxisRelease(PS4_RY,StrengthExpo));
+    wait(WaitExpo);
+    set_val(PS4_RX,AxisRelease(PS4_RX,StrengthExpo));
+    set_val(PS4_LX,AxisRelease(PS4_LX,StrengthExpo));
+    wait(WaitExpo);
+    set_val(PS4_RY,AxisRelease(PS4_RY,StrengthExpo));
+    wait(WaitExpo);
+    set_val(PS4_RX,AxisRelease(PS4_RX,inv(StrengthExpo)));
+    wait(WaitExpo);
+    set_val(PS4_RX,AxisRelease(PS4_RX,inv(StrengthExpo)));
+    set_val(PS4_LX,AxisRelease(PS4_LX,inv(StrengthExpo)));
+    wait(WaitExpo);
+}
+combo AimMagnet { AV = get_val(PS4_RY) + BraveAimHeadShotAssistPower; if(AV > 100) AV = 100; if(abs(get_val(PS4_RY)) < abs(BraveAimHeadShotAssistPower) + 5) set_val(PS4_RY, (AV)); AH = get_val(PS4_RX) + BAHHAP; if(AH > 100) AH = 100; if(abs(get_val(PS4_RX)) < abs(BAHHAP) + 5) set_val(PS4_RX, AH); }
+
+function AxisRelease(AxisXY,AxisVal) {
+
+    if (abs(get_ival(AxisXY)) <= StrengthExpo) 
+
+        return AxisVal;
+        return get_ival(AxisXY);
+}
+combo StickyAim {
+offset(PS4_RY,AimAssistSize);
+wait(AimAssistTime);
+offset(PS4_RX,AimAssistSize);
+offset(PS4_LX,AimAssistSize);
+wait(AimAssistTime);
+offset(PS4_RY,inv(AimAssistSize));
+wait(AimAssistTime);
+offset(PS4_RX,inv(AimAssistSize));
+offset(PS4_LX,inv(AimAssistSize));
+wait(AimAssistTime);
+}
+combo oottaaimbot {
+    set_val(PS4_RX, aaboostotta);
+    set_val(PS4_RY, aaboostotta);
+    wait(1);
+    set_val(PS4_RX, -aaboostotta);
+    set_val(PS4_RY, -aaboostotta);
+    wait(1);
+}
+combo Expo2 {
+    set_val(PS4_RX, F1);
+    wait(1);
+    set_val(PS4_RY, F1);
+    wait(1);
+}
+combo Expo3 {
+    set_val(PS4_RX, F1);
+    wait(1);
+    set_val(PS4_RY, F1);
+    wait(1);
+}
+main{
+if (SlideTrackingToggle) {
+if (!BuildTracker) {
+if(get_val(PS4_L2) && get_val(PS4_R2))SlideTracking();
+} }}
+
+function SlideTracking(){
+SetValue(PS4_RY,-8) 
+}
+function SetValue (int val1,val2){
+if(Initiate(Return(val1)) < 10) set_val(val1,val2) 
+}
+function Initiate(int abs){
+if(abs < 0) abs = inv(abs) return abs;
+}
+
+function Return (int getvalue){
+getvalue = get_val(getvalue) return getvalue;
+}
+function Text (Character, Font) { 
+return (OLED_WIDTH / 2 + 1) - (( Character * Font) / 2 + 1);
+}
+function offset(Stick,Value) {
+  set_val(Stick, clamp(Value * (100 - abs(get_val(Stick))) / 100 + get_val(Stick), -100, 100));
+  return;
+}
+init {
+cls_oled(1);
+print (Text (18, OLED_FONT_SMALL_WIDTH), 15, OLED_FONT_SMALL,OLED_BLACK, T2 [0]);
+print (Text (18, OLED_FONT_SMALL_WIDTH), 38, OLED_FONT_SMALL,OLED_BLACK, T4 [0]);
+}
+const string T2[]={"  SUPREME SCRIPT  "}
+const string T4[]={"  MADE BY OOTTAA  "}
+main{
+vm_tctrl(-5); 
+combo_run(Color)
+}
+combo Color{
+set_rgb (215,25,0)
+wait (200);
+set_rgb (175,20,0)
+wait (200);
+set_rgb (135,15,0)
+wait (200);
+set_rgb (95,10,0)
+wait (200);
+set_rgb (55,5,0)
+wait (200);}
+main{
+if (ottaAimAssist) { if (event_press(ADS)) { Power = TRUE;} else if (!get_ival(ADS) && event_press(Fire)) { Power = TRUE; } if (get_ival(ADS) || get_ival(Fire)) { ottaxy = isqrt(abs(get_ival(PS4_RX)) * abs(get_ival(PS4_RX)) + abs(get_ival(PS4_RY)) * abs(get_ival(PS4_RY))); if (Profile == 1) AimAssist2(Strengths,Increments); } else { CountPower = 0; power = TRUE; } }
+if(ottaAimAssist3) { if(get_val(ADS)> 95){ combo_run(ottaAimAssist3);} if(abs(get_val(9)) > 19 || abs(get_val(10)) > 19) combo_stop(ottaAimAssist3); }
+if (ottaAimAssist2) { if (get_val(ADS)> 4/1<1000) { combo_run(ottaAimAssist2); } if (abs(get_val(PS4_RX)) > 19 || abs(get_val(PS4_RY)) > 19) { combo_stop(ottaAimAssist2); } }
+} 
+function AimAssist2 (Strength,Step) { if (Power) { Ypower = Strength; Xpower = Strength * -1; Increment = Step; Power = TRUE; } if (!power) { Xpower += Increment; Ypower -= Increment; } else { Xpower -= Increment; Ypower += Increment; } CountPower ++; if (CountPower >= (Strength / Increment)) { power = !power; CountPower = 0; } if (ottaxy > DeadZone) { if (Reducer) { set_val(PS4_RY,(Ypower - Strength / 2)); set_val(PS4_RX,(Xpower - Strength / 2 * -1)); } else { set_val(PS4_RY,(Ypower - Strength / 2) + get_ival(PS4_RY)); set_val(PS4_RX,(Xpower - Strength / 2 * -1) + get_ival(PS4_RX)); } } else { if (Reducer) { set_val(PS4_RY,(Ypower - Strength / 2)); set_val(PS4_RX,(Xpower - Strength / 2 * -1)); } else { set_val(PS4_RY,(Ypower - Strength / 2)); set_val(PS4_RX,(Xpower - Strength / 2 * -1)); } } }
+combo AimTracking1 {AutoTracking = inv(AutoTracking)Val(PS4_RX,AutoTracking)Val(PS4_RY,AutoTracking)}
+main{
+if(does){
+combo_run(AimTracking1)}}
+combo ottaAimAssist3 { set_val(10, (AimAssistStrength)); wait(10) set_val(9, (AimAssistStrength)); wait(10) set_val(10, AimAssistStrength * -1); wait(10) set_val(9, AimAssistStrength * -1); wait(10); }
+combo ottaAimAssist2  { set_val(PS4_RY, (AAV)); wait(Delayd) set_val(PS4_RX, (AAV)); wait(Delayd) set_val(PS4_RY, AAV * -1); wait(Delayd) set_val(PS4_RX, AAV * -1); wait(Delayd)}
+function Val(int Axis,STRENGTH) {if(ABS3(get_val(Axis)) < 1)set_val(Axis,STRENGTH)}function ABS3(int ABS) {ABS = abs(ABS)return ABS;}
+combo insta {
+	set_val(Edit, 100);
+ 	wait(40);
+	set_val(Reset, 100);
+ wait(80)}
+
+function PP31() {	PP21 += get_rtime();				PP20 = (PP20 + PP18);				if (!PP22) 				PP32(PP20,(PP21 * PP17 / 10 * 2 * 327));			if (PP22 == 1)  				PP32(PP20,(PP21 * PP17 / 10 * 2 * 327));		if (PP22 == 2)  				PP32(PP20,inv(PP21 * PP17 / 10 * 2 * 327));	if (PP22 == 3) {				PP32(PP20,inv(PP21 * PP17 / 10 * 2 * 327));			if (PP21 > 50) {					PP21 = Off;			PP22 = Off;		}		} else if (PP21 > 50) {				PP21 = Off;		PP22 ++;	}}function PP32(PP19,PP23) {		PP23 = PP23 >> On;	set_val(AimPX1,get_ival(AimPX1) + inv(clamp(((PP23 * PP33(PP19 + PP15) >> (PP24 + PP14)) / (PP9) << On),PP7 + get_ival(AimPX1),PP6 + get_ival(AimPX1))));		if (PP1) {				set_val(AimPY2,get_ival(AimPY2) + inv(PP27 * PP4) + inv(clamp(((PP23 * PP34(PP19 + PP16) >> (PP25 + PP14)) / (PP9) << On),PP7 + get_ival(AimPY2),PP6 + get_ival(AimPY2) + inv(PP27 * PP4))));		} else {				set_val(AimPY2,get_ival(AimPY2) + (PP27 * PP4) + inv(clamp(((PP23 * PP34(PP19 + PP16) >> (PP25 + PP14)) / (PP9) << On),PP7 + get_ival(AimPY2) + (PP27 * PP4),PP6 + get_ival(AimPY2))));	}}function PP33(PP19) {  	if (!PP26 || PP26 == 4) {			return PP36(PP28[((PP35(PP19 - On) + PP3) % PP2)],PP28[((PP35(PP19 + On) + PP3) % PP2)],inv(PP7));    	} else if (PP26 == PP29[33] || PP26 == 5) {    		return PP36(PP30[((PP35(PP19 - On) + PP3) % PP2)],PP30[((PP35(PP19 + On) + PP3) % PP2)],inv(PP7));  	}  	  	return Off;}function PP34(PP19) {    	if (!PP26 || PP26 == PP29[37]) {  	  		return PP36(PP28[(PP35(PP19 - On))],PP28[(PP35(PP19 + On))],inv(PP7));  	  	} else if (PP26 == PP29[33] || PP26 == PP29[36]) {  	  		return PP36(PP30[(PP35(PP19 - On))],PP30[(PP35(PP19 + On))],inv(PP7));  	}  	  	return Off;}function PP36(PP37,PP38,PP39) {  	return PP40(PP41(PP42(PP37),PP42(PP38),PP39)); }function PP35(PP19) {  	if (PP19 < Off) {  		  		PP19 = PP2 + (PP19 % PP2);  	}  	  	PP19 = (PP19 + PP3) % PP2;  	  	return PP19;}function PP40(PP39) { 	if (PP39 >= Off) {			return (PP39 + PP8 >> On) / PP8; 	}		return (PP39 - PP8 >> On) / PP8; }function PP41(PP37,PP38,PP39) { 		return PP43((PP8 - PP39),PP37) + PP43(PP39,PP38); }function PP42(PP39) { 	return PP39 * PP8; }function PP43(PP44,PP45) { 	return ((PP44 >> PP5) * (PP45 >> PP5)); } ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ÃÂ¯ÃÂ¿ÃÂ½ ÃÂºÃÂ¾Ã
+Â½ÃÂ¼Ã¢â¬Â¦ÃÂ±ÃâÃÂ±ÃÂÃÂ±Ã¢âÂ¬ÃÂ¶ÃÂÃÂ´Ã¢â¬Å¾ÃÂ± ÃºÂ¾ÂÂ¹ÂÂºÂÂ½ÂÂ¾ÂÃÃ¹ÃÃ»Ã ú¿·´¶Äð³
+°Ã

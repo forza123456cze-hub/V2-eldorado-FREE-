@@ -1,0 +1,720 @@
+/* ********************* GPC FILE RECOVERED ********************* */
+
+// ARC RAIDERS - DADA EDITION (EXTENDED)
+// ADS/HIP Progressive Recoil + Dynamic ADS Recoil + ADS Rapid Fire (lvl 1–5) + Aim + Jump + Rapid Light
+
+// VERSION: 25.2 EXT
+
+// Buttons
+define FIRE_BTN      = XB1_RT;
+define ADS_BTN       = XB1_LT;
+define RX_AXIS       = XB1_RX;
+define RY_AXIS       = XB1_RY;
+define MENU_BTN      = XB1_LB;
+define TOGGLE_BTN    = XB1_A;
+define SLIDE_BTN     = XB1_B;
+define RAPID_BTN     = XB1_RIGHT; // Rapid LIGHT (D-Pad Right)
+define RS_BTN        = XB1_RS;    // Правий стик (кнопка) – блочить RapidFire
+
+// Version digits for boot animation
+define V_DIGIT_1 = 2;
+define V_DIGIT_2 = 5;
+define V_DIGIT_3 = 2;
+
+// Persistent vars
+// ADS recoil
+define PVAR_RECOIL_ADS  = SPVAR_1;
+// AIM assist level
+define PVAR_AIM         = SPVAR_2;
+// JUMP level
+define PVAR_JUMP        = SPVAR_3;
+// Rapid LIGHT level
+define PVAR_RLIGHT      = SPVAR_4;
+// Toggles
+define PVAR_T_REC_ADS   = SPVAR_5;
+define PVAR_T_AIM       = SPVAR_6;
+define PVAR_T_JUMP      = SPVAR_7;
+define PVAR_T_RLIGHT    = SPVAR_8;
+
+// HIP recoil
+define PVAR_RECOIL_HIP  = SPVAR_9;
+define PVAR_T_REC_HIP   = SPVAR_10;
+
+// Rapid Fire ADS (level 1–5 + toggle)
+define PVAR_RF_LEVEL    = SPVAR_11;
+define PVAR_T_RAPIDFIRE = SPVAR_12;
+
+define SCREEN_W      = 128;
+define SCREEN_H      = 64;
+
+// Circle AA tables
+const int16 cosTableCircle[] = {
+  100, 98, 92, 83, 71, 56, 38, 20, 0, -20, -38, -56, -71, -83, -92, -98,
+  -100, -98, -92, -83, -71, -56, -38, -20, 0, 20, 38, 56, 71, 83, 92, 98,
+  100, 98, 92, 83, 71, 56, 38, 20, 0, -20, -38, -56, -71, -83, -92, -98,
+  -100, -98, -92, -83, -71, -56, -38, -20, 0, 20, 38, 56, 71, 83, 92, 98
+};
+
+const int16 sinTableCircle[] = {
+  0, 20, 38, 56, 71, 83, 92, 98, 100, 98, 92, 83, 71, 56, 38, 20,
+  0, -20, -38, -56, -71, -83, -92, -98, -100, -98, -92, -83, -71, -56, -38, -20,
+  0, 20, 38, 56, 71, 83, 92, 98, 100, 98, 92, 83, 71, 56, 38, 20,
+  0, -20, -38, -56, -71, -83, -92, -98, -100, -98, -92, -83, -71, -56, -38, -20
+};
+
+// Values (levels)
+int val_recoil_ads;
+int val_recoil_hip;
+int val_aim;
+int val_jump;
+int val_rlight;
+int val_rfire_level;
+
+// Toggles
+int tog_recoil_ads;
+int tog_recoil_hip;
+int tog_aim;
+int tog_jump;
+int tog_rlight;
+int tog_rfire;
+
+// Menu / UI
+int edit_active;
+int page_index;
+int boot_active;
+int boot_timer;
+int saver_timer;
+int led_brightness;
+int show_display;
+int d_val;
+int d_x;
+int d_y;
+int sx;
+int sy;
+int digit_num;
+int p_x;
+int box_x;
+int box_y;
+
+// Jump
+int db_timer;
+int db_running;
+int noise;
+int jump_wait;
+int math_temp;
+
+// Rapid Light
+int rl_timer;
+int rl_wait;
+int rl_hold;
+int target_hz;
+
+// Sticks / recoil
+int final_rx;
+int final_ry;
+int aa_tmp; // <<< для простого Aim Assist
+
+// ADS progressive recoil + dynamic
+int ar_timer_ads;
+int ar_max_ads;
+int ar_now_ads;
+
+// HIP progressive recoil
+int ar_timer_hip;
+int ar_max_hip;
+int ar_now_hip;
+
+// Dynamic ADS recoil vars (для антирекойлу)
+int last_rx_rec;
+int rx_delta_rec;
+int dyn_factor;
+
+// Aim assist circle
+int circle_step;
+int aa_x;
+int aa_y;
+int aa_radius;
+
+// Aim assist own delta
+int last_rx_aa;
+int rx_delta_aa;
+int mag;
+int ads_r; // для вертикального магніта
+
+// Rapid fire ADS
+int rf_delay_ms;
+
+// Boot & logo
+int hum_timer;
+int d_val_tmp;
+
+// -------- INIT --------
+init {
+    // Levels
+    val_recoil_ads = get_pvar(PVAR_RECOIL_ADS, 1, 10, 5);
+    val_aim        = get_pvar(PVAR_AIM,        1, 10, 3);
+    val_jump       = get_pvar(PVAR_JUMP,       1, 10, 5);
+    val_rlight     = get_pvar(PVAR_RLIGHT,     1, 10, 5);
+    val_recoil_hip = get_pvar(PVAR_RECOIL_HIP, 0, 10, 3);
+    val_rfire_level= get_pvar(PVAR_RF_LEVEL,   1,  5, 3);
+
+    // Toggles
+    tog_recoil_ads = get_pvar(PVAR_T_REC_ADS,   0, 1, 1);
+    tog_aim        = get_pvar(PVAR_T_AIM,       0, 1, 1);
+    tog_jump       = get_pvar(PVAR_T_JUMP,      0, 1, 1);
+    tog_rlight     = get_pvar(PVAR_T_RLIGHT,    0, 1, 1);
+    tog_recoil_hip = get_pvar(PVAR_T_REC_HIP,   0, 1, 1);
+    tog_rfire      = get_pvar(PVAR_T_RAPIDFIRE, 0, 1, 1);
+
+    // First run defaults (якщо не було нічого)
+    if(get_pvar(PVAR_RECOIL_ADS, 0, 10, 0) == 0) {
+        val_recoil_ads = 5; set_pvar(PVAR_RECOIL_ADS, 5); tog_recoil_ads = 1; set_pvar(PVAR_T_REC_ADS, 1);
+        val_aim        = 3; set_pvar(PVAR_AIM,        3); tog_aim        = 1; set_pvar(PVAR_T_AIM,    1);
+        val_jump       = 5; set_pvar(PVAR_JUMP,       5); tog_jump       = 1; set_pvar(PVAR_T_JUMP,   1);
+        val_rlight     = 5; set_pvar(PVAR_RLIGHT,     5); tog_rlight     = 1; set_pvar(PVAR_T_RLIGHT, 1);
+        val_recoil_hip = 3; set_pvar(PVAR_RECOIL_HIP, 3); tog_recoil_hip = 1; set_pvar(PVAR_T_REC_HIP,1);
+        val_rfire_level= 3; set_pvar(PVAR_RF_LEVEL,   3); tog_rfire      = 1; set_pvar(PVAR_T_RAPIDFIRE,1);
+    }
+
+    // Misc
+    edit_active  = 0;
+    page_index   = 0;
+    saver_timer  = 0;
+    boot_active  = 1;
+    boot_timer   = 0;
+    circle_step  = 0;
+    ar_timer_ads = 0;
+    ar_timer_hip = 0;
+    last_rx_rec  = 0;
+    last_rx_aa   = 0;
+    rf_delay_ms  = 55; // дефолт для RF lvl 3
+
+    set_rgb(0, 0, 100);
+}
+
+// -------- MAIN --------
+main {
+    if(boot_active) {
+        boot_timer = boot_timer + get_rtime();
+        combo_run(DrawTerminalBoot);
+        if(boot_timer > 2200) {
+            boot_active = 0;
+            cls_oled(0);
+            set_rgb(0, 0, 100);
+        }
+    }
+
+    // MENU BTN
+    if(get_val(MENU_BTN)) {
+        edit_active = 1;
+        saver_timer = 0;
+    } else {
+        edit_active = 0;
+        saver_timer = saver_timer + get_rtime();
+    }
+
+    if(edit_active) {
+        // MENU MODE
+        show_display = 1;
+        if(GetCurrentToggle()) set_rgb(0, 100, 0);
+        else                   set_rgb(100, 0, 0);
+
+        // Блочимо всі інші дії, поки в меню
+        set_val(XB1_UP, 0);
+        set_val(XB1_DOWN, 0);
+        set_val(XB1_LEFT, 0);
+        set_val(XB1_RIGHT, 0);
+        set_val(SLIDE_BTN, 0);
+        set_val(TOGGLE_BTN, 0);
+
+        // Сторінки 0..5
+        if(event_press(XB1_RIGHT)) {
+            page_index = page_index + 1;
+            if(page_index > 5) page_index = 0;
+        }
+        if(event_press(XB1_LEFT)) {
+            page_index = page_index - 1;
+            if(page_index < 0) page_index = 5;
+        }
+        if(event_press(XB1_UP))   ModifyValue(1);
+        if(event_press(XB1_DOWN)) ModifyValue(-1);
+        if(event_press(TOGGLE_BTN)) ToggleCurrentMod();
+    } else {
+        // GAME MODE
+        // Screen saver + LED
+        if(saver_timer < 2000) {
+            show_display = 1;
+            led_brightness = 100 - (saver_timer / 20);
+            if(led_brightness < 0) led_brightness = 0;
+            set_rgb(0, 0, led_brightness);
+        } else {
+            show_display = 0;
+            set_rgb(0, 0, 0);
+            cls_oled(0);
+        }
+
+        final_rx = get_val(RX_AXIS);
+        final_ry = get_val(RY_AXIS);
+
+        // --- Dynamic RX speed для ADS recoil ---
+        rx_delta_rec = last_rx_rec - final_rx;
+        if(rx_delta_rec < 0) rx_delta_rec = -rx_delta_rec;
+        last_rx_rec = final_rx;
+
+        ////////////////////////////////////////////////////////////////////
+        // ===== SIMPLE ADS AIM ASSIST (лише ADS, без кола, не мішaє) =====
+        ////////////////////////////////////////////////////////////////////
+        if(tog_aim && val_aim > 0 && get_val(ADS_BTN))
+        {
+            aa_tmp = val_aim * 2;
+            if(aa_tmp < 1)  aa_tmp = 1;
+            if(aa_tmp > 20) aa_tmp = 20;
+
+            aa_tmp = 100 - aa_tmp;
+            if(aa_tmp < 80) aa_tmp = 80;   // максимум ~20% вплив
+            if(aa_tmp > 99) aa_tmp = 99;   // мінімальний ефект
+
+            final_rx = final_rx * aa_tmp / 100;
+            final_ry = final_ry * aa_tmp / 100;
+        }
+
+        // --- ADS PROGRESSIVE RECOIL + Dynamic AI ---
+        if(tog_recoil_ads && val_recoil_ads > 0 && get_val(FIRE_BTN) && get_val(ADS_BTN)) {
+            ar_timer_ads = ar_timer_ads + get_rtime();
+            if(ar_timer_ads > 50) ar_timer_ads = 50;
+
+            ar_max_ads = val_recoil_ads * 4;
+            ar_now_ads = ar_max_ads * ar_timer_ads;
+            ar_now_ads = ar_now_ads / 50;
+
+            dyn_factor = 100; // % при спокої
+            if(rx_delta_rec > 10) dyn_factor = 80;
+            if(rx_delta_rec > 20) dyn_factor = 60;
+            if(rx_delta_rec > 35) dyn_factor = 40;
+            if(dyn_factor < 30)   dyn_factor = 30;
+
+            ar_now_ads = ar_now_ads * dyn_factor;
+            ar_now_ads = ar_now_ads / 100;
+
+            final_ry = final_ry + ar_now_ads;
+        } else {
+            ar_timer_ads = 0;
+        }
+
+        // --- HIP PROGRESSIVE RECOIL (така ж формула, без dynamic) ---
+        if(tog_recoil_hip && val_recoil_hip > 0 && get_val(FIRE_BTN) && !get_val(ADS_BTN)) {
+            ar_timer_hip = ar_timer_hip + get_rtime();
+            if(ar_timer_hip > 50) ar_timer_hip = 50;
+
+            ar_max_hip = val_recoil_hip * 4;
+            ar_now_hip = ar_max_hip * ar_timer_hip;
+            ar_now_hip = ar_now_hip / 50;
+
+            final_ry = final_ry + ar_now_hip;
+        } else {
+            ar_timer_hip = 0;
+        }
+
+        // --- APPLY stick clamp ---
+        if(tog_aim || tog_recoil_ads || tog_recoil_hip) {
+            if(final_rx > 100) final_rx = 100;
+            if(final_rx < -100) final_rx = -100;
+            if(final_ry > 100) final_ry = 100;
+            if(final_ry < -100) final_ry = -100;
+            set_val(RX_AXIS, final_rx);
+            set_val(RY_AXIS, final_ry);
+        }
+
+        // --- SMART JUMP (Double-B) ---
+        if(tog_jump && val_jump > 0) {
+            if(get_val(SLIDE_BTN)) {
+                db_timer = db_timer + get_rtime();
+                if(val_jump <= 5) {
+                    math_temp = val_jump * 50;
+                    jump_wait = 350 - math_temp;
+                } else {
+                    math_temp = val_jump * 10;
+                    jump_wait = 150 - math_temp;
+                }
+                noise = get_rtime() % 21;
+                math_temp = jump_wait + noise;
+
+                if(db_timer >= math_temp && !db_running) {
+                    combo_run(DoubleB_Action);
+                    db_running = 1;
+                }
+                if(db_running) set_val(SLIDE_BTN, 0);
+            } else {
+                db_timer = 0;
+                db_running = 0;
+            }
+        }
+
+        // --- RAPID LIGHT (D-Pad Right) ---
+        if(tog_rlight && val_rlight > 0 && get_val(RAPID_BTN)) {
+            if(rl_timer == 0) {
+                 math_temp = val_rlight - 1;
+                 math_temp = math_temp * 16;
+                 math_temp = math_temp / 9;
+                 target_hz = 4 + math_temp;
+
+                 rl_wait = 1000 / target_hz;
+
+                 rl_hold = 150;
+                 math_temp = rl_wait - 20;
+                 if(rl_hold > math_temp) rl_hold = math_temp;
+                 if(rl_hold < 20) rl_hold = 20;
+            }
+            rl_timer = rl_timer + get_rtime();
+
+            if(rl_timer <= rl_hold) {
+                set_val(RAPID_BTN, 100);
+            } else {
+                set_val(RAPID_BTN, 0);
+            }
+
+            if(rl_timer >= rl_wait) rl_timer = 0;
+         } else {
+            rl_timer = 0;
+        }
+    }   // ← GAME MODE
+
+    // --- ADS + HIP RAPID FIRE (lvl 1–5, RS blocks) ---
+    if(
+        tog_rfire &&
+        val_rfire_level > 0 &&
+        get_val(FIRE_BTN) &&
+        !get_val(RS_BTN)
+    ) {
+        // map level -> delay (ADS базовий)
+        if(val_rfire_level == 1) rf_delay_ms = 95;
+        if(val_rfire_level == 2) rf_delay_ms = 78;
+        if(val_rfire_level == 3) rf_delay_ms = 65;
+        if(val_rfire_level == 4) rf_delay_ms = 55;
+        if(val_rfire_level == 5) rf_delay_ms = 45;
+
+        // HIP = швидший (менший delay)
+        if(!get_val(ADS_BTN)) {
+            rf_delay_ms = rf_delay_ms * 75 / 100; // ~25% швидше
+            if(rf_delay_ms < 20) rf_delay_ms = 20;
+        }
+
+        combo_run(RapidFireADS);
+    } else {
+        combo_stop(RapidFireADS);
+    }
+
+    if(show_display) combo_run(DrawFinalMenu);
+}
+
+// -------- COMBOS --------
+combo DoubleB_Action {
+    set_val(SLIDE_BTN, 0);
+    wait(40);
+    set_val(SLIDE_BTN, 100);
+    wait(100);
+    set_val(SLIDE_BTN, 0);
+}
+
+
+// Rapid Fire ADS combo
+combo RapidFireADS {
+    set_val(FIRE_BTN, 100);
+    wait(rf_delay_ms);
+    set_val(FIRE_BTN, 0);
+    wait(rf_delay_ms);
+}
+
+// Boot animation
+combo DrawTerminalBoot {
+    cls_oled(0);
+    rect_oled(0, 0, SCREEN_W, SCREEN_H, 0, 1);
+    if(boot_timer < 400) {
+        if((boot_timer % 200) < 100)
+            rect_oled(20, 45, 15, 4, 1, 1);
+    }
+    if(boot_timer > 400) {
+        rect_oled(20, 20, 4, 15, 1, 1);
+        rect_oled(28, 20, 4, 15, 1, 1);
+        rect_oled(22, 32, 8, 4, 1, 1);
+    }
+    if(boot_timer > 600) {
+        digit_num = V_DIGIT_1;
+        d_x = 45; d_y = 20;
+        draw_big_digit();
+    }
+    if(boot_timer > 800) {
+        digit_num = V_DIGIT_2;
+        d_x = 65; d_y = 20;
+        draw_big_digit();
+    }
+    if(boot_timer > 1000)
+        rect_oled(82, 40, 4, 4, 1, 1);
+    if(boot_timer > 1200) {
+        digit_num = V_DIGIT_3;
+        d_x = 90; d_y = 20;
+        draw_big_digit();
+    }
+    if(boot_timer > 1600 && boot_timer < 1800)
+        rect_oled(0, 0, SCREEN_W, SCREEN_H, 1, 1);
+    wait(100);
+}
+
+// Main OLED menu
+combo DrawFinalMenu {
+    cls_oled(0);
+    rect_oled(0, 0, SCREEN_W, SCREEN_H, 0, 1);
+    sy = 3;
+
+    // Titles (0..5)
+    if(page_index == 0) {
+        // RECOIL (ADS)
+        sx = 43;
+        draw_R(); sx += 7;
+        draw_E(); sx += 7;
+        draw_C(); sx += 7;
+        draw_O(); sx += 7;
+        draw_I(); sx += 7;
+        draw_L();
+    }
+    if(page_index == 1) {
+        // AIM ASSIST
+        sx = 29;
+        draw_A(); sx += 7;
+        draw_I(); sx += 7;
+        draw_M(); sx += 10;
+        draw_A(); sx += 7;
+        draw_S(); sx += 7;
+        draw_S(); sx += 7;
+        draw_I(); sx += 7;
+        draw_S(); sx += 7;
+        draw_T();
+    }
+    if(page_index == 2) {
+        // SMART JUMP
+        sx = 29;
+        draw_S(); sx += 7;
+        draw_M(); sx += 8;
+        draw_A(); sx += 7;
+        draw_R(); sx += 7;
+        draw_T(); sx += 10;
+        draw_J(); sx += 7;
+        draw_U(); sx += 7;
+        draw_M(); sx += 8;
+        draw_P();
+    }
+    if(page_index == 3) {
+        // RAPID LAMP
+        sx = 25;
+        draw_R(); sx += 7;
+        draw_A(); sx += 7;
+        draw_P(); sx += 7;
+        draw_I(); sx += 7;
+        draw_D(); sx += 10;
+        draw_L(); sx += 7;
+        draw_A(); sx += 7;
+        draw_M(); sx += 10;
+        draw_P();
+    }
+    if(page_index == 4) {
+        // RAPID FIRE
+        sx = 25;
+        draw_R(); sx += 7;
+        draw_A(); sx += 7;
+        draw_P(); sx += 7;
+        draw_I(); sx += 7;
+        draw_D(); sx += 10;
+        draw_F(); sx += 7;
+        draw_I(); sx += 7;
+        draw_R(); sx += 7;
+        draw_E();
+    }
+    if(page_index == 5) {
+        // RECOIL (HIP)
+        sx = 43;
+        draw_R(); sx += 7;
+        draw_E(); sx += 7;
+        draw_C(); sx += 7;
+        draw_O(); sx += 7;
+        draw_I(); sx += 7;
+        draw_L();
+    }
+
+    // VALUE (big digit) – для RF показує level 0–5, для HIP/ADS – 0–10
+    d_val = GetCurrentVal();
+    d_x = 45;
+    d_y = 20;
+    if(d_val == 10) {
+        digit_num = 1;
+        d_x = 35;
+        draw_big_digit();
+        digit_num = 0;
+        d_x = 55;
+        draw_big_digit();
+    } else {
+        digit_num = d_val;
+        draw_big_digit();
+    }
+
+    // Toggle box [V]/[X]
+    box_x = 85;
+    box_y = 22;
+    rect_oled(box_x, box_y, 14, 14, 0, 1);
+    if(GetCurrentToggle()) {
+        line_oled(box_x + 3, box_y + 7, box_x + 6, box_y + 10, 1, 1);
+        line_oled(box_x + 6, box_y + 10, box_x + 11, box_y + 3, 1, 1);
+    } else {
+        line_oled(box_x + 3, box_y + 3, box_x + 10, box_y + 10, 1, 1);
+        line_oled(box_x + 10, box_y + 3, box_x + 3, box_y + 10, 1, 1);
+    }
+
+    // Progress bar (просто для виду)
+    rect_oled(10, 50, 108, 5, 0, 1);
+    if(d_val > 0) {
+        math_temp = d_val * 10;
+        if(math_temp > 106) math_temp = 106;
+        rect_oled(12, 52, math_temp, 1, 1, 1);
+    }
+
+    // Page indicators (6 точок)
+    p_x = 26;
+    // page 0
+    if(page_index == 0) rect_oled(p_x, 58, 8, 5, 1, 1);
+    else                rect_oled(p_x + 2, 59, 4, 3, 0, 1);
+    // page 1
+    if(page_index == 1) rect_oled(p_x + 10, 58, 8, 5, 1, 1);
+    else                rect_oled(p_x + 12, 59, 4, 3, 0, 1);
+    // page 2
+    if(page_index == 2) rect_oled(p_x + 20, 58, 8, 5, 1, 1);
+    else                rect_oled(p_x + 22, 59, 4, 3, 0, 1);
+    // page 3
+    if(page_index == 3) rect_oled(p_x + 30, 58, 8, 5, 1, 1);
+    else                rect_oled(p_x + 32, 59, 4, 3, 0, 1);
+    // page 4
+    if(page_index == 4) rect_oled(p_x + 40, 58, 8, 5, 1, 1);
+    else                rect_oled(p_x + 42, 59, 4, 3, 0, 1);
+    // page 5
+    if(page_index == 5) rect_oled(p_x + 50, 58, 8, 5, 1, 1);
+    else                rect_oled(p_x + 52, 59, 4, 3, 0, 1);
+
+    wait(100);
+}
+
+// -------- LETTERS --------
+function draw_A() { rect_oled(sx, sy + 2, 1, 7, 1, 1); rect_oled(sx + 4, sy + 2, 1, 7, 1, 1); rect_oled(sx + 1, sy, 3, 2, 1, 1); rect_oled(sx, sy + 4, 5, 1, 1, 1); }
+function draw_C() { rect_oled(sx, sy + 1, 1, 7, 1, 1); rect_oled(sx + 1, sy, 3, 1, 1, 1); rect_oled(sx + 1, sy + 8, 3, 1, 1, 1); pixel_oled(sx + 4, sy + 1, 1); pixel_oled(sx + 4, sy + 7, 1); }
+function draw_D() { rect_oled(sx, sy, 1, 9, 1, 1); rect_oled(sx, sy, 3, 1, 1, 1); rect_oled(sx, sy + 8, 3, 1, 1, 1); rect_oled(sx + 4, sy + 1, 1, 7, 1, 1); }
+function draw_E() { rect_oled(sx, sy, 1, 9, 1, 1); rect_oled(sx, sy, 5, 1, 1, 1); rect_oled(sx, sy + 4, 4, 1, 1, 1); rect_oled(sx, sy + 8, 5, 1, 1, 1); }
+function draw_F() { rect_oled(sx, sy, 1, 9, 1, 1); rect_oled(sx, sy, 5, 1, 1, 1); rect_oled(sx, sy + 4, 4, 1, 1, 1); }
+function draw_I() { rect_oled(sx + 2, sy, 1, 9, 1, 1); rect_oled(sx, sy, 5, 1, 1, 1); rect_oled(sx, sy + 8, 5, 1, 1, 1); }
+function draw_J() { rect_oled(sx + 3, sy, 1, 9, 1, 1); rect_oled(sx, sy + 8, 3, 1, 1, 1); pixel_oled(sx, sy + 7, 1); }
+function draw_L() { rect_oled(sx, sy, 1, 9, 1, 1); rect_oled(sx, sy + 8, 5, 1, 1, 1); }
+function draw_M() { rect_oled(sx, sy, 1, 9, 1, 1); rect_oled(sx + 4, sy, 1, 9, 1, 1); pixel_oled(sx + 1, sy + 2, 1); pixel_oled(sx + 2, sy + 3, 1); pixel_oled(sx + 3, sy + 2, 1); }
+function draw_O() { rect_oled(sx, sy + 1, 1, 7, 1, 1); rect_oled(sx + 4, sy + 1, 1, 7, 1, 1); rect_oled(sx + 1, sy, 3, 1, 1, 1); rect_oled(sx + 1, sy + 8, 3, 1, 1, 1); }
+function draw_P() { rect_oled(sx, sy, 1, 9, 1, 1); rect_oled(sx, sy, 4, 1, 1, 1); rect_oled(sx, sy + 4, 4, 1, 1, 1); rect_oled(sx + 4, sy + 1, 1, 3, 1, 1); }
+function draw_R() { rect_oled(sx, sy, 1, 9, 1, 1); rect_oled(sx, sy, 4, 1, 1, 1); rect_oled(sx, sy + 4, 4, 1, 1, 1); rect_oled(sx + 4, sy + 1, 1, 3, 1, 1); line_oled(sx + 2, sy + 5, sx + 4, sy + 8, 1, 1); }
+function draw_S() { rect_oled(sx + 1, sy, 4, 1, 1, 1); rect_oled(sx, sy + 1, 1, 3, 1, 1); rect_oled(sx + 1, sy + 4, 3, 1, 1, 1); rect_oled(sx + 4, sy + 5, 1, 3, 1, 1); rect_oled(sx, sy + 8, 4, 1, 1, 1); }
+function draw_T() { rect_oled(sx + 2, sy, 1, 9, 1, 1); rect_oled(sx, sy, 5, 1, 1, 1); }
+function draw_U() { rect_oled(sx, sy, 1, 8, 1, 1); rect_oled(sx + 4, sy, 1, 8, 1, 1); rect_oled(sx + 1, sy + 8, 3, 1, 1, 1); }
+
+// -------- DIGITS / HELPERS --------
+function draw_big_digit() {
+    if(digit_num == 0) { rect_oled(d_x, d_y, 15, 25, 0, 1); rect_oled(d_x, d_y, 15, 3, 1, 1); rect_oled(d_x, d_y + 22, 15, 3, 1, 1); rect_oled(d_x, d_y, 3, 25, 1, 1); rect_oled(d_x + 12, d_y, 3, 25, 1, 1); }
+    if(digit_num == 1) rect_oled(d_x + 6, d_y, 4, 25, 1, 1);
+    if(digit_num == 2) { rect_oled(d_x, d_y, 15, 3, 1, 1); rect_oled(d_x, d_y + 11, 15, 3, 1, 1); rect_oled(d_x, d_y + 22, 15, 3, 1, 1); rect_oled(d_x + 12, d_y, 3, 12, 1, 1); rect_oled(d_x, d_y + 12, 3, 12, 1, 1); }
+    if(digit_num == 3) { rect_oled(d_x, d_y, 15, 3, 1, 1); rect_oled(d_x, d_y + 11, 15, 3, 1, 1); rect_oled(d_x, d_y + 22, 15, 3, 1, 1); rect_oled(d_x + 12, d_y, 3, 25, 1, 1); }
+    if(digit_num == 4) { rect_oled(d_x, d_y, 3, 12, 1, 1); rect_oled(d_x + 12, d_y, 3, 25, 1, 1); rect_oled(d_x, d_y + 11, 15, 3, 1, 1); }
+    if(digit_num == 5) { rect_oled(d_x, d_y, 15, 3, 1, 1); rect_oled(d_x, d_y + 11, 15, 3, 1, 1); rect_oled(d_x, d_y + 22, 15, 3, 1, 1); rect_oled(d_x, d_y, 3, 12, 1, 1); rect_oled(d_x + 12, d_y + 12, 3, 12, 1, 1); }
+    if(digit_num == 6) { rect_oled(d_x, d_y, 15, 3, 1, 1); rect_oled(d_x, d_y + 11, 15, 3, 1, 1); rect_oled(d_x, d_y + 22, 15, 3, 1, 1); rect_oled(d_x, d_y, 3, 25, 1, 1); rect_oled(d_x + 12, d_y + 12, 3, 12, 1, 1); }
+    if(digit_num == 7) { rect_oled(d_x, d_y, 15, 3, 1, 1); rect_oled(d_x + 12, d_y, 3, 25, 1, 1); }
+    if(digit_num == 8) { rect_oled(d_x, d_y, 15, 3, 1, 1); rect_oled(d_x, d_y + 11, 15, 3, 1, 1); rect_oled(d_x, d_y + 22, 15, 3, 1, 1); rect_oled(d_x, d_y, 3, 25, 1, 1); rect_oled(d_x + 12, d_y, 3, 25, 1, 1); }
+    if(digit_num == 9) { rect_oled(d_x, d_y, 15, 3, 1, 1); rect_oled(d_x, d_y + 11, 15, 3, 1, 1); rect_oled(d_x, d_y + 22, 15, 3, 1, 1); rect_oled(d_x, d_y, 3, 12, 1, 1); rect_oled(d_x + 12, d_y, 3, 25, 1, 1); }
+}
+
+// -------- MENU LOGIC --------
+function GetCurrentVal() {
+    if(page_index == 0) return val_recoil_ads;   // ADS recoil
+    if(page_index == 1) return val_aim;          // AIM
+    if(page_index == 2) return val_jump;         // JUMP
+    if(page_index == 3) return val_rlight;       // Rapid LIGHT
+    if(page_index == 4) return val_rfire_level;  // Rapid FIRE level (1–5)
+    if(page_index == 5) return val_recoil_hip;   // HIP recoil
+    return 0;
+}
+
+function GetCurrentToggle() {
+    if(page_index == 0) return tog_recoil_ads;
+    if(page_index == 1) return tog_aim;
+    if(page_index == 2) return tog_jump;
+    if(page_index == 3) return tog_rlight;
+    if(page_index == 4) return tog_rfire;
+    if(page_index == 5) return tog_recoil_hip;
+    return 0;
+}
+
+function ToggleCurrentMod() {
+    if(page_index == 0) {
+        if(tog_recoil_ads) tog_recoil_ads = 0; else tog_recoil_ads = 1;
+        set_pvar(PVAR_T_REC_ADS, tog_recoil_ads);
+    }
+    if(page_index == 1) {
+        if(tog_aim) tog_aim = 0; else tog_aim = 1;
+        set_pvar(PVAR_T_AIM, tog_aim);
+    }
+    if(page_index == 2) {
+        if(tog_jump) tog_jump = 0; else tog_jump = 1;
+        set_pvar(PVAR_T_JUMP, tog_jump);
+    }
+    if(page_index == 3) {
+        if(tog_rlight) tog_rlight = 0; else tog_rlight = 1;
+        set_pvar(PVAR_T_RLIGHT, tog_rlight);
+    }
+    if(page_index == 4) {
+        if(tog_rfire) tog_rfire = 0; else tog_rfire = 1;
+        set_pvar(PVAR_T_RAPIDFIRE, tog_rfire);
+    }
+    if(page_index == 5) {
+        if(tog_recoil_hip) tog_recoil_hip = 0; else tog_recoil_hip = 1;
+        set_pvar(PVAR_T_REC_HIP, tog_recoil_hip);
+    }
+}
+
+function ModifyValue(amount) {
+    if(page_index == 0) {
+        val_recoil_ads = val_recoil_ads + amount;
+        if(val_recoil_ads > 10) val_recoil_ads = 10;
+        if(val_recoil_ads < 0)  val_recoil_ads = 0;
+        set_pvar(PVAR_RECOIL_ADS, val_recoil_ads);
+    }
+    if(page_index == 1) {
+        val_aim = val_aim + amount;
+        if(val_aim > 10) val_aim = 10;
+        if(val_aim < 0)  val_aim = 0;
+        set_pvar(PVAR_AIM, val_aim);
+    }
+    if(page_index == 2) {
+        val_jump = val_jump + amount;
+        if(val_jump > 10) val_jump = 10;
+        if(val_jump < 0)  val_jump = 0;
+        set_pvar(PVAR_JUMP, val_jump);
+    }
+    if(page_index == 3) {
+        val_rlight = val_rlight + amount;
+        if(val_rlight > 10) val_rlight = 10;
+        if(val_rlight < 0)  val_rlight = 0;
+        set_pvar(PVAR_RLIGHT, val_rlight);
+    }
+    if(page_index == 4) {
+        val_rfire_level = val_rfire_level + amount;
+        if(val_rfire_level > 5) val_rfire_level = 5;
+        if(val_rfire_level < 0) val_rfire_level = 0; // 0 = OFF level wise, але toggle керує модом
+        set_pvar(PVAR_RF_LEVEL, val_rfire_level);
+    }
+    if(page_index == 5) {
+        val_recoil_hip = val_recoil_hip + amount;
+        if(val_recoil_hip > 10) val_recoil_hip = 10;
+        if(val_recoil_hip < 0)  val_recoil_hip = 0;
+        set_pvar(PVAR_RECOIL_HIP, val_recoil_hip);
+    }
+}
+ ����������������

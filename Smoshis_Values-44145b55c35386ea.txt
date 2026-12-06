@@ -1,0 +1,692 @@
+SMOSHIS SIEGE SETTINGS + ZEN ATTACHMNETS
+
+ 
+
+
+
+ 
+CONTROLLER ROTATION CLASSIC!
+
+
+MAIN:
+
+ 
+
+Vertical - 40
+
+Horizontal - 65
+
+Stick deadzones - 5
+
+Triggers deadzones - 0
+
+
+
+FOV:84
+
+ 
+
+ADS:
+
+ 
+
+1.0x - 24
+
+2.5x - 25
+
+3.5x - 48
+
+5.0x - 50
+
+12.0x - 50
+
+ 
+
+OPTICS:
+
+ 
+
+Red, opacity - 80
+I use Black and opacity 60
+ 
+
+ 
+
+ATTACKERS:
+
+ 
+
+STRIKER:
+(primary)
+M4-compensator, horizontal grip
+M249-compensator,vertical grip
+SR-25-muzzle break,vertical grip
+(secondary)
+5.7 USG-muzzle break
+ITA12S-(none)
+
+SLEDGE:
+(primary)90A
+L85A2-compensator, vertical grip
+M590A1-(none)
+(secondary)
+P226MK25-muzzle break
+REAPER MK2-compensator
+ 
+
+THATCHER:
+(primary)
+L85A2-compensator, vertical grip
+AR33-compensator, vertical grip
+PM90A2-muzzle break,vertical grip
+(secondary)
+P226MK25-muzzle break
+ 
+
+ASH:
+(primary)
+R4-C-compensator, vertical grip
+G36C-compensator,vertical grip
+(secondary)
+5.7 USG-muzzle break
+M45 MEUSOC-muzzle break
+
+THERMITE:
+(primary)
+M1014-(none)
+556XI-compensator, vertical grip
+(secondary)
+5.7 USG-muzzle break
+M45 MEUSOC-muzzle break
+ITA12S-(none)
+
+TWITCH:
+(primary) 
+F2-compensator,vertical grip
+417-muzzle break,vertical grip
+SG--CQB-vertical grip
+(secondary)
+P9-muzzle break
+LFP586-(none) 
+
+MONTAGNE:
+(primary) 
+P9-muzzle break
+(secondary)
+P9-muzzle break
+LFP586-(none) 
+
+GLAZ:
+(primary) suppressor, vertical grip
+(secondary)
+BEARING 9-compensator
+GONNE-(none)
+PMM-muzzle break
+
+FUZE:
+(primary)
+AK12-flah hider, vertical grip
+6P41-compensator,vertical grip
+(secondary)
+GSH-18-muzzle break
+PMM-muzzle break
+
+BLITZ:
+
+P12-muzzle break
+
+ 
+
+IQ:
+(primary)
+COMMANDO552-flash hider,horizontal grip
+AUG A2-compensator
+G8A1-compensator, vertical grip
+(secondary)
+P12-muzzle break
+ 
+BUCK:
+(primary)
+C8-SFW- compensator
+CAMRS-muzzle break
+(secondary)
+MK1 9mm-muzzle break
+
+BLACKBEARD:
+(primary)
+MK17 CQB- compensator, horizontal grip
+SR-25-muzzle break,horizontal grip
+
+CAPITAO:
+(primary) 
+PARA-308-compensator , horizontal grip
+M249-compensator , vertical grip
+PM90A2-muzzle break,vertical grip
+(secondary)
+GONNE-(none)
+PRB92-muzzle break
+
+HIBANA:
+(primary)  
+TYPE-89-(primary)  compensator , vertical grip
+SUPERNOVA-suppressor
+PM90A2-muzzle break,vertical grip
+(secondary) 
+BEARING 9-compensator
+P229-muzzle break
+
+JACKAL:
+(primary)
+C7E- compensator , vertical grip
+PDW9-(primary) compensator, vertical grip
+ITA12L-(none)
+(secondary)
+ITA12S-(none) 
+USP40-nuzzle break
+
+YING:
+(primary)
+T-95 LSW-compensator,vertical grip
+SIX12-(none)
+(secondary)
+Q-929-muzzle break
+REAPER MKII-compensator 
+
+ZOFIA:
+(primary) 
+LMG-E-compensator,vertical grip
+M762-compensator, vertical grip
+(secondary)
+RG-15-muzzle break
+ 
+DOKKAEBI:
+(primary) 
+Mk14 EBR-muzzle break, horizontal grip
+BOSG-(none)
+XK23-compensator,vertical grip
+(secondary) 
+SMG-12-angled grip
+GONNE-(none)
+C75 AUTO-suppressor
+
+LION:
+(primary) 
+V308-compensator, horizontal grip
+417-muzzle break,vertical grip
+SG-CQB-vertical grip
+(secondary) 
+P9-muzzle break
+LFB586-(none)
+
+FINKA:
+(primary) 
+SPEAR.308-compensator, vertical grip
+6P41-compensator,vertical grip
+SASG-12-suppressor,vertical grip
+(secondary) 
+GSH-18-muzzle breask 
+PMM-muzzle break
+
+MAVERICK:
+(primary) 
+M4-compensator, horizontal grip
+AR-15.50-muzzle break,vertical grip
+(secondary)
+1911 TACOPS-muzzle break 
+REAPER MKII-compensator
+
+NOMAD:
+(primary) 
+AK-74-compensator
+ARX200-compensator, vertical grip
+(secondary)
+PRB92-muzzle break 
+44 MAG SEMI-(none)
+
+GRIDLOCK:
+(primary)
+M249 SAW-compensator,vertical grip 
+F90-compensator, horizontal grip
+(secondary)
+SUPER SHORTY-(none) 
+SDP 9mm-muzzle break
+
+NOKK:
+(primary) 
+FMG-9-compensator
+SIX12 SD-(none)
+PM90A2-muzzle break,vertical grip
+(secondary) 
+D-50-muzzle break
+5.7 USG-muzzle break
+ 
+AMARU:
+(primary)  
+G8A1-compensator, vertical grip
+SUPERNOVA-suppressor
+(secondary) 
+SMG-11-compensator, vertical grip
+GONNE-(none)
+ITA12S-(none) 
+
+KALI:
+(primary)
+CSRX 300-(none)
+(secondary) 
+SPSMG9-compensator
+C75 AUTO-suppressor 
+P226 MK 25-muzzle break 
+
+IANA:
+(primary)
+ARX200- compensator, vertical grip
+G36C-compensator,vertical grip
+(secondary)
+MK1 9mm-muzzle break 
+GONNE(none)
+
+ACE:
+(primary) 
+AK-12-flash hider, vertical grip
+M1014-(none)
+(secondary)
+P9-muzzle break 
+
+ZERO:
+(primary) 
+SC3000K-extended barrel, horizontal grip
+MP7-extended barrel
+(secondary)
+5.7 USG-(none) 
+GONNE-(none)
+
+FLORES:
+(primary) 
+AR33-suppressor, vertical grip
+SR-25-muzzle break,vertical grip
+T-95 LSW-compensator,vertical grip
+(secondary)
+GSH-18-muzzle breask  
+
+OSA:
+(primary) 
+PDW9-compensator, vertical grip
+556XI-compensator, vertical grip
+(secondary)
+PMM-muzzle break 
+
+SENS:
+(primary) 
+417-muzzle break, horizontal grip
+P0F MANAGEMENT-compensator,vertical grip
+XK23-compensator,vertical grip
+(secondary)
+SDP 9mm-muzzle break
+ 
+GRIM:
+(primary) 
+552 COMMANDO-extended barrel, horizontal grip
+SG-CQB-vertical grip
+(secondary)
+P229-muzzle break 
+BAILIFF 410-(none)
+
+BRAVA:
+(primary)
+PARA-308-compensator , horizontal grip
+CAMRS-muzzle break,vertical grip
+(secondary)
+USP40-muzzle break
+SUPER SHORTY-(none) 
+
+RAM:
+(primary) 
+R4-C-compensator, vertical grip
+LMG E-compensator,vertical grip
+(secondary)
+MK1 9mm-muzzle break 
+
+DEIMOS:
+(primary) 
+AK-47M-compensator, horizontal grip
+M59OA1-(none)
+(secondary)
+44 VENDETTA-(none)
+
+RAUORA:
+(primary)
+417-muzzle break, vertical grip
+M249-compensator,vertical grip
+XK23-compensator,vertical grip
+(secondary)
+GSH-18-muzzle break
+REAPER MKII-compensator
+
+SOLID SNAKE:
+(primary) 
+F2-compensator,vertical grip
+PM90A2-muzzle break,vertical grip
+(secondary)
+TACIT.45-(none)
+ 
+
+ 
+
+ 
+
+DEFENDERS:
+
+ 
+
+SENTRY:
+(primary) 
+COMMANDO 9-extended barrel, horizontal grip
+M870-(none)
+TCSG12-suppressor,vertical grip
+(secondary) 
+C75 auto-suppressor 
+
+SMOKE:
+(primary)
+M590A1-(none)
+FMG 9-compensator
+(secondary)  
+SMG-11-compensator, vertical grip
+P226 MK25-muzzle break
+ 
+
+MUTE:
+(primary)
+M590A1-(none)
+MP5K-compensator
+(secondary)  
+SMG-11-compensator, vertical grip
+P226 MK25-muzzle break 
+
+CASTLE:
+(primary) 
+UMP45-compensator, horizontal grip
+M1014-(none)
+(secondary)  
+5.7 USG-muzzle break
+M45 MEUSOC-muzzle break 
+
+PULSE:
+
+primary) 
+UMP45-compensator, horizontal grip
+M1014-(none)
+(secondary)  
+5.7 USG-muzzle break
+M45 MEUSOC-muzzle break 
+REAPER MKII-compensator 
+
+DOC:
+(primary) 
+MP5-compensator, horizontal grip
+SG-CQN-vertical grip
+P90-compensator
+(secondary) 
+LFP586-(none)
+P9-muzzle break
+BAILIFF 410-(none) 
+
+ROOK:
+(primary) 
+MP5-compensator, horizontal grip
+SG-CQN-vertical grip
+P90-compensator
+(secondary) 
+LFP586-(none)
+P9-muzzle break
+REAPER MKII-compensator 
+
+KAPKAN:
+(primary) 
+9x19VSN-extended barrel, horizontal grip
+SASG 12-suppressor,vertical grip
+(secondary)
+GSH-18-muzzle break
+PMM-muzzle break  
+
+TACHANKA:
+(primary) 
+9x19VSN-extended barrel, horizontal grip
+DP27-(none)
+(secondary) 
+BEARING 9-compensator
+GSH-18-muzzle break
+PMM-muzzle break
+
+JAGER:
+(primary) 
+416-C CARBINE-extended barrel, horizontal grip
+M870-(none)
+(secondary) 
+P12-muzzle break
+P10C-muzzle break 
+
+BANDIT:
+(primary) 
+MP7-compensator
+M870-(none)
+(secondary)
+P12-muzzle break
+KERATOS 357muzzle break 
+
+FROST:
+(primary) 
+9mm C1-extended barrel, horizontal grip
+SUPER90-(none)
+(secondary)
+ITA12S-(none)
+MK1 9MM-muzzle break 
+
+VALKYRIE:
+(primary) 
+MPX-suppressor, horizontal grip
+SPAS12-(none)
+(secondary) 
+D-50-muzzle break
+
+ 
+
+CAVEIRA:
+(primary)
+M12- suppressor
+SPAS 15-(none)
+(secondary)
+LUISON-(none) 
+
+ECHO:
+(primary) 
+MP5SD-horizontal grip
+SUPERNOVA-suppressor
+(secondary) 
+BEARING 9-compensator
+P229-muzzle break
+ 
+
+MIRA:
+(primary) 
+VECTOR.45ACP-compensator, horizontal grip
+ITA12L-(none)
+(secondary)
+ITA12S-(none)USP40-muzzle break
+ 
+
+LESION:
+(primary)
+T-5 SMG-suppresor, horizontal grip
+SIX12SD-(none)
+(secondary)
+Q-929-muzzle break 
+
+ELA:
+(primary) 
+SCORPION EVO 3 A1-compensator, horizontal grip
+FO-12-suppressor,vertical grip
+(secondary)
+RG15-muzzle break
+
+VIGIL:
+(primary)
+K1A-suppressor,vertical grip
+BOSG.12.2-vertical grip
+(secondary)
+SMG-12-angled grip
+C75 AUTO-suppressor
+ 
+
+MAESTRO:
+(primary) 
+ALDA5.56-compensator, horizontal grip
+ACS12-vertical grip
+(secondary)
+BAILIFF 410-(none)
+KERATOS.357-muzzle break 
+
+ALIBI:
+(primary)
+Mx4 STORM- compensator, vertical grip
+ACS12-vertical grip
+(secondary)
+BAILIFF 410-(none)
+KERATOS.357-muzzle break 
+
+ 
+
+CLASH:
+(secondary) 
+SPSMG-compensator
+SUPER SHORTY-(none)
+P10C-muzzle break 
+
+KAID:
+(primary) 
+TCSG12-suppressor, vertical grip
+AUG A3-compensator,vertical grip
+(secondary)
+LFP586-(none) 
+.44 MAG SEMI-AUTO-(none)
+
+MOZZIE:
+(primary) 
+COMMANDO 9-extended barrel, horizontal grip
+P10 RONI-horizontal grip,compensator
+(secondary)
+SUPER SHORTY-(none)
+SDP 9MM-muzzle break 
+
+WARDEN:
+(primary)
+M590A1-(none)
+MPX-suppressor, horizontal grip
+(secondary) 
+SMG-12-angled grip
+P10C-muzzle break
+ 
+
+GOYO:
+(primary) 
+VECTOR.45 ACP-compensator, vertical grip
+TCSG12-suppressor,vertical grip
+(secondary)
+P229-muzzle break
+
+WAMAI:
+(primary)
+AUG A2- compensator
+MP5K-compensator
+(secondary)
+KERATOS.357-muzzle break
+P12-muzzle break
+SUPER SHORTY-(none) 
+
+ORYX:
+(primary) 
+T-5 SMG-suppressor, horizontal grip
+ITA12L-(none)
+(secondary)
+BAILIFF 410-(none)
+USP40-muzzle break
+REAPER MKII-compensator
+
+MELUSI:
+(primary) 
+MP5-compensator, horizontal grip
+SUPER90-(none)
+(secondary)
+ITA12S-(none)
+RG15-muzzle break
+
+ARUNI:
+(primary) 
+Mk 14 EBR-muzzle break, horizontal grip
+P10 RONI-horizontal grip,compensator
+(secondary)
+PRB92-muzzle break
+
+THUNDERBIRD:
+(primary) 
+SPEAR.308-suppressor, horizontal grip
+SPAS 15-(none)
+(secondary) 
+BEARING 9-compensator
+Q-929-muzzle break
+ITA12S-(none)
+
+THORN:
+(primary) 
+UZK50GI-extended barrel, horizontal grip
+M870-(none)
+(secondary) 
+C75 AUTO-uppresssor
+1911 TACOPS-muzzle break
+ 
+
+AZAMI:
+(primary) 
+ACS12-vertical grip
+9X19VS-compensator,horizontal grip
+(secondary) 
+D-50-muzzle break
+
+ 
+
+SOLIS:
+(primary) 
+P90-suppressor
+ITA12L-(none)
+(secondary) 
+SMG-11-compensator, vertical grip
+
+ 
+
+FENRIR:
+(primary)
+MP7- compensator
+SASG12-suppressor,vertical grip
+(secondary)
+5.7USG-muzzle break
+
+TUBARAO:
+(primary) 
+AR15.50-muzzle break, vertical grip
+MPX-compensator,vertical grip
+(secondary)
+P226 MK 25-muzzle break
+
+SKOPOS:
+(primary) 
+PCX-33-flash hider, horizontal grip
+(secondary)
+P229
+
+DENARI:
+(primary) 
+SCORPION EVO A3-compensator ,horizontal grip
+FMG-9-compensator 
+(secondary)
+GLAIVE-12-(none)
+P226 MK 25-muzzle break

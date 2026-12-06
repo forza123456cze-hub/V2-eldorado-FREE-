@@ -1,0 +1,94 @@
+//discord.gg/orla
+//discord.gg/orla /$$$$$$ /$$$$$$$ /$$ /$$$$$$  discord.gg/orla
+//discord.gg/orla /$$__ $$| $$__ $$| $$ /$$__ $$ discord.gg/orla
+//discord.gg/orla | $$ \ $$| $$ \ $$| $$ | $$ \ $$ discord.gg/orla
+//discord.gg/orla | $$ | $$| $$$$$$$/| $$ | $$$$$$$$ discord.gg/orla
+//discord.gg/orla | $$ | $$| $$__ $$| $$ | $$__ $$ discord.gg/orla
+//discord.gg/orla | $$ | $$| $$ \ $$| $$ | $$ | $$ discord.gg/orla
+//discord.gg/orla | $$$$$$/| $$ | $$| $$$$$$$$| $$ | $$ discord.gg/orla
+//discord.gg/orla  \______/ |__/ |__/|________/|__/ |__/ discord.gg/orla
+//                  __ _ __  __       __
+//  | ] (_) | ]   / /  [ |
+//  .--.| |  __  .--. .---. .--. _ .--. .--.| |  .--./) .--./) / /  .--. _ .--. | |  ,--.
+/// /'\ ' | [ | ( (\] / /'\] / .'\ \ [ /'\] / /'\' | / /'\; / /'\; / //  .'\ \ [ /'\]| | '\ :
+//| \__/ | | |  '.'.  | \__.  | \__. | | | | \__/ |  _ \ \._// \ \._/// / | \__. | | | | | //
+// |   ,// '.__.;__][___][\__) )'.___.' '.__.' [___] '.__.;__](_).',__  .',__/  _/  '.__.' [___] [___]'-;__/
+//                             ( ( __))( ( __))
+
+//========================================================
+// posted by : 10MM  (@angeltowild)
+// user id   : 1429399292371669002
+// posted    : 2026-11-02 17:34:21 EST
+// channel   : #☣️・rust
+// trace     : auyfrdnu19fu.6187df6482
+// discord.gg/orla
+//========================================================
+🚫 IN GAME SENS (DON’T EVER CHANGE THIS)
+🎥 Camera Control Type: Digital Boost
+⚡ Boost Multiplier: 100%
+🕹️ Camera Sensitivity X Axis: 100%
+// build auyfrdnu19fu.6187df6482
+🕹️ Camera Sensitivity Y Axis: 100%
+🔒 Lock X,Y Sensitivity Ratio: ON
+🎯 Camera Sensitivity (ADS): 100%
+🔍 Camera Sensitivity (Scoped 1x): 100%
+🔭 Camera Sensitivity (Scoped 4x): 100%
+🏹 Camera Sensitivity (Bow): 100%
+🏃 Camera Sensitivity (Sprinting): 150%
+🎮 Dead Zone Left Stick: 10%
+🎮 Dead Zone Right Stick: 5%
+
+
+🎮 HOW TO CHANGE YOUR SENSITIVITY
+1️⃣ LT/L2 + MENU = Opens Menu
+2️⃣ RT/R2 = Swap to Sens Menu
+3️⃣ ⬆️⬇️ D-Pad = Select Sens Version
+4️⃣ ⬅️➡️ D-Pad = Change Value
+
+
+// discord.gg/orla
+🔁 HOW TO USE REMAPS
+RB/LB = Change Remap
+⬅️➡️ D-Pad = Change Base Button 🎯
+
+
+💤 HOW TO USE AFK
+RS/R3 + LS/L3 = Toggle AFK Mode 🕹️
+
+
+🔫 HOW TO CUSTOM QUICK SWAPS
+A/X = Enter Edit Mode ✏️
+// build auyfrdnu19fu.6187df6482
+A/X = Confirm Gun 🔒
+
+⬆️⬇️ Navigate Buttons
+⬅️➡️ Swap Gun (while in Edit Mode)
+
+
+🧭 HOW TO NAVIGATE MENUS
+LT/L2 + MENU = Open Menu 📋
+RT/R2 OR LT/L2 = Change Screen 🔄
+Y / TRIANGLE = Lock In Settings 🔐
+
+
+🎯 HOW TO CHANGE GUNS
+⚡ QUICK EQUIP
+RB/R1 + ⬆️ = Slot 1
+RB/R1 + ⬅️ = Slot 2
+RB/R1 + ➡️ = Slot 3
+RB/R1 + ⬇️ = Slot 4
+
+// discord.gg/orla
+
+🔄 MANUAL GUN CHANGE
+1️⃣ LT/L2 + MENU
+2️⃣ ⬅️➡️ D-Pad
+3️⃣ Y/TRIANGLE 🎮
+
+
+
+✏️ EDIT A LOADOUT
+1️⃣ Press X to enter Edit Mode
+2️⃣ Use the same controls as Quick Swaps 🔫
+3️⃣ Navigate & change items just like weapon quick swap editing 🎯
+// build auyfrdnu19fu.6187df6482

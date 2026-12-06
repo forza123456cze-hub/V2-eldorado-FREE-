@@ -1,0 +1,1460 @@
+// =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+//  - The code below was created and distributed by the Orla Helper v3 bot
+//  - Everything below is 100% original work
+//  - This is part of the "Free" section of Orla
+//  - If you'd like to get the BEST scripts at the best price,
+//  - check out https://whop.com/checkout/plan_s2Kg7X4YsqUzR?d2c=true today! 
+// =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+/* 
+owned by cocakola > www.payhip.com/sugarbot <<< premium scripts !! lets go !! hack console ! aimbot + wallhack !!
+
+www.payhip.com/sugarbot - premium scripts 
+discord cocakola/sugarbot free scripts - https://discord.gg/GZRndKWUt3
+have fun! own3d saw scripts free for alls ! 
+                                ╔═════════════════════════════════════════════╗	╔═════════════════════════════════════════════╗	
+                                              🅼🅾🅳 🅼🅴🅽🆄 🆂🆈🆂🆃🅴🅼                    🆂🅿🅴🅴🅳 🆃🅾🅶🅶🅻🅴🆂 [🅳🅴🅵🅰🆄🅻🆃]       	
+                                ╚═════════════════════════════════════════════╝ ╚═════════════════════════════════════════════╝ 
+                                ╔═════════════════════════════════════════════╗ ╔═════════════════════════════════════════════╗
+                                ║  NEW SPEED MENU LAYOUT UPGRADED READ BELOW! ║ ║      [RAPID FIRE] = (L2/LT + RIGHT DPAD)    ║ 
+                                ║                                             ║ ╚═════════════════════════════════════════════╝ 	
+                                ║ * Enter Menu = L2/LT + OPTIONS/MENU         ║ ╔═════════════════════════════════════════════╗
+                                ║ * Exit Menu = TRIANGLE/Y                    ║        🅰🅽🆃🅸 🆁🅴🅲🅾🅸🅻 🅾🅽 🆃🅷🅴 🅵🅻🆈	
+                                ║                                             ║ ╚═════════════════════════════════════════════╝
+                                ║ * Next Mod/Scroll Right    = RIGHT DPAD     ║ ╔═════════════════════════════════════════════╗
+                                ║ * Previous Mod/Scroll Left = LEFT DPAD      ║ ║       [POWER + 3] (L2/LT + LEFT DPAD)       ║
+                                ║                                             ║ ║       [POWER - 1] (L2/LT + DOWN DPAD)       ║
+                                ║ * Adjust Mod/Value  [+ Increase] = UP       ║ ╚═════════════════════════════════════════════╝
+                                ║ * Adjust Mod/Value  [- Decrease] = DOWN     ║ ╔═════════════════════════════════════════════╗
+                                ║         (HOLD TO ADJUST FASTER)             ║  🅼🅾🅳 🅰🅲🆃🅸🆅🅰🆃🅴 🆃🅾🅶🅶🅻🅴🆂[🅳🅴🅵🅰🆄🅻🆃] 	
+                                ║  											  ║ ╚═════════════════════════════════════════════╝
+                                ║  * AUTOSAVES SETTINGS WHEN YOU EXIT MENU *  ║ ╔═════════════════════════════════════════════╗
+                                ║        * AUTO TIMEOUT WHEN IDOL *           ║ ║ [DRIVE MODE ON](R2/RT+DOUBLE TAP RIGHT DPAD)║
+                                ║                                             ║ ║      [DRIVE MODE OFF] Tap SQUARE/X          ║
+                                ╚═════════════════════════════════════════════╝ ╚═════════════════════════════════════════════╝
+                                
+                                						  
+                                				
+	                                                    
+                                                                       1.. Anti-Recoil
+                                                                       2.. Aim-Assist
+                                                                       3.. Smart Dynamic Fire / Smart Akimbo Fire
+                                                                       4.. Drop Shot
+                                                                       5.. BunnyHop
+                                                                       6.. Jump Shot
+                                                                       7.. Fast Melee
+                                                                       8.. Cancel Slide
+                                                                       9.. Hold Breath
+                                                                       10..Auto Ping
+                                                                       11. Button Layout
+                                                                       12. Stick Layout
+                                                                       13. Block Rumble
+                                                                       14. Hair Triggers
+                                                                       15. Drive Mode
+                                                                       
+██╗░░░██╗░██████╗███████╗██████╗░  ░██████╗███████╗████████╗██╗░░░██╗██████╗░   ██████╗░███████╗██╗░░░░░░█████╗░░██╗░░░░░░░██╗
+██║░░░██║██╔════╝██╔════╝██╔══██╗  ██╔════╝██╔════╝╚══██╔══╝██║░░░██║██╔══██╗   ██╔══██╗██╔════╝██║░░░░░██╔══██╗░██║░░██╗░░██║
+██║░░░██║╚█████╗░█████╗░░██████╔╝  ╚█████╗░█████╗░░░░░██║░░░██║░░░██║██████╔╝   ██████╦╝█████╗░░██║░░░░░██║░░██║░╚██╗████╗██╔╝
+██║░░░██║░╚═══██╗██╔══╝░░██╔══██╗  ░╚═══██╗██╔══╝░░░░░██║░░░██║░░░██║██╔═══╝░   ██╔══██╗██╔══╝░░██║░░░░░██║░░██║░░████╔═████║░
+╚██████╔╝██████╔╝███████╗██║░░██║  ██████╔╝███████╗░░░██║░░░╚██████╔╝██║░░░░░   ██████╦╝███████╗███████╗╚█████╔╝░░╚██╔╝░╚██╔╝░
+░╚═════╝░╚═════╝░╚══════╝╚═╝░░╚═╝  ╚═════╝░╚══════╝░░░╚═╝░░░░╚═════╝░╚═╝░░░░░   ╚═════╝░╚══════╝╚══════╝░╚════╝░░░░╚═╝░░░╚═╝░░
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+(                   Toggle Strings                   )
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-*
+*/
+const string RapidFireL  = "SMART RAPIDFIRE";
+const string DrivingModL  = "DRIVING MODE";
+/*
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+(                   Script Config                    )
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-*
+*/
+define Up       = XB1_UP;
+define Down     = XB1_DOWN;
+define Left     = XB1_LEFT;
+define Right    = XB1_RIGHT;
+define On       = TRUE;
+define Off      = FALSE;
+/*
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+(               Recoil On The Fly Buttons            )
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-*
+*/
+define RecoilHoldOnFly  = XB1_LT;
+define RecoilUpPress    = XB1_LEFT;
+define RecoilDownPress  = XB1_DOWN;
+/*
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+(                    Mod Toggles                     ) SPEED TOGGLES ENABLES/DISABLES MODS QUICKLY WHEN IN GAME (RATHER THAN GOING INTO THE MENU) When Enable In Menu System
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-*
+*/
+define RapidFireModHold  = XB1_LT;   // RAPID FIRE SPEED TOGGLE BUTTONS (HOLD L2/LT + TAP RIGHT)
+define RapidFireModPress = XB1_RIGHT;
+define DrivingModHold    = XB1_RT;   // DRIVE MODE TOGGLE BUTTONS (HOLD R2/RT + DOUBLE TAP RIGHT)
+define DrivingModPress   = XB1_RIGHT;
+/*
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+(                    Menu Buttons                    )
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-*
+*/																					
+define MenuEnterHold   = XB1_LT;	// HOLD + TAP MenuEnterPress To ENTER MENU 			{DEFAULT L2/LT + OPTIONS/MENU}
+define MenuEnterPress  = XB1_MENU;  // WHILE HOLDING MenuEnterHold, TAP TO ENTER MENU 	{DEFAULT L2/LT + OPTIONS/MENU}
+define MenuExitPress   = XB1_Y;		// EXIT MENU COMPLETELY								{DEFAULT TRIANGLE/Y}
+/*
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~. 
+(                   Mod Toggles                      ) 
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-* 
+*/ 
+int ModSwitch = 14;
+int AntiRecoil = On;     
+int AimAssist = On;    
+int SmartRapidFire = Off; // [ [0]Off - [1]Dynamic - [2]Akimbo ]  
+int DropShot = Off;     
+int BunnyHop = Off;     
+int JumpShot = Off;     
+int FastMelee = Off;
+int CancelSlide = Off;
+int HoldBreath = Off;
+int AutoPing = On;
+int ButtonLayouts = 0;
+int StickLayouts = 0;
+int BlockRumble = Off;
+int HairTriggers = Off;	
+/*
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+(           Quick Toggles Default State              )
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-*
+*/
+int RapidFireMod  = On; // [Off - On] Toggle Default State {Leave On If Unsure What It Is}
+/*
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+(                 Additional Settings                )
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-*
+*/
+// ANTI RECOIL DEFAULT POWER
+int RecoilPower = 30;
+
+// AIM ASSIST DEFAULT SETTINGS
+define AssistPower = 13//12;   //(STRENGTH OF ASSIST (RADIUS))
+define AssistSpeed = 41//38;   //(SPEED OF ASSIST (ANGLE))
+
+define AutoPingTime = 800;    // ADS & FIRE Held more Than 1 Second To Run Auto-Ping => (1000 = 1 Second)
+/*
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~. 
+(                       Init                         ) 
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-* 
+*/ 
+init {
+	
+	Load();
+    combo_run(Boot);
+}
+/*
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~. 
+(                       Main                         ) 
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-* 
+*/ 
+main {
+
+	ButtonConfig(ButtonLayouts);
+	StickConfig(StickLayouts);
+	
+	if (BlockRumble) {
+        
+        block_rumble();
+    }	
+	
+	if (!DrivingMod) {
+   	    
+   	    if (HairTriggers) { 
+   	    	
+   	    	if (!SmartRapidFire) {
+   	    		
+   	    		deadzone(Ads,Fire,100,100);
+   	    	
+   	    	}
+   	    }
+   	    
+	    if (HoldBreath) {
+            
+	        if (get_ival(Ads)) {
+	            
+	            set_val(Sprint,100);
+	            BreathTimer += get_rtime();
+	        
+	        } else {
+	        
+	            BreathTimer = 0;
+	        }
+	        
+	        if (get_ival(Walk) <-90 && get_ival(Ads) && get_ptime(Ads) > 200) {
+	                  
+	            combo_stop(HoldBreath); 
+	            BreathTimer = 0;
+	        }        
+	        
+	        if (event_press(Ads) || event_press(Sprint) || BreathTimer >= 3500) {
+	            
+	            combo_run(HoldBreath);
+	            BreathTimer = 0;
+	        }
+        } 
+	    
+	    if (AimAssist) {
+	        
+	        if (get_ival(Ads) || get_ival(Fire)) {
+	        	
+	    		Type(1,90,9,1);
+	    	
+	    		aimAssistRadius = (AssistPower >> 1 * (32767 + AssistPower >> 1 - isqrt(pow(abs(get_val(AimPX)), 2) + pow(abs(get_val(AimPY)), 2)))) / 32767;
+	    		
+	    		cosAngle  = ((cos(angle + yVal) * (aimAssistRadius * 327))/(23170) << 1);
+	    		sinAngle  = ((sin(angle + xVal) * (aimAssistRadius * 327))/(23170) << 1);	
+	    
+	    		set_val(AimPX,clamp(get_ival(AimPX) + cosAngle,-32767,32767));
+	    		set_val(AimPY,clamp(get_val(AimPY) + sinAngle,-32767,32767));
+	    	}
+	    }
+	    
+	    if (RapidFireMod) {
+	    	
+	    	DynamicWait = 33 * 10 - (get_ival(Fire) * 3);
+	    	
+            if (SmartRapidFire == 1) { 
+            
+                if (get_ival(Fire)) {
+                    
+                    combo_run(SmartRapidFire);
+                    
+                } else {   
+                    
+                    combo_stop(SmartRapidFire);
+                }
+	    	} else if (SmartRapidFire == 2) { 
+            
+                if (get_ival(Fire)) {
+                    
+                    combo_run(SmartAkimboFire);
+                    
+                } else {   
+                    
+                    combo_stop(SmartAkimboFire);
+                }
+	    	}
+	    }
+	    
+        if (DropShot) {
+            
+            if (!get_ival(Ads) && get_ival(Fire)) {
+	        
+	            set_val(Crouch,100);    
+	        }            
+	    }
+	    
+	    if (JumpShot) {
+	    
+	    	if (!get_ival(Ads) && get_ival(Fire)) {
+	    		
+	    		combo_run(JumpShot);
+	    	
+	    	} else {
+	    	
+	    		combo_stop(JumpShot);
+	    	}
+	    }
+	    
+	    if (BunnyHop) {
+	    	    	
+	    	if (get_ival(Jump) && get_ptime(Jump) >= 200) {
+	    		
+	    		combo_run(BunnyHop); 
+	    	
+	    	} else {
+	    	
+	    		combo_stop(BunnyHop);
+	    	}
+	    }
+	    
+	    if (FastMelee) {
+	    
+	    	if (get_ival(Melee)) { 
+	        	
+	        	combo_run(FastMelee);
+	        
+	        } else {
+	            
+	            combo_stop(FastMelee);
+	        }
+	    }
+	    
+	    if (CancelSlide){
+        	
+        	 if (abs(get_ival(Walk)) > 80 || abs(get_val(Strafe)) > 80) {
+	    		
+	    		if (event_release(Crouch)) {
+	    		
+	    			combo_run(CancelSlide)
+	    		}
+	    	    	
+	    		if (combo_running(CancelSlide) && (get_ival(Ads) && event_release(Crouch))) {
+	    		
+	                combo_stop(CancelSlide)
+	            }    
+	    	}
+	    }
+	    
+	    if (AutoPing) {
+            
+            if (get_ival(Ads) && get_ival(Fire) && get_ptime(Fire) > AutoPingTime) {
+                
+                combo_run(AutoPing);
+            }
+        }
+        
+        if (AntiRecoil) {        
+            
+            if (get_ival(Fire)) {
+                
+            	Set_Val(AimPY,RecoilPower * 327);
+            } 
+            
+ 	    	if (!MainMenu && get_ival(RecoilHoldOnFly)) {
+                
+                if (event_press(RecoilDownPress)) {
+                
+                    RecoilPower = clamp(RecoilPower--,-100,100);
+                    VibB = On;
+                    combo_run(Rumble);
+                    combo_restart(PrintValue);
+                }
+                
+                if (event_press(RecoilUpPress)) {
+                
+                    RecoilPower = clamp(RecoilPower + Values,-100,100);
+                    VibA = On;
+                    combo_run(Rumble);
+                    combo_restart(PrintValue);
+                }
+                
+                set_val(RecoilUpPress,0); set_val(RecoilDownPress,0);
+            }
+        }
+    }
+    
+	if (!MainMenu && get_ival(MenuEnterHold) && event_press(MenuEnterPress)) {
+
+        Shunt = MenuEnterPress;
+        MenuToggle(On,On,On,On);
+        VibB = On;
+        combo_run(Rumble);
+        combo_stop(Saved);
+        combo_stop(PrintValue);
+    }
+
+    if (MainMenu) {
+		
+		Scroll();
+        combo_stop(Boot);
+        MenuTimeout += get_rtime();
+
+        if (get_ival(Up) || get_ival(Down) || get_ival(Left) || get_ival(Right)) {
+
+            MenuTimeout = Off;
+        }
+
+            if (MenuTimeout >= TimeoutLimitM || event_press(MenuExitPress)) {
+            
+                if (event_press(MenuExitPress)) Shunt = MenuExitPress;
+                
+                MenuToggle(Off,Off,Off,Off);
+                VibB = On;
+                combo_run(Rumble);
+                combo_run(Saved);
+                Save();
+            }
+
+        if (MenuSwitch){
+            
+            ModSwitch[ModIndex] = PrintMod(ModSwitch[ModIndex],ModSwitchVal[ModIndex - 1][0],ModSwitchVal[ModIndex - 1][1],1,IndexMinimum,ModSwitch,ModToggle[ModIndex - 1]);
+        }    
+		
+		BlockButton(Down); BlockButton(Up); BlockButton(Left); BlockButton(Right);
+	}
+	
+	if (!MainMenu) {
+		
+		if (SmartRapidFire && get_ival(RapidFireModHold) && event_press(RapidFireModPress)) {
+
+    		Shunt = RapidFireModPress;
+    		RapidFireMod = !RapidFireMod;
+    		ToggleName = On;
+    		Toggle(RapidFireMod,RapidFireL[0]);
+		}
+		
+		if (get_ival(DrivingModHold) && event_press(DrivingModPress) && get_brtime(DrivingModPress) <= 200) { 
+
+            Shunt = DrivingModPress;
+            DrivingMod = On;
+            ToggleName = On;
+            Toggle(DrivingMod,DrivingModL[0]);
+        }
+
+        if (DrivingMod && event_press(PS4_SQUARE)) {
+
+            DrivingMod = Off;
+            ToggleName = On;
+            Toggle(DrivingMod,DrivingModL[0]);
+        }
+	}
+	
+	if (SmartRapidFire && RapidFireMod) {
+	
+		RapidFireLed();
+	}
+	
+	if (DrivingMod) {
+		
+		set_rgb(255,0,0);
+	}
+	
+    if (ToggleTime) {
+        
+        TimeToggle();
+    }
+		
+	if (Shunt) {
+        
+        if (event_release(Shunt)) {
+            
+            Shunt = Off;
+        
+        } else {
+            
+            set_val(Shunt,Off);
+        }
+    }
+}
+/* 
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~. 
+(                   Combos                           ) 
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-* 
+*/ 
+combo SmartRapidFire {
+
+    set_val(Fire,100);
+    wait(40);
+    set_val(Fire,0);
+    wait(DynamicWait);
+}
+
+combo SmartAkimboFire {
+
+	set_val(Ads,100);
+    set_val(Fire,100);
+    wait(40);
+    set_val(Ads,0);
+    set_val(Fire,0);
+    wait(DynamicWait);
+}
+
+combo HoldBreath {
+    
+    set_val(Sprint,0);
+    wait(60);
+    set_val(Sprint,100);
+    wait(110);
+    set_val(Sprint,0);
+    wait(110);
+}
+
+combo JumpShot {
+	
+	set_val(Jump,100);
+	wait(40);
+	set_val(Jump,0);
+	wait(40);
+}
+
+combo BunnyHop{
+    
+    wait(40);
+    set_val(Jump,0);
+    wait(40);
+}
+
+combo FastMelee {
+
+	set_val(Melee,100);
+	wait(40);
+	set_val(Melee,0);
+	wait(40);  
+}
+
+combo CancelSlide {              
+	
+	set_val(Crouch,100);
+	wait(80);
+	set_val(Crouch,0);
+	wait(280);
+	wait(20);
+	set_val(Swap,100);
+	wait(20);
+	set_val(Swap,0);
+	wait(20);
+	set_val(Swap,100);
+	wait(20);
+	set_val(Swap,0);
+	wait(600);
+	set_val(Jump,100);
+	wait(40);
+	set_val(Jump,0);
+	wait(40);
+} 
+
+combo AutoPing {
+
+    set_val(Ping,100);
+    wait(40);
+    set_val(Ping,0);
+    wait(40);
+    set_val(Ping,100);
+    wait(40);
+    set_val(Ping,0);
+    wait(40);    
+    wait(3000); 
+}
+
+combo PrintValue {
+    
+    if (combo_running(Boot))    
+        
+        combo_stop(Boot);
+    
+    if (combo_running(Saved))    
+        
+        combo_stop(Saved);
+        
+	cls_oled(0);
+	image_oled(0,0,1,1,MenuAABorderPage[0]);
+	String(MiscString[12],wSmall,8,fSmall,nCenter);
+	
+	if (VibA) 
+		
+		String(MiscString[13],wSmall,48,fSmall,nCenter);
+	
+	else if (VibB)
+	
+		String(MiscString[14],wSmall,48,fSmall,nCenter);
+		
+	FindDigit(RecoilPower,DigitValue(RecoilPower),24);
+	wait(10);
+    wait(10000);
+    cls_oled(0);	
+}
+
+combo Rumble {
+    
+    if (VibA)
+        
+        set_rumble(RUMBLE_A,15);
+        
+    else if (VibB)
+            
+        set_rumble(RUMBLE_B,15);
+    
+        wait(250);
+        VibA = Off;
+        VibB = Off;
+        reset_rumble();
+}
+
+combo Boot {
+        
+	cls_oled(0);
+	String(MiscString[0],wSmall,tLine1,fSmall,nCenter);
+	String(MiscString[1],wSmall,tLine2,fSmall,nCenter); 
+	String(MiscString[11],wSmall,tLine3,fSmall,nCenter);
+	wait(10);
+    wait(20000);
+    cls_oled(0);
+}
+
+combo VibrateBlink {
+    
+    if (Modled) {
+        
+        set_rgb(0,255,0);
+        set_rumble(RUMBLE_A,15);
+    
+    } else {
+        
+        set_rgb(255,0,0);
+        set_rumble(RUMBLE_B,15);
+    }
+    
+    wait(150);
+    set_rgb(0,0,0);
+    wait(250);
+    
+    if (Modled)
+        
+        set_rgb(0,255,0);
+    
+        else
+            
+        set_rgb(255,0,0);
+
+    reset_rumble();
+    reset_leds();
+}
+
+combo Saved {
+
+	wait(10);
+    image_oled(0,0,1,1,MenuAABorderPage[0]);
+    print(CenterPosition(StringLength(MiscString[5]),11),5,1,1,MiscString[5]);
+    print(CenterPosition(StringLength(MiscString[6]),11),24,1,1,MiscString[6]);
+    print(CenterPosition(StringLength(MiscString[7]),11),44,1,1,MiscString[7]);
+    wait(20);
+    wait(3000);
+    cls_oled(0);
+}
+/* 
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~. 
+(                   Functions                        ) 
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-* 
+*/
+function ButtonConfig(Input) {
+	
+	Fire     = ButtonLayout[Input][0];
+	Ads      = ButtonLayout[Input][1];
+	Lethal   = ButtonLayout[Input][2];
+	Tactical = ButtonLayout[Input][3];
+	Jump     = ButtonLayout[Input][4];
+	Crouch   = ButtonLayout[Input][5];
+	Melee    = ButtonLayout[Input][6];
+	Sprint   = ButtonLayout[Input][7];
+	Reload   = ButtonLayout[Input][8];
+	Swap     = ButtonLayout[Input][9];
+	Ping     = ButtonLayout[Input][10];	
+}
+
+function StickConfig(Input) { 
+  
+  	AimY   = StickLayout[Input][0];
+  	AimX   = StickLayout[Input][1];
+  	Walk   = StickLayout[Input][2];
+  	Strafe = StickLayout[Input][3];
+  	AimPY  = StickLayout[Input][4];
+  	AimPX  = StickLayout[Input][5];  
+}
+
+function Set_Val(Stick,Value) {
+  
+	set_val(Stick,clamp(Value * (32767 - abs(get_val(Stick))) / 32767 + get_val(Stick), -32767, 32767));
+    return;
+}
+
+function Type(typeDraw,typeAngle,Inverter,Style) {
+
+	Type[0] = typeDraw;
+	Type[1] = typeAngle;
+	Type[2] = Style;
+		
+	if (Inverter == 9) {
+	
+		if (Switcher < 5) {
+			
+			yVal += 45; xVal += 30;
+		}
+		
+		Switcher++;
+		
+		if (Switcher >= 5) Switcher = 0;
+	}
+}
+
+function correctAngle(angle){
+  
+  	if (angle < 0) angle = 360 + (angle % 360);
+  	
+  	angle = (angle + Angle) % 360;
+  
+  	return angle;
+}
+
+function sin(angle){
+  
+  	return lerp_16(CircleArray[(correctAngle(angle - 1))], CircleArray[(correctAngle(angle + 1))], 0x8000);
+}
+
+function cos(angle){
+  
+  	return lerp_16(CircleArray[((correctAngle(angle - 1) + Angle) % 360)],  CircleArray[((correctAngle(angle + 1) + Angle) % 360)], 0x8000);
+}
+
+function lerp_16(aa,bb,tt) { 
+	
+	return fix_to_int(lerp(int_to_fix(aa),int_to_fix(bb),tt)); 
+}
+
+function int_to_fix(aa) { 
+	
+	return aa * 0x10000; 
+}
+
+function fix_to_int(aa) {
+
+	if (aa >= 0) return (aa + 0x10000 >> 1) / 0x10000; return (aa - 0x10000 >> 1) / 0x10000; 
+}
+
+function fix_mul(v1,v2) { 
+	
+	return ((v1 >> 8) * (v2 >> 8)); 
+}
+
+function lerp(aa,bb,ff) { 
+
+	return fix_mul((0x10000 - ff),aa) + fix_mul(ff,bb); 
+}
+
+function PrintMod(ModVal,ModValMin,ModValMax,ModValInc,IndexMin,IndexMax,ModValLbl) { 
+
+    if (Update) { 
+ 		
+ 		rect_oled(2,2,127,61,1,0); 
+        Grid(); 
+		String(ModValLbl,wSmall,mvLine1,fSmall,nCenter);
+        
+		if (MenuSwitch) {
+			
+			if (ModIndex == 3) { 
+		
+				String(FireType[ModVal],wMedium,mvLine2,fMedium,nCenter);
+			
+			} else if (ModIndex == 11) { 
+			
+				if (ModVal >= 3 && ModVal <= 9 || ModVal >= 13) {
+				
+					String(Buttons[ModVal],wSmall,mvLine2 + 3,fSmall,nCenter);
+				
+				} else {
+                                                                              
+					String(Buttons[ModVal],wMedium,mvLine2,fMedium,nCenter);  
+			
+				}
+			} else if (ModIndex == 12) { 
+                                                                              
+				if (ModVal == 3) {
+				
+					String(Sticks[ModVal],wSmall,mvLine2 + 3,fSmall,nCenter);
+				
+				} else {
+					
+					String(Sticks[ModVal],wMedium,mvLine2,fMedium,nCenter);  
+				}
+				
+			} else {	
+			
+				if (ModVal) {
+ 					
+ 					String(MiscString[2],wMedium,mvLine2,fMedium,nCenter);
+                
+            	} else { 
+
+                	String(MiscString[3],wMedium,mvLine2,fMedium,nCenter); 
+            	} 
+           	} 
+		}
+                
+        Update = Off; 
+    } 
+
+    if (event_press(Up) || get_ival (Up) && get_ptime (Up) >= 450) {
+ 
+        Update = On;
+        ModVal += ModValInc;
+		ModMonitor(ModValLbl);
+		
+        if (ModVal > ModValMax) return ModValMin;
+    } 
+ 
+    if (event_press(Down) || get_ival (Down) && get_ptime (Down) >= 450) { 
+
+        Update = On;
+        ModVal -= ModValInc;
+		ModMonitor(ModValLbl);
+		
+        if (ModVal < ModValMin) return ModValMax;
+    }
+	
+	if (event_press(Right)) {
+
+		Update = On;
+		ModIndex += 1;
+ 
+		if (ModIndex > IndexMax) ModIndex = IndexMin;
+	}
+  
+	if (event_press(Left)) {
+		Update = On;
+		ModIndex -= 1; 
+ 
+		if (ModIndex < IndexMin) ModIndex = IndexMax;
+	} 
+	
+	return ModVal;
+} 
+
+function ModMonitor (Mon) {
+    
+    if (Mon == ModToggle[4]) {
+    
+        JumpShot = Off;
+    }
+    
+    if (Mon == ModToggle[6]) {
+    
+        DropShot = Off;
+    }    
+}
+
+function Toggle(ModT,ModP) {
+    
+    if (combo_running(Boot))    
+        
+        combo_stop(Boot);
+    
+    if (combo_running(Saved))    
+        
+        combo_stop(Saved);
+        
+        Modled = ModT;
+        ToggleT = 0;
+        ToggleTime = On;
+        combo_run(VibrateBlink);
+    
+    if (ToggleName) {
+        
+        cls_oled(0);
+        String(MiscString[4],wSmall,qtLine1,fSmall,nCenter);
+        rect_oled(0,19,128,23,0,1);    
+        rect_oled(2,21,124,19,0,1);
+        rect_oled(0,40,128,23,0,1);
+        rect_oled(2,42,124,19,0,1);
+        String(ModP,wSmall,qtLine2,fSmall,nCenter);
+  
+
+        if (ModT) {
+            
+       		String(MiscString[2],wSmall,qtLine3,fSmall,nCenter);    
+        
+        } else {
+                
+            String(MiscString[3],wSmall,qtLine3,fSmall,nCenter);
+        }
+        
+        ToggleName = Off;
+    }
+}
+
+function TimeToggle() {
+        
+    ToggleT += get_rtime();
+    
+    if (!MainMenu && ToggleT >= 7000) {
+        cls_oled(0);
+        ToggleTime = Off;
+        ToggleT = 0;
+    }
+}
+
+function RapidFireLed() {
+	
+	LedTimer += get_rtime();
+	
+	if (LedTimer <= LedFlashTime) {
+	
+		set_rgb(0,0,255);
+	
+	} else {
+	
+		set_rgb(0,0,0);
+	}
+	
+	if (LedTimer >= LedFlashTime * 2) LedTimer = 0;
+}
+
+function BlockButton(Button) { 
+
+	if (!get_ival(Button))
+		return; 
+		set_val(Button,Off);
+} 
+  
+function MenuToggle(Main,Indx,Print,Toggle) { 
+
+	cls_oled(0); 
+	MainMenu    = Main; 
+	ModIndex    = Indx;
+	Update      = Print;
+	MenuSwitch  = Toggle;
+	MenuTimeout = Off;
+}
+   
+function Grid() { 
+  
+	line_oled(126,20,2,20,2,1);
+	rect_oled(1,1,127,63,0,1); 
+	line_oled(126,46,2,46,2,1);
+}
+
+function Scroll() {
+
+		ScrollTime += get_rtime();
+
+	if (ScrollTime >= ScrollWait) {
+		ScrollWait = ScrollSpeed;
+ 
+		for(ScrollIndex = 1; ScrollIndex <= 17; ScrollIndex++) { 
+ 
+			if(ScrollIndex + ScrollLine >= sizeof(Scroll)) {
+				putc_oled(ScrollIndex,Scroll[ScrollIndex + (ScrollLine - sizeof(Scroll))]); 
+			} 
+				else {  
+					putc_oled(ScrollIndex,Scroll[ScrollIndex + ScrollLine]);
+				} 
+		} 
+			puts_oled(ScrollX,ScrollY,0,ScrollIndex,1);
+			ScrollLine++; 
+ 
+	if(ScrollLine >= sizeof(Scroll)) {
+		ScrollLine = 0;
+	} 
+		ScrollChar--; 
+ 
+		if(ScrollChar < 1) {
+			ScrollChar = 17; 
+			ScrollWait = ScrollDelay;
+		}
+		ScrollTime = 0; 
+	} 
+}  
+
+function String(label,width,line,font,offset) {
+	
+	if (offset) line = (64 - line) / 2;
+	print(CenterPosition(StringLength(label),width),line,font,pWhite,label);
+}
+
+function StringLength(CharCount) { 
+    
+    StringLength = 0;
+    
+    do { 
+        
+        CharCount++;
+        StringLength++;
+    } 
+    
+    while (duint8(CharCount));
+    
+    return StringLength;
+ } 
+
+function CenterPosition(Char,Font) {
+
+    return (128 / 2) - ((Char * Font) / 2);
+}
+
+function FindDigit(Val,Digit,Line) {
+    
+    BufferIndex = 1;  
+    DigitIndex = 10000;
+    
+    if (Val < 0) {
+         
+         putc_oled(BufferIndex,45);
+         BufferIndex += 1;
+         Val = abs(Val);
+    }
+    
+    for (CharIndex = 5;CharIndex >= 1;CharIndex--) {
+        
+        if (Digit >= CharIndex) {
+            
+            putc_oled(BufferIndex,(Val / DigitIndex) + 48);
+            Val %= DigitIndex;
+            BufferIndex ++; 
+       }
+        
+        DigitIndex /= 10;
+    } 
+    
+    puts_oled(CenterPosition(BufferIndex - 1,11),Line,1,BufferIndex - 1,1);
+} 
+
+function DigitValue(Num) {
+   
+   LogVal = 0;
+   
+   do {
+      
+      Num /= 10;
+      LogVal++;
+   } 
+   
+   while (Num);
+   
+   return LogVal;
+}
+
+ 
+function Load(){ 
+    
+    ResetSpvar();
+    
+    if (ReadSpvar(0,1,0)) {    
+              
+        for (SpvarIndex = IndexMinimum; SpvarIndex <= ModSwitch; SpvarIndex++) {
+            
+            ModSwitch[SpvarIndex] = ReadSpvar(ModSwitchVal[SpvarIndex - 1][0],ModSwitchVal[SpvarIndex - 1][1],ModSwitch[SpvarIndex]);
+        }
+	}
+} 	
+	
+function Save(){ 
+
+	ResetSpvar();
+    SaveSpvar(1,0,1,FALSE);
+       
+    for (SpvarIndex = IndexMinimum; SpvarIndex <= ModSwitch; SpvarIndex++) {
+        
+        SaveSpvar(ModSwitch[SpvarIndex],ModSwitchVal[SpvarIndex - 1][0],ModSwitchVal[SpvarIndex - 1][1],FALSE);
+    }
+    	
+	SaveSpvar(ModSwitch[SpvarIndex],ModSwitchVal[SpvarIndex - 1][0],ModSwitchVal[SpvarIndex - 1][1],TRUE);
+} 
+
+ 
+function ResetSpvar() {
+	
+	CurrentSlot = SPVAR_1;
+	CurrentBit = 0;
+	CurrentValue = 0;
+}
+
+function GetBitCount(Value) {
+
+	if (Value < 0) {
+		
+		return GetBitCount(abs(Value + 1));
+	}
+	
+	SpvarTemp = 0;
+	
+	do {
+		
+		SpvarTemp++;
+		Value = Value >> 1;
+		
+	} while (Value);
+	
+	return SpvarTemp;
+}
+
+function GetBitCount2(Min,Max) {	
+	
+	SpvarTemp = max(GetBitCount(Min),GetBitCount(Max));
+	
+	if (IsSigned(Min,Max)) {
+		
+		SpvarTemp++;
+	}
+	
+	return SpvarTemp;
+}
+
+function IsSigned(Min,Max) { 
+
+	return Min < 0 || Max < 0; 
+}
+
+function MakeFullMask(Bits) {	
+	
+	if (Bits == MaxFWBits) {
+		
+		return FullBitmask;
+	}
+	
+	return (FullBitmask & (~(1 << (MaxFWBits - 1)))) >> (MaxFWBits - Bits - 1);
+}
+
+function MakeSign(Bits) { 
+	
+	return 1 << clamp(Bits - 1,0,MaxFWBits - 1); 
+}
+
+function MakeSignMask(Bits) { 
+
+	return ~MakeSign(Bits); 
+}
+
+function PackU(Value,Bits) { 
+
+	return Value & MakeFullMask(Bits); 
+}
+
+function Pack(Value,Bits) {
+	
+	if (Value < 0) {
+		
+		return (abs(Value) & MakeSignMask(Bits)) | MakeSign(Bits);	
+	}
+	
+	return Value & MakeSignMask(Bits);
+}
+
+function Unpack(Value,Bits) {
+	
+	if (Value & MakeSign(Bits)) {
+		
+		return 0 - (Value & MakeSignMask(Bits));
+	}
+	
+	return Value & MakeSignMask(Bits);
+}
+
+function ReadSpvarSlot(Slot) { 
+
+	return get_pvar(Slot,0-(FullBitmask & (1 << (MaxBits - 1))),0-((0-(FullBitmask & (1 << (MaxBits - 1)))) + 1),0); 
+}
+
+function SaveSpvar(Value,Min,Max,Save) {
+
+	SpvarBits = GetBitCount2(Min,Max);
+	
+	if (IsSigned(Min,Max)) {
+	
+		Value = Pack(Value,SpvarBits);
+	}
+	
+	Value = PackU(Value,SpvarBits);
+	
+	if (SpvarBits > MaxBits - CurrentBit) {
+		
+		CurrentValue = CurrentValue | (Value << CurrentBit);
+		set_pvar(CurrentSlot,CurrentValue);	
+		CurrentSlot++;
+		SpvarBits -= (MaxBits - CurrentBit);
+		Value = Value >> (MaxBits - CurrentBit);
+		CurrentBit = 0;
+		CurrentValue = 0;
+	}
+	
+	CurrentValue = CurrentValue | (Value << CurrentBit);
+	CurrentBit += SpvarBits;
+	
+	if (CurrentBit >= MaxBits) {
+	
+		CurrentBit -= MaxBits;
+		set_pvar(CurrentSlot,CurrentValue);
+		CurrentSlot++;
+		
+		if (!CurrentBit) {
+			
+			CurrentValue = 0;
+		}
+	}
+	
+	if (Save) {
+	
+		set_pvar(CurrentSlot,CurrentValue);
+	}	
+}
+
+function ReadSpvar(Min,Max,default) {
+
+	CurrentValue = ReadSpvarSlot(CurrentSlot);
+	SpvarBits = GetBitCount2(Min,Max);
+	CurrentValue = PackU(CurrentValue >> CurrentBit, SpvarBits);
+	
+	if (SpvarBits > MaxBits - CurrentBit) {
+	
+		CurrentSlot++;
+		SpvarTemp = ReadSpvarSlot(CurrentSlot);
+		SpvarTemp = PackU(SpvarTemp, SpvarBits - (MaxBits - CurrentBit));
+		SpvarTemp = SpvarTemp << (MaxBits - CurrentBit);
+		CurrentValue = PackU(CurrentValue, MaxBits - CurrentBit);
+		CurrentValue = CurrentValue | SpvarTemp;
+		CurrentBit = CurrentBit - MaxBits;
+	}	
+	
+	CurrentBit += SpvarBits;
+	
+	if (CurrentBit >= MaxBits) {
+	
+		CurrentBit -= MaxBits;
+		CurrentSlot++;
+	}	
+	
+	CurrentValue = PackU(CurrentValue,SpvarBits);
+	
+	if (IsSigned(Min,Max)) {
+		
+		CurrentValue = Unpack(CurrentValue,SpvarBits);
+	}
+	
+	if (CurrentValue < Min || CurrentValue > Max) {
+	
+		return default;
+	}
+	
+	return CurrentValue;
+}
+/* 
+/*
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+(                   Menu Arrays                      )
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-*
+*/
+const string MiscString [] = { 
+	"SUGARBOT", 
+	"COCAKOLA", 
+	"ENABLED", 
+	"DISABLED", 
+	"MOD TOGGLE", 
+	"SETTINGS", 
+	"SAVED", 
+	"TO THE ZEN",
+	"NO FURTHER",
+	"VALUES FOR",
+	"THIS MOD!",
+	"CALL OF DUTY",
+	"RECOIL POWER",
+	"Increment +",
+	"Decrement -"
+};
+
+const string ModToggle [] = { 
+    "Anti-Recoil",
+    "Aim-Assist",
+    "Smart RapidFire",
+    "Drop Shot",
+    "BunnyHop",
+    "Jump Shot",
+    "Fast Melee",
+    "Cancel Slide",
+    "Hold Breath",
+    "Auto Ping",
+    "Button Layout",
+    "Stick Layout",
+    "Block Rumble",
+    "Hair Triggers"
+};
+
+const string Buttons[] = {
+	"Default", 
+	"Tactical", 
+	"Lefty", 
+	"N0M4D/Charlie", 
+	"N0M4D/Charlie Tac", 
+	"N0M4D/CharlieLeft", 
+	"Bumper Jumper", 
+	"Bumper Jumper Tac", 
+	"1 Hand Gunslinger", 
+	"Stick & Move", 
+	"Brawler", 
+	"Beast",
+	"Bumper Ping",
+	"Bumper Ping Tac", 
+	"Default Flipped",
+	"Tactical Flipped", 
+	"B Jumper Flipped", 
+	"B Jumpr Tac Flip", 
+	"Stick & Move Flip",
+	"Beasty Swapped",
+	"B Ping Flip",
+	"B Ping Tac Flip"
+};
+
+const string Sticks[] = {
+	"Default",
+	"Southpaw",
+	"Legacy",
+	"Legacy Southpaw"
+};
+
+const string FireType[] = {
+	"Disabled",
+	"Dynamic",
+	"Akimbo"
+};
+/*
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~. 
+(                Mod Values/Times                    ) 
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-* 
+*/ 
+const int16 ModSwitchVal [][] = { 
+	{ 0 , 1  }, //Anti-Recoil
+	{ 0 , 1  }, //Aim-Assist
+	{ 0 , 2  }, //Smart RapidFire
+	{ 0 , 1  }, //Drop Shot
+	{ 0 , 1  }, //BunnyHop
+	{ 0 , 1  }, //Jump Shot
+	{ 0 , 1  }, //Fast Melee
+	{ 0 , 1  }, //Cancel Slide
+	{ 0 , 1  }, //Hold Breath
+	{ 0 , 1  }, //Auto Ping
+	{ 0 , 21 }, //Button Layout
+	{ 0 , 3  }, //Stick Layout
+	{ 0 , 1  }, //Block Rumble
+	{ 0 , 1  }  //Hair Triggers		
+};
+/*
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+(                 Script Variables                   )
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-*
+*/
+define TimeoutLimit  = 1;
+define TimeoutLimitM = 30000;
+define IndexMinActivator = 0;
+define IndexMaxActivator= 2;
+define IndexMinAssist = 0;
+define IndexMaxAssist = 34;
+define IndexMinimum = 1;
+define pBlack = 0, pWhite = 1, wSmall = 7, wMedium = 11, wLarge = 17, fSmall = 0, fMedium = 1, fLarge = 2, hSmall = 10, hMedium = 18, hLarge = 26;
+define mLine1 = 7, tLine1 = 17, tLine2 = 28, tLine3 = 39, nCenter = 0, yCenter = 1, qtLine1 = 6,qtLine2 = 26,qtLine3 = 47, mvLine1 = 7, mvLine2 = 26, mvLine3 = 52;
+define Low = 0, Center = 180, High = 360;
+define MaxBits = 32;
+define MaxFWBits = 32;
+define FullBitmask = -1;
+define ResetBits = 15;
+define Values = 3;
+define LedFlashTime = 500; // Rapid Fire Flash Speed 500ms On/Off
+
+define Dynamic = 1,Akimbo = 2;
+
+int ScrollTime,ScrollWait,ScrollLine,ScrollIndex,ScrollChar;
+int ScrollSpeed =  70;
+int ScrollDelay = 950;
+int ScrollX     =   8;
+int ScrollY     =  50;
+
+int SpvarIndex,CurrentBit,CurrentSlot,CurrentValue,SpvarTemp,SpvarBits;
+int BufferIndex,DigitIndex,CharIndex,LogVal,StringLength;
+int Update,MenuTimeout,MainMenu,ModIndex,MenuSwitch,Shunt,VibA,VibB,LedTimer;
+int ToggleT,ToggleTime,ToggleName,Modled,BreathTimer,DrivingMod;
+int Ads,Fire,Tactical,Lethal,Crouch,Jump,Reload,Melee,Swap,Sprint,Ping,AimY,AimX,Walk,Strafe,AimPY,AimPX,DynamicWait;
+const int16 CircleArray[] = { 
+	23170,  23167,  23156,  23139,  23114,  23082,  23044,  22998,  22945,  22885,  22818,  22745,  22664,  22577,  22482,  22381,  22273,  22158,  22036,  21908,  21773,  21632,  21483,  21329,  21167,  21000,  20825,  20645,  20458,  20265,  20066,  19861,  19650,  19432,  19209,  18980,  18745,  18505,  18259,  18007,  17750,  17487,  17219,  16946,  16667,  16384,  16096,  15802,  15504,  15201,  14894,  14582,  14265,  13944,  13619,  13290,  12957,  12620,  12278,  11934,  11585,  11233,  10878,  10519,  10157,  9792,  9424,  9053,  8680,  8304,  7925,  7544,  7160,  6774,  6387,  5997,  5605,  5212,  4817,  4421,  4024,  3625,  3225,  2824,  2422,  2019,  1616,  1213,  809,  404,  00,  -404,  -809,  -1213,  -1616,  -2019,  -2422,  -2824,  -3225,  -3625,  -4024,  -4421,  -4817,  -5212,  -5605,  -5997,  -6387,  -6774,  -7160,  -7544,  -7925,  -8304,  -8680,  -9053,  -9424,  -9792,  -10157,  -10519,  -10878,  -11233,  -11585,  -11934,  -12278,  -12620,  -12957,  -13290,  -13619,  -13944,  -14265,  -14582,  -14894,  -15201,  -15504,  -15802,  -16096,  -16384,  -16667,  -16946,  -17219,  -17487,  -17750,  -18007,  -18259,  -18505,  -18745,  -18980,  -19209,  -19432,  -19650,  -19861,  -20066,  -20265,  -20458,  -20645,  -20825,  -21000,  -21167,  -21329,  -21483,  -21632,  -21773,  -21908,  -22036,  -22158,  -22273,  -22381,  -22482,  -22577,  -22664,  -22745,  -22818,  -22885,  -22945,  -22998,  -23044,  -23082,  -23114,  -23139,  -23156,  -23167,  -23170,  -23167,  -23156,  -23139,  -23114,  -23082,  -23044,  -22998,  -22945,  -22885,  -22818,  -22745,  -22664,  -22577,  -22482,  -22381,  -22273,  -22158,  -22036,  -21908,  -21773,  -21632,  -21483,  -21329,  -21167,  -21000,  -20825,  -20645,  -20458,  -20265,  -20066,  -19861,  -19650,  -19432,  -19209,  -18980,  -18745,  -18505,  -18259,  -18007,  -17750,  -17487,  -17219,  -16946,  -16667,  -16384,  -16096,  -15802,  -15504,  -15201,  -14894,  -14582,  -14265,  -13944,  -13619,  -13290,  -12957,  -12620,  -12278,  -11934,  -11585,  -11233,  -10878,  -10519,  -10157,  -9792,  -9424,  -9053,  -8680,  -8304,  -7925,  -7544,  -7160,  -6774,  -6387,  -5997,  -5605,  -5212,  -4817,  -4421,  -4024,  -3625,  -3225,  -2824,  -2422,  -2019,  -1616,  -1213,  -809,  -404,  00,  404,  809,  1213,  1616,  2019,  2422,  2824,  3225,  3625,  4024,  4421,  4817,  5212,  5605,  5997,  6387,  6774,  7160,  7544,  7925,  8304,  8680,  9053,  9424,  9792,  10157,  10519,  10878,  11233,  11585,  11934,  12278,  12620,  12957,  13290,  13619,  13944,  14265,  14582,  14894,  15201,  15504,  15802,  16096,  16384,  16667,  16946,  17219,  17487,  17750,  18007,  18259,  18505,  18745,  18980,  19209,  19432,  19650,  19861,  20066,  20265,  20458,  20645,  20825,  21000,  21167,  21329,  21483,  21632,  21773,  21908,  22036,  22158,  22273,  22381,  22482,  22577,  22664,  22745,  22818,  22885,  22945,  22998,  23044,  23082,  23114,  23139,  23156,  23167,  23170 
+};
+
+int angle,cosAngle,sinAngle,aimAssistRadius,Switcher,xVal,yVal,Type,Angle;
+
+const image MenuAABorderPage = {
+128, 64, 0xFF, 0xF0, 0x00, 0xFF, 0xF0, 0x00, 0xFF, 0xF0, 0x0F, 0xFF, 0x00, 0x0F, 0xFF, 0x00, 0x0F, 0xFF, 0xFF, 0xF0, 0x00, 0xFF, 0xF0, 0x00, 0xFF, 0xF0, 0x0F, 0xFF, 0x00, 0x0F, 0xFF, 0x00, 0x0F, 0xFF, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xFF, 0xF0, 0x00, 0xFF, 0xF0, 0x00, 0xFF, 0xF0, 0x0F, 0xFF, 0x00, 0x0F, 0xFF, 0x00, 0x0F, 0xFF, 0xFF, 0xF0, 0x00, 0xFF, 0xF0, 0x00, 0xFF, 0xF0, 0x0F, 0xFF, 0x00, 0x0F, 0xFF, 0x00, 0x0F, 0xFF
+};
+
+/* 
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~. 
+(                   ASCII Table                      ) 
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-* 
+*/ 
+define SPACE       =  32; /*¦¦       ¦¦*/	define  _0 = 48,  A = 65, K = 75, U =  85, e = 101, o = 111, y = 121; 
+define EXCLAMATION =  33; /*¦¦   !   ¦¦*/	define  _1 = 49,  B = 66, L = 76, V =  86, f = 102, p = 112, z = 122; 
+define QUOTE       =  34; /*¦¦   "   ¦¦*/	define  _2 = 50,  C = 67, M = 77, W =  87, g = 103, q = 113; 
+define HASH        =  35; /*¦¦   #   ¦¦*/	define  _3 = 51,  D = 68, N = 78, X =  88, h = 104, r = 114; 
+define DOLLAR      =  36; /*¦¦   $   ¦¦*/	define  _4 = 52,  E = 69, O = 79, Y =  89, i = 105, s = 115; 
+define PERCENT     =  37; /*¦¦   %   ¦¦*/	define  _5 = 53,  F = 70, P = 80, Z =  90, j = 106, t = 116; 
+define AND         =  38; /*¦¦   &   ¦¦*/	define  _6 = 54,  G = 71, Q = 81, a =  97, k = 107, u = 117; 
+define APOSTROPHE  =  39; /*¦¦       ¦¦*/	define  _7 = 55,  H = 72, R = 82, b =  98, l = 108, v = 118; 
+define O_BRACKET   =  40; /*¦¦   (   ¦¦*/	define  _8 = 56,  I = 73, S = 83, c =  99, m = 109, w = 119; 
+define C_BRACKET   =  41; /*¦¦   )   ¦¦*/	define  _9 = 57,  J = 74, T = 84, d = 100, n = 110, x = 120; 
+define ASTERISK    =  42; /*¦¦   *   ¦¦*/ 
+define PLUS        =  43; /*¦¦   +   ¦¦*/ 
+define COMMA       =  44; /*¦¦   ,   ¦¦*/ 
+define MINUS       =  45; /*¦¦   -   ¦¦*/ 
+define FULLSTOP    =  46; /*¦¦   .   ¦¦*/ 
+define F_SLASH     =  47; /*¦¦   /   ¦¦*/ 
+define COLON       =  58; /*¦¦   :   ¦¦*/ 
+define SEMICOLON   =  59; /*¦¦   ;   ¦¦*/ 
+define B_ARROW     =  60; /*¦¦   <   ¦¦*/ 
+define EQUAL       =  61; /*¦¦   =   ¦¦*/ 
+define F_ARROW     =  62; /*¦¦   >   ¦¦*/ 
+define QUESTION    =  63; /*¦¦   ?   ¦¦*/ 
+define AT          =  64; /*¦¦   @   ¦¦*/ 
+define O_SQUARE    =  91; /*¦¦   [   ¦¦*/ 
+define b_SLASH     =  92; /*¦¦   \   ¦¦*/ 
+define C_SQUARE    =  93; /*¦¦   ]   ¦¦*/ 
+define U_ARROW     =  94; /*¦¦   ^   ¦¦*/ 
+define UNDERSCORE  =  95; /*¦¦   _   ¦¦*/ 
+define TICK        =  96; /*¦¦   `   ¦¦*/ 
+define O_CURLY     = 123; /*¦¦   {   ¦¦*/ 
+define BAR         = 124; /*¦¦   |   ¦¦*/ 
+define C_CURLY     = 125; /*¦¦   }   ¦¦*/ 
+define WAVE        = 126; /*¦¦   ~   ¦¦*/ 
+define CROSS       = 127; /*¦¦   PS  ¦¦*/ 
+define CIRCLE      = 128; /*¦¦   PS  ¦¦*/ 
+define SQUARE      = 129; /*¦¦   PS  ¦¦*/ 
+define TRIANGLE    = 130; /*¦¦   PS  ¦¦*/ 
+define UP          = 131; /*¦¦ PS+XB ¦¦*/ 
+define DOWN        = 132; /*¦¦ PS+XB ¦¦*/ 
+define LEFT        = 133; /*¦¦ PS+XB ¦¦*/ 
+define RIGHT       = 134; /*¦¦ PS+XB ¦¦*/ 
+define VIEW        = 135; /*¦¦   XB  ¦¦*/ 
+define MENU        = 136; /*¦¦   XB  ¦¦*/ 
+/* 
+ .~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~. 
+(                   Scroll Array                     ) 
+ `-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-* 
+*/
+const uint8 Scroll[] = {/* 
+ ¦¦> 0 < ¦¦  ¦¦> 1 < ¦¦  ¦¦> 2 < ¦¦  ¦¦> 3 < ¦¦  ¦¦> 4 < ¦¦  ¦¦> 5 < ¦¦  ¦¦> 6 < ¦¦  ¦¦> 7 < ¦¦  ¦¦> 8 < ¦¦  ¦¦> 9 < ¦¦ ¦¦> 10 < ¦¦ ¦¦> 11 < ¦¦ ¦¦> 12 < ¦¦ ¦¦> 13 < ¦¦ ¦¦> 14 < ¦¦ ¦¦> 15 < ¦¦ ¦¦> 16 < ¦¦*/
+    SPACE   ,    p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     , 
+    SPACE   ,    p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     , 
+    SPACE   ,    p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     , 
+    SPACE   ,    p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,
+    SPACE   ,    p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     P     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,
+    SPACE   ,    p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     P     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,
+    SPACE   ,    p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,
+    SPACE   ,    p     ,     p     ,     p     ,   	 p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,
+	SPACE   ,    p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     P     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,
+	SPACE   ,    p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     P     ,     p     ,     p     ,     p     ,
+	SPACE   ,    p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,
+	SPACE   ,    p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p     ,     p
+};
+     
+const uint8 ButtonLayout[][] = {/*            
+       Fire     ADS	  Lethal Tactical Jump	  Crouch  Melee	  Sprint  Reload WSwap,  Ping      */ 	
+	{ XB1_RT, XB1_LT, XB1_RB, XB1_LB, XB1_A,  XB1_B,  XB1_RS, XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // DEFAULT = 0
+	{ XB1_RT, XB1_LT, XB1_RB, XB1_LB, XB1_A,  XB1_RS, XB1_B,  XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // TACTICAL = 1
+	{ XB1_LT, XB1_RT, XB1_LB, XB1_RB, XB1_A,  XB1_B,  XB1_LS, XB1_RS ,XB1_X, XB1_Y, XB1_UP },  // LEFTY = 2
+	{ XB1_RT, XB1_RB, XB1_LT, XB1_LB, XB1_A,  XB1_B,  XB1_RS, XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // N0M4D/CHARLIE = 3
+	{ XB1_RT, XB1_RB, XB1_LT, XB1_LB, XB1_A,  XB1_RS, XB1_B,  XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // N0M4D/CHARLIE TACTICAL = 4
+	{ XB1_LT, XB1_LB, XB1_RT, XB1_RB, XB1_A,  XB1_B,  XB1_LS, XB1_RS ,XB1_X, XB1_Y, XB1_UP },  // N0M4D/CHARLIE LEFTY = 5
+	{ XB1_RT, XB1_LT, XB1_RB, XB1_A,  XB1_LB, XB1_B,  XB1_RS, XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // BUMPER JUMPER = 6 
+	{ XB1_RT, XB1_LT, XB1_RB, XB1_A,  XB1_LB, XB1_RS, XB1_B,  XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // BUMPER JUMPER TACTICAL = 7
+	{ XB1_LB, XB1_LT, XB1_RT, XB1_RB, XB1_A,  XB1_B,  XB1_RS, XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // ONE-HAND GUNSLINGER = 8
+	{ XB1_RT, XB1_LT, XB1_RB, XB1_LB, XB1_RS, XB1_B,  XB1_A,  XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // STICK AND MOVE = 9
+	{ XB1_RT, XB1_LT, XB1_RB, XB1_LB, XB1_A,  XB1_B,  XB1_RS, XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // BRAWLER = 10
+	{ XB1_RT, XB1_LT, XB1_RS, XB1_A,  XB1_LB, XB1_B,  XB1_RB, XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // BEASTY = 11
+	{ XB1_RT, XB1_LT, XB1_RB, XB1_RB, XB1_A,  XB1_B,  XB1_RS, XB1_LS ,XB1_X, XB1_Y, XB1_LB },  // BUMPER PING = 12
+	{ XB1_RT, XB1_LT, XB1_RB, XB1_RB, XB1_A,  XB1_RS, XB1_B,  XB1_LS ,XB1_X, XB1_Y, XB1_LB },  // BUMPER PING TACTICAL = 13
+	{ XB1_RB, XB1_LB, XB1_RT, XB1_LT, XB1_A,  XB1_B,  XB1_RS, XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // DEFAULT SWAPPED = 14
+	{ XB1_RB, XB1_LB, XB1_RT, XB1_LT, XB1_A,  XB1_RS, XB1_B,  XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // TACTICAL SWAPPED = 15
+	{ XB1_RB, XB1_LB, XB1_RT, XB1_A,  XB1_LT, XB1_B,  XB1_RS, XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // BUMPER JUMPER SWAPPED = 16 
+	{ XB1_RB, XB1_LB, XB1_RT, XB1_A,  XB1_LT, XB1_RS, XB1_B,  XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // BUMPER JUMPER TACTICAL SWAPPED = 17 
+	{ XB1_RB, XB1_LB, XB1_RT, XB1_LT, XB1_RS, XB1_B,  XB1_A,  XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // STICK AND MOVE SWAPPED = 18
+	{ XB1_RB, XB1_LB, XB1_RS, XB1_A,  XB1_LB, XB1_B,  XB1_RB, XB1_LS ,XB1_X, XB1_Y, XB1_UP },  // BEASTY SWAPPED = 19
+	{ XB1_RB, XB1_LB, XB1_RT, XB1_RT, XB1_A,  XB1_B,  XB1_RS, XB1_LS ,XB1_X, XB1_Y, XB1_LT },  // BUMPER PING = 20
+	{ XB1_RB, XB1_LB, XB1_RT, XB1_RT, XB1_A,  XB1_RS, XB1_B,  XB1_LS ,XB1_X, XB1_Y, XB1_LT }   // BUMPER PING TACTICAL = 21		
+};
+
+const uint8 StickLayout[][] = { /*
+       AimY   AimX   Walk  Strafe  AimPY    AimPX     */
+	{ XB1_RY,XB1_RX,XB1_LY,XB1_LX,POLAR_RY,POLAR_RX}, // Default = 0
+	{ XB1_LY,XB1_LX,XB1_RY,XB1_RX,POLAR_LY,POLAR_LX },// SouthPaw = 1
+	{ XB1_RY,XB1_LX,XB1_LY,XB1_RX,POLAR_RY,POLAR_LX },// Legacy = 2
+	{ XB1_LY,XB1_RX,XB1_LY,XB1_LX,POLAR_LY,POLAR_RX } // Legacy SouthPaw = 3
+}; ����������������

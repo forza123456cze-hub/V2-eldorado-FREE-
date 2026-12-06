@@ -1,0 +1,1335 @@
+//discord.gg/orla
+//discord.gg/orla /$$$$$$ /$$$$$$$ /$$ /$$$$$$  discord.gg/orla
+//discord.gg/orla /$$__ $$| $$__ $$| $$ /$$__ $$ discord.gg/orla
+//discord.gg/orla | $$ \ $$| $$ \ $$| $$ | $$ \ $$ discord.gg/orla
+//discord.gg/orla | $$ | $$| $$$$$$$/| $$ | $$$$$$$$ discord.gg/orla
+//discord.gg/orla | $$ | $$| $$__ $$| $$ | $$__ $$ discord.gg/orla
+//discord.gg/orla | $$ | $$| $$ \ $$| $$ | $$ | $$ discord.gg/orla
+//discord.gg/orla | $$$$$$/| $$ | $$| $$$$$$$$| $$ | $$ discord.gg/orla
+//discord.gg/orla  \______/ |__/ |__/|________/|__/ |__/ discord.gg/orla
+//                  __ _ __  __       __
+//  | ] (_) | ]   / /  [ |
+//  .--.| |  __  .--. .---. .--. _ .--. .--.| |  .--./) .--./) / /  .--. _ .--. | |  ,--.
+/// /'\ ' | [ | ( (\] / /'\] / .'\ \ [ /'\] / /'\' | / /'\; / /'\; / //  .'\ \ [ /'\]| | '\ :
+//| \__/ | | |  '.'.  | \__.  | \__. | | | | \__/ |  _ \ \._// \ \._/// / | \__. | | | | | //
+// |   ,// '.__.;__][___][\__) )'.___.' '.__.' [___] '.__.;__](_).',__  .',__/  _/  '.__.' [___] [___]'-;__/
+//                             ( ( __))( ( __))
+
+//========================================================
+// posted by : 10MM  (@angeltowild)
+// user id   : 1429399292371669002
+// posted    : 2026-11-02 16:50:12 EST
+// channel   : #📦・fortnite
+// trace     : auyfrdnu19fu.815c949c07
+// discord.gg/orla
+//========================================================
+int FIRE, ADS, JUMP, CROUCH, SPRINT, BUILD, EDIT, RESET, CONFIRM, INTERACT, rf_btn;
+int b_fire, b_ads, b_jump, b_crouch, b_sprint, b_build, b_edit, b_reset, b_confirm, b_interact;
+int rx, ry, lx, ly, out_rx, out_ry, track_mag, strafe_mag;
+int is_fire, is_ads, is_build, is_edit, is_jump, fire_raw, ads_raw;
+// build auyfrdnu19fu.815c949c07
+
+int ui_state, Tab, Row, Refresh, max_rows, d_val, d_one, hold_tmr, draw_tmr;
+int DirtySave, menu_tmr, save_flash, pulse_ms, nb, bar_w;
+int boot_ms, boot_draw, boot_frame, wipe_y, bar_fill, hop;
+int aa_tmr, idx, idx_c, frac, sw_i, sw_c, sw_d, sw_e, sw_q, aa_x, aa_y;
+int cur_x, cur_y, settle_ms, settle_pwr, hip_tmr, pk, amp;
+int sm_ax, sm_ay, orbit_mag, min_orbit, shake_lim, as_on, track_boost;
+int edit_tmr, build_tmr, pickup_tmr;
+int Layout_Changed, hum_seed, hum, aa_raw_x, bloom_k, rf_wait, led_on;
+int CurrentProfile, JumpBst, MoveBst, Quiet, AS_YOnly, RF_Hip;
+int AA_Power_X, AA_Power_Y, AA_Bias, AA_Str;
+
+int AA_On, AA_Shape, AA_Speed, AdsSettle, FireBst, SoftFollow;
+// discord.gg/orla
+int AntiShake, AS_Power, Hip_Power, Hip_Speed;
+int BloomOn, BloomVert, BloomHorz;
+int RapidFire, RF_Speed, RF_Mode;
+int TurboEdit, EditMs, InstaReset, PickupMacro, PickupMs;
+int TurboBuild, BuildMs, CrouchSpam, AutoSprint, HairTrig;
+int Layout, Flipped, DZ_R, DZ_L, VM_Lat, NoRumble;
+
+const int8 SINE[] = {
+    0, 17, 34, 50, 64, 76, 86, 93, 98, 100, 98, 93, 86, 76, 64, 50, 34, 17,
+    0, -17, -34, -50, -64, -76, -86, -93, -98, -100, -98, -93, -86, -76, -64, -50, -34, -17
+};
+
+const string TXT[] = {
+    "NEXUS",
+    "BY SCRIPTED ELITE",
+    "SAVED",
+    "AIM",
+    "COMBAT",
+    "BUILD",
+    "SYSTEM",
+    "BINDS",
+    "READY",
+    "ONLINE",
+    "PWR",
+    "CUSTOM",
+    "NO LEG SHAKE",
+    "FN",
+    "RST"
+};
+// discord.gg/orla
+
+const string ModStrs[] = {
+    "STICKY", "AA STYLE", "AA PWR X", "AA PWR Y", "AA BIAS",
+    "AA SPEED", "AA STR", "ADS LOCK", "FIRE ADD", "SOFT TRK",
+    "NO LEG SHK", "NLS STR", "HIP STICKY", "HIP SPEED", "JMP BST",
+    "MOVE BST", "BLOOM", "BLOOM VT", "BLOOM HZ", "RAPID FR",
+    "RF SPEED", "RF MODE", "RF HIP", "QUIET", "HAIR TRIG",
+    "TURBO ED", "EDIT MS", "INSTA RST", "PICKUP", "PICK MS",
+    "TURBO BL", "BUILD MS", "CROUCH SP", "AUTO SPR",
+    "LAYOUT", "FLIPPED", "DZ RIGHT", "DZ LEFT", "VM LAT",
+    "PROFILE", "DEFAULTS", "AS AXIS", "NO RUMBLE",
+    "FIRE", "ADS", "JUMP", "CROUCH", "SPRINT",
+    "BUILD", "EDIT", "RESET", "CONFIRM", "INTERACT"
+};
+
+const string ShapeStrs[] = { "GLUE", "ORBIT", "SNAP", "ZERO" };
+const string LayStrs[]   = { "COMBAT", "BUILDER", "QUICK", "OLD SCHL", "EXPERT", "CUSTOM" };
+const string OnOff[]     = { "OFF", "ON" };
+const string ASMode[]    = { "OFF", "AIM", "SHOT", "ALWAYS" };
+const string RFModes[]   = { "HOLD", "ADS", "BOTH" };
+const string ProfStrs[]  = { "RANKED", "CREATE", "PUBS" };
+// discord.gg/orla
+const string AxisStrs[]  = { "XY", "Y ONLY" };
+const string RstStrs[]   = { "OFF", "INSTANT", "CONFIRM" };
+const string BtnStrs[]   = {
+    "CROSS", "CIRCLE", "SQUARE", "TRI",
+    "L1", "R1", "L2", "R2",
+    "L3", "R3", "D-UP", "D-DN",
+    "D-L", "D-R"
+};
+
+int tc_0, tc_1, tc_2, tc_3, tc_4, tc_5, tc_6, tc_7, tc_8, tc_9, tc_10, tc_11, tc_12;
+int y0, y1, y2, y3, y4, y5, y6, y7, y8, y9, y10, y11, y12, r_mod;
+
+init {
+    LoadConfig();
+    ApplyLayout();
+    MapButtons();
+    Layout_Changed = 0;
+    ui_state = 2;
+    boot_ms = 0; boot_draw = 0; boot_frame = 0;
+    wipe_y = 0; bar_fill = 0; hop = 0;
+    sm_ax = 0; sm_ay = 0; pulse_ms = 0;
+    edit_tmr = 0; build_tmr = 0; pickup_tmr = 0;
+    hum_seed = 17; led_on = 0;
+    cls_oled(0);
+}
+// discord.gg/orla
+
+main {
+    if(Layout_Changed) {
+        ApplyLayout();
+        MapButtons();
+        Layout_Changed = 0;
+    }
+
+    if(ui_state == 2) {
+        vm_tctrl(0 - 2);
+        boot_ms = boot_ms + get_rtime();
+        boot_draw = boot_draw + get_rtime();
+        if(boot_draw >= 20) { boot_draw = 0; DrawBoot(); }
+        if(boot_ms > 5200) { ui_state = 0; cls_oled(0); }
+        BlockAll();
+    }
+    else {
+// discord.gg/orla
+        if(get_val(ADS) && event_press(PS4_OPTIONS) && !get_ival(FIRE)) {
+            if(ui_state == 0) {
+                ui_state = 1; Tab = 0; Row = 0; Refresh = 1; cls_oled(0);
+                if(!NoRumble) { combo_run(C_CLICK); }
+            }
+            else {
+                if(DirtySave) { SaveConfig(); DirtySave = 0; save_flash = 1000; }
+                ui_state = 0; cls_oled(0); set_led(LED_1, 0); led_on = 0;
+            }
+        }
+
+        if(ui_state == 1) {
+            vm_tctrl(0 - 2);
+            MenuLoop();
+            BlockAll();
+        }
+        else {
+            vm_tctrl(VM_Lat);
+            RunNexus();
+// discord.gg/orla
+            DrawIdle();
+        }
+    }
+}
+
+function BtnId(id) {
+    if(id == 0) { return PS4_CROSS; }
+    if(id == 1) { return PS4_CIRCLE; }
+    if(id == 2) { return PS4_SQUARE; }
+    if(id == 3) { return PS4_TRIANGLE; }
+    if(id == 4) { return PS4_L1; }
+    if(id == 5) { return PS4_R1; }
+    if(id == 6) { return PS4_L2; }
+    if(id == 7) { return PS4_R2; }
+    if(id == 8) { return PS4_L3; }
+// discord.gg/orla
+    if(id == 9) { return PS4_R3; }
+    if(id == 10) { return PS4_UP; }
+    if(id == 11) { return PS4_DOWN; }
+    if(id == 12) { return PS4_LEFT; }
+    if(id == 13) { return PS4_RIGHT; }
+    return PS4_CROSS;
+}
+
+function ClampBind(v) {
+    if(v < 0) { return 0; }
+    if(v > 13) { return 13; }
+    return v;
+}
+
+function ApplyLayout() {
+    if(Layout == 5) {
+// discord.gg/orla
+        b_fire = ClampBind(b_fire); b_ads = ClampBind(b_ads);
+        b_jump = ClampBind(b_jump); b_crouch = ClampBind(b_crouch);
+        b_sprint = ClampBind(b_sprint); b_build = ClampBind(b_build);
+        b_edit = ClampBind(b_edit); b_reset = ClampBind(b_reset);
+        b_confirm = ClampBind(b_confirm); b_interact = ClampBind(b_interact);
+        return;
+    }
+
+    if(Layout == 0) {
+        b_fire = 7; b_ads = 6; b_jump = 0; b_crouch = 1; b_sprint = 8;
+        b_build = 4; b_edit = 9; b_reset = 6; b_confirm = 1; b_interact = 2;
+    }
+    if(Layout == 1) {
+        b_fire = 7; b_ads = 6; b_jump = 0; b_crouch = 9; b_sprint = 8;
+        b_build = 4; b_edit = 8; b_reset = 6; b_confirm = 1; b_interact = 2;
+    }
+    if(Layout == 2) {
+        b_fire = 7; b_ads = 6; b_jump = 0; b_crouch = 1; b_sprint = 8;
+        b_build = 4; b_edit = 5; b_reset = 9; b_confirm = 0; b_interact = 2;
+    }
+    if(Layout == 3) {
+        b_fire = 7; b_ads = 6; b_jump = 0; b_crouch = 1; b_sprint = 8;
+        b_build = 3; b_edit = 2; b_reset = 6; b_confirm = 1; b_interact = 9;
+    }
+    if(Layout == 4) {
+        b_fire = 7; b_ads = 6; b_jump = 9; b_crouch = 1; b_sprint = 8;
+        b_build = 4; b_edit = 8; b_reset = 9; b_confirm = 1; b_interact = 2;
+    }
+
+    if(Flipped) {
+// discord.gg/orla
+        if(b_fire == 7) { b_fire = 5; } else if(b_fire == 5) { b_fire = 7; }
+        if(b_ads == 6) { b_ads = 4; } else if(b_ads == 4) { b_ads = 6; }
+        if(b_build == 4) { b_build = 6; } else if(b_build == 6) { b_build = 4; }
+        if(b_edit == 5) { b_edit = 7; } else if(b_edit == 7) { b_edit = 5; }
+    }
+}
+
+function MapButtons() {
+    FIRE = BtnId(b_fire);
+    ADS = BtnId(b_ads);
+    JUMP = BtnId(b_jump);
+    CROUCH = BtnId(b_crouch);
+    SPRINT = BtnId(b_sprint);
+    BUILD = BtnId(b_build);
+    EDIT = BtnId(b_edit);
+    RESET = BtnId(b_reset);
+    CONFIRM = BtnId(b_confirm);
+    INTERACT = BtnId(b_interact);
+
+    if(FIRE == PS4_R2) { rf_btn = PS4_R1; }
+// discord.gg/orla
+    else if(FIRE == PS4_R1) { rf_btn = PS4_R2; }
+    else { rf_btn = PS4_R1; }
+}
+
+function RunNexus() {
+    rx = get_ival(PS4_RX); ry = get_ival(PS4_RY);
+    lx = get_ival(PS4_LX); ly = get_ival(PS4_LY);
+
+    if(abs(rx) <= DZ_R) { rx = 0; }
+    if(abs(ry) <= DZ_R) { ry = 0; }
+    if(abs(lx) <= DZ_L) { lx = 0; }
+    if(abs(ly) <= DZ_L) { ly = 0; }
+
+    out_rx = rx; out_ry = ry;
+    track_mag = isqrt((rx * rx) + (ry * ry));
+    strafe_mag = isqrt((lx * lx) + (ly * ly));
+    fire_raw = get_ival(FIRE);
+    ads_raw = get_ival(ADS);
+    is_fire = fire_raw;
+    is_ads = ads_raw;
+    is_build = get_ival(BUILD);
+    is_edit = get_ival(EDIT);
+    is_jump = get_ival(JUMP);
+
+    if(HairTrig) {
+        if(fire_raw > 5) { set_val(FIRE, 100); is_fire = 100; }
+        if(ads_raw > 5) { set_val(ADS, 100); is_ads = 100; }
+// discord.gg/orla
+    }
+
+    if(NoRumble) { block_rumble(); } else { reset_rumble(); }
+
+    if(is_ads > 40) {
+        if(settle_ms == 0 && get_ptime(ADS) < 65) { settle_ms = 180; }
+        if(settle_ms > 0) {
+            settle_ms = settle_ms - get_rtime();
+            if(settle_ms < 0) { settle_ms = 0; }
+        }
+    } else { settle_ms = 0; }
+
+    if(Quiet == 0) {
+        if(RapidFire == 1) {
+            if(is_ads > 40) { rf_wait = RF_Speed; }
+            else { rf_wait = RF_Hip; }
+            if(RF_Mode == 0 && is_fire > 40) { combo_run(C_RF); }
+            if(RF_Mode == 1 && is_ads > 40 && is_fire > 40) { combo_run(C_RF); }
+            if(RF_Mode == 2 && is_ads > 40 && get_ival(rf_btn)) {
+                set_val(rf_btn, 0);
+                combo_run(C_RF);
+            }
+        }
+
+        if(InstaReset == 1 && event_press(PS4_LEFT) && !combo_running(C_INSTA)) {
+            combo_run(C_INSTA);
+        }
+// discord.gg/orla
+        if(InstaReset == 2 && event_press(PS4_LEFT) && !combo_running(C_INSTA2)) {
+            combo_run(C_INSTA2);
+        }
+
+        if(TurboEdit == 1 && is_edit > 40 && !combo_running(C_INSTA) && !combo_running(C_INSTA2)) {
+            edit_tmr = edit_tmr + get_rtime();
+            if(edit_tmr >= EditMs) { edit_tmr = 0; combo_run(C_TEDIT); }
+        } else { edit_tmr = 0; }
+
+        if(TurboBuild == 1 && is_build > 40 && is_edit <= 40) {
+            build_tmr = build_tmr + get_rtime();
+            if(build_tmr >= BuildMs) { build_tmr = 0; combo_run(C_TBUILD); }
+        } else { build_tmr = 0; }
+
+        if(PickupMacro == 1 && get_ival(INTERACT) && is_ads <= 40) {
+            pickup_tmr = pickup_tmr + get_rtime();
+            if(pickup_tmr >= PickupMs) { pickup_tmr = 0; combo_run(C_PICK); }
+        } else { pickup_tmr = 0; }
+
+        if(CrouchSpam == 1 && get_ival(CROUCH) && !combo_running(C_CSPAM)) {
+            combo_run(C_CSPAM);
+        }
+    } else {
+        edit_tmr = 0; build_tmr = 0; pickup_tmr = 0;
+    }
+
+    if(AutoSprint == 1 && Quiet == 0 && ly < (0 - 78) && is_fire <= 40 && is_ads <= 40 && is_build <= 40 && is_edit <= 40) {
+        set_val(SPRINT, 100);
+    }
+// discord.gg/orla
+
+    if(AA_Shape < 1) { AA_Shape = 1; }
+    if(AA_Shape > 4) { AA_Shape = 4; }
+    aa_x = 0; aa_y = 0;
+
+    if(AA_On == 1 && Hip_Power > 0 && is_fire > 40 && is_ads <= 40 && track_mag < 88 && is_build <= 40 && is_edit <= 40 && Quiet == 0) {
+        hip_tmr = hip_tmr + ((Hip_Speed * get_rtime() * 100) / 7);
+        if(hip_tmr >= 36000) { hip_tmr = hip_tmr % 36000; }
+        idx = (hip_tmr / 1000) % 36;
+        frac = hip_tmr % 1000;
+        sw_i = ((SINE[idx] * (1000 - frac)) + (SINE[(idx + 1) % 36] * frac)) / 1000;
+        sw_e = ((SINE[((idx * 2) + 9) % 36] * (1000 - frac)) + (SINE[((idx * 2) + 10) % 36] * frac)) / 1000;
+        out_rx = out_rx + ((sw_e * Hip_Power) / 100);
+        out_ry = out_ry + ((sw_i * (Hip_Power / 3)) / 100);
+        if(track_mag > 12) {
+            out_rx = out_rx + ((rx * 6) / 100);
+            out_ry = out_ry + ((ry * 4) / 100);
+        }
+    } else { hip_tmr = 0; }
+
+    if(AA_On == 1 && is_ads > 40 && track_mag < 105 && is_build <= 40 && is_edit <= 40) {
+// discord.gg/orla
+        cur_x = AA_Power_X;
+        cur_y = AA_Power_Y;
+
+        if(track_mag < 18) {
+            cur_x = (cur_x * 118) / 100;
+            cur_y = (cur_y * 118) / 100;
+        } else if(track_mag < 38) {
+            cur_x = (cur_x * 108) / 100;
+            cur_y = (cur_y * 108) / 100;
+        } else if(track_mag > 70) {
+            cur_x = (cur_x * 82) / 100;
+            cur_y = (cur_y * 82) / 100;
+        }
+
+        if(AdsSettle > 0 && settle_ms > 0) {
+            settle_pwr = (AdsSettle * settle_ms) / 180;
+            if(settle_ms > 80) { settle_pwr = (settle_pwr * 138) / 100; }
+            cur_x = cur_x + settle_pwr;
+            cur_y = cur_y + settle_pwr;
+        }
+        if(FireBst > 0 && is_fire > 40) {
+            cur_x = cur_x + FireBst;
+            cur_y = cur_y + ((FireBst * 88) / 100);
+// discord.gg/orla
+        }
+        if(JumpBst > 0 && is_jump > 40) {
+            cur_x = cur_x + JumpBst;
+            cur_y = cur_y + JumpBst;
+        }
+        if(MoveBst > 0 && strafe_mag > 28) {
+            cur_x = cur_x + MoveBst;
+            cur_y = cur_y + ((MoveBst * 70) / 100);
+        }
+
+        amp = 100;
+        if(strafe_mag > 22) {
+            amp = 110 + (abs(lx) / 11);
+            if(amp > 124) { amp = 124; }
+        }
+        if(track_mag > 10 && track_mag < 78) { amp = amp + 8; }
+        if(track_mag > 20 && track_mag < 52) { amp = amp + 4; }
+        cur_x = (cur_x * amp) / 100;
+        cur_y = (cur_y * amp) / 100;
+        cur_y = (cur_y * AA_Bias) / 100;
+        cur_x = (cur_x * AA_Str) / 100;
+        cur_y = (cur_y * AA_Str) / 100;
+        if(Quiet) {
+            cur_x = (cur_x * 62) / 100;
+            cur_y = (cur_y * 62) / 100;
+        }
+        if(cur_x > 72) { cur_x = 72; }
+        if(cur_y > 72) { cur_y = 72; }
+// discord.gg/orla
+        if(cur_x < 4) { cur_x = 4; }
+        if(cur_y < 4) { cur_y = 4; }
+
+        as_on = 0;
+        if(AntiShake == 1 && is_ads > 40 && is_fire <= 40) { as_on = 1; }
+        if(AntiShake == 2 && is_fire > 40 && is_ads > 40) { as_on = 1; }
+        if(AntiShake == 3 && is_ads > 40) { as_on = 1; }
+
+        aa_tmr = aa_tmr + ((AA_Speed * get_rtime() * 100) / 7);
+        if(as_on == 1) { aa_tmr = aa_tmr + ((AA_Speed * get_rtime() * 22) / 7); }
+        if(track_mag > 18) { aa_tmr = aa_tmr + ((track_mag * get_rtime()) / 12); }
+        if(aa_tmr >= 36000) { aa_tmr = aa_tmr % 36000; }
+
+        idx = (aa_tmr / 1000) % 36;
+        idx_c = (idx + 9) % 36;
+// discord.gg/orla
+        frac = aa_tmr % 1000;
+        sw_i = ((SINE[idx] * (1000 - frac)) + (SINE[(idx + 1) % 36] * frac)) / 1000;
+        sw_c = ((SINE[idx_c] * (1000 - frac)) + (SINE[(idx_c + 1) % 36] * frac)) / 1000;
+        sw_d = ((SINE[(idx * 2) % 36] * (1000 - frac)) + (SINE[((idx * 2) + 1) % 36] * frac)) / 1000;
+        sw_e = ((SINE[(idx + 18) % 36] * (1000 - frac)) + (SINE[(idx + 19) % 36] * frac)) / 1000;
+
+        if(AA_Shape == 1) {
+            aa_x = (sw_c * cur_x) / 100;
+            aa_y = (sw_i * ((cur_y * 96) / 100)) / 100;
+            aa_x = aa_x + ((sw_d * (cur_x / 14)) / 100);
+        }
+        if(AA_Shape == 2) {
+            sw_q = ((sw_c * 78) / 100) + ((sw_d * 22) / 100);
+            aa_x = (sw_q * ((cur_x * 114) / 100)) / 100;
+            aa_y = (sw_i * ((cur_y * 52) / 100)) / 100;
+            if(track_mag > 16) { aa_x = aa_x + ((rx * 8) / 100); }
+        }
+        if(AA_Shape == 3) {
+            sw_q = (sw_c * abs(sw_c)) / 100;
+            aa_x = ((sw_q * 55) + (sw_c * 45)) / 100;
+            aa_x = (aa_x * ((cur_x * 118) / 100)) / 100;
+            aa_y = (sw_i * ((cur_y * 42) / 100)) / 100;
+            aa_x = aa_x + ((sw_d * (cur_x / 8)) / 100);
+// discord.gg/orla
+        }
+        if(AA_Shape == 4) {
+            aa_x = (sw_c * ((cur_x * 48) / 100)) / 100;
+            aa_y = (sw_i * ((cur_y * 40) / 100)) / 100;
+            aa_x = aa_x + ((sw_e * (cur_x / 16)) / 100);
+        }
+
+        if(track_mag > 12) {
+            if(abs(rx) >= abs(ry)) {
+                aa_x = (aa_x * 116) / 100;
+                aa_y = (aa_y * 86) / 100;
+            } else {
+                aa_y = (aa_y * 110) / 100;
+                aa_x = (aa_x * 92) / 100;
+            }
+        }
+
+        hum_seed = (hum_seed + get_rtime() * 5) % 36000;
+        hum = 100 + (SINE[(hum_seed / 1000) % 36] / 18);
+        if(hum < 92) { hum = 92; }
+// discord.gg/orla
+        if(hum > 108) { hum = 108; }
+        aa_x = (aa_x * hum) / 100;
+        aa_y = (aa_y * hum) / 100;
+
+        aa_x = Limit(aa_x, 0 - 80, 80);
+        aa_y = Limit(aa_y, 0 - 80, 80);
+        aa_raw_x = aa_x;
+
+        if(as_on == 1 && AS_Power > 0) {
+            shake_lim = cur_x - ((cur_x * AS_Power * 62) / 5000);
+            min_orbit = 6 + (cur_x / 7);
+            if(min_orbit > 18) { min_orbit = 18; }
+            if(shake_lim < min_orbit) { shake_lim = min_orbit; }
+            orbit_mag = isqrt((aa_x * aa_x) + (aa_y * aa_y));
+            if(orbit_mag > shake_lim && orbit_mag > 0) {
+// discord.gg/orla
+                if(AS_YOnly) {
+                    aa_y = (aa_y * shake_lim) / orbit_mag;
+                    aa_x = aa_raw_x;
+                } else {
+                    aa_x = (aa_x * shake_lim) / orbit_mag;
+                    aa_y = (aa_y * shake_lim) / orbit_mag;
+                }
+            }
+            aa_x = ((sm_ax * 38) + (aa_x * 62)) / 100;
+            aa_y = ((sm_ay * 44) + (aa_y * 56)) / 100;
+        }
+
+        if(is_fire > 40) {
+            if(aa_y < 0) { aa_y = (aa_y * 80) / 100; }
+            aa_x = (aa_x * 97) / 100;
+            if(AA_Shape == 2) { aa_x = (aa_x * 104) / 100; }
+        }
+// discord.gg/orla
+
+        if(SoftFollow > 0 && track_mag > 8) {
+            track_boost = SoftFollow;
+            if(track_boost > 20) { track_boost = 20; }
+            if(AA_Shape == 2) { track_boost = track_boost + 3; }
+            if(AA_Shape == 3) { track_boost = track_boost + 2; }
+            if(AA_Shape == 4) { track_boost = track_boost + 5; }
+            if(track_boost > 22) { track_boost = 22; }
+            aa_x = aa_x + ((rx * track_boost) / 185);
+            aa_y = aa_y + ((ry * track_boost) / 260);
+        }
+
+        sm_ax = ((sm_ax * 26) + (aa_x * 74)) / 100;
+        sm_ay = ((sm_ay * 28) + (aa_y * 72)) / 100;
+        out_rx = out_rx + sm_ax;
+        out_ry = out_ry + sm_ay;
+// discord.gg/orla
+
+        if(SoftFollow > 0 && track_mag > 10) {
+            track_boost = SoftFollow;
+            if(track_boost > 18) { track_boost = 18; }
+            if(AA_Shape == 2 || AA_Shape == 4) { track_boost = track_boost + 2; }
+            out_rx = out_rx + ((rx * track_boost) / 195);
+            out_ry = out_ry + ((ry * track_boost) / 275);
+        }
+        if(AA_Shape == 1 && track_mag > 18 && track_mag < 70) {
+            out_rx = out_rx + ((rx * 3) / 100);
+            out_ry = out_ry + ((ry * 2) / 100);
+        }
+
+        if(!Quiet) {
+            if(!led_on) { set_led(LED_1, 1); led_on = 1; }
+        } else if(led_on) { set_led(LED_1, 0); led_on = 0; }
+    } else {
+        sm_ax = (sm_ax * 50) / 100;
+        sm_ay = (sm_ay * 50) / 100;
+        if(abs(sm_ax) < 2) { sm_ax = 0; }
+        if(abs(sm_ay) < 2) { sm_ay = 0; }
+        aa_tmr = 0;
+        if(led_on) { set_led(LED_1, 0); led_on = 0; }
+// discord.gg/orla
+    }
+
+    if(BloomOn == 1 && is_fire > 40 && is_ads > 40 && is_build <= 40 && is_edit <= 40 && Quiet == 0) {
+        pk = get_ptime(FIRE);
+        if(pk < 80) { bloom_k = 40; }
+        else if(pk < 180) { bloom_k = 100; }
+        else if(pk < 400) { bloom_k = 86; }
+        else { bloom_k = 70; }
+        out_ry = out_ry + ((BloomVert * bloom_k) / 100);
+        if(pk >= 180) { out_rx = out_rx + BloomHorz; }
+        else { out_rx = out_rx + ((BloomHorz * bloom_k) / 100); }
+    }
+
+    set_val(PS4_RX, Limit(out_rx, 0 - 100, 100));
+    set_val(PS4_RY, Limit(out_ry, 0 - 100, 100));
+    set_val(PS4_LX, Limit(lx, 0 - 100, 100));
+    set_val(PS4_LY, Limit(ly, 0 - 100, 100));
+}
+
+combo C_RF {
+    set_val(FIRE, 100); wait(rf_wait);
+    set_val(FIRE, 0); wait(rf_wait);
+}
+combo C_TEDIT {
+    set_val(CONFIRM, 100); wait(22);
+    set_val(CONFIRM, 0); wait(16);
+// discord.gg/orla
+}
+combo C_TBUILD {
+    set_val(CONFIRM, 100); wait(26);
+    set_val(CONFIRM, 0); wait(18);
+}
+combo C_PICK {
+    set_val(INTERACT, 100); wait(30);
+    set_val(INTERACT, 0); wait(22);
+}
+combo C_INSTA {
+    set_val(EDIT, 100); wait(35);
+    set_val(RESET, 100); wait(40);
+    set_val(RESET, 0); wait(20);
+    set_val(CONFIRM, 100); wait(30);
+    set_val(CONFIRM, 0); set_val(EDIT, 0); wait(40);
+}
+combo C_INSTA2 {
+    set_val(EDIT, 100); wait(40);
+    set_val(RESET, 100); wait(55);
+    set_val(RESET, 0); wait(36);
+    set_val(CONFIRM, 100); wait(32);
+    set_val(CONFIRM, 0); set_val(EDIT, 0); wait(48);
+// discord.gg/orla
+}
+combo C_CSPAM {
+    set_val(CROUCH, 100); wait(85);
+    set_val(CROUCH, 0); wait(85);
+}
+combo C_CLICK {
+    set_rumble(RUMBLE_A, 28);
+    wait(55);
+    set_rumble(RUMBLE_A, 0);
+}
+
+function DrawBootCorners(sz) {
+    if(sz < 2) { sz = 2; }
+    if(sz > 22) { sz = 22; }
+    line_oled(0, 0, sz, 0, 1, 1); line_oled(0, 0, 0, sz, 1, 1);
+    line_oled(127, 0, 127 - sz, 0, 1, 1); line_oled(127, 0, 127, sz, 1, 1);
+    line_oled(0, 63, sz, 63, 1, 1); line_oled(0, 63, 0, 63 - sz, 1, 1);
+    line_oled(127, 63, 127 - sz, 63, 1, 1); line_oled(127, 63, 127, 63 - sz, 1, 1);
+// discord.gg/orla
+}
+
+function DrawBoot() {
+    cls_oled(0);
+    boot_frame = boot_frame + 1;
+
+    if(boot_ms < 480) {
+        hop = (boot_ms * 20) / 480;
+        DrawBootCorners(hop);
+        wipe_y = (boot_ms * 63) / 480;
+        line_oled(0, wipe_y, 127, wipe_y, 1, 1);
+        if(wipe_y > 2) { line_oled(0, wipe_y - 2, 127, wipe_y - 2, 1, 1); }
+        bar_fill = (boot_ms * 40) / 480;
+        line_oled(64 - bar_fill, 31, 64 + bar_fill, 31, 1, 1);
+        return;
+    }
+
+    if(boot_ms < 1150) {
+        DrawBootCorners(14);
+        hop = ((boot_ms - 480) * 26) / 670;
+        if(hop > 26) { hop = 26; }
+        line_oled(64, 32 - hop, 64 + hop, 32, 1, 1);
+        line_oled(64 + hop, 32, 64, 32 + hop, 1, 1);
+        line_oled(64, 32 + hop, 64 - hop, 32, 1, 1);
+// discord.gg/orla
+        line_oled(64 - hop, 32, 64, 32 - hop, 1, 1);
+        line_oled(64 - hop - 6, 32, 64 - hop - 1, 32, 1, 1);
+        line_oled(64 + hop + 1, 32, 64 + hop + 6, 32, 1, 1);
+        line_oled(64, 32 - hop - 6, 64, 32 - hop - 1, 1, 1);
+        line_oled(64, 32 + hop + 1, 64, 32 + hop + 6, 1, 1);
+        rect_oled(62, 30, 4, 4, 1, 1);
+        return;
+    }
+
+    if(boot_ms < 1950) {
+        DrawBootCorners(16);
+        line_oled(18, 14, 110, 14, 1, 1);
+        line_oled(18, 50, 110, 50, 1, 1);
+        hop = ((boot_ms - 1150) * 6) / 800;
+        if(hop > 6) { hop = 6; }
+        if(hop >= 1) { print(49, 22, OLED_FONT_SMALL, 1, TXT[0]); }
+        if(hop >= 3) {
+            rect_oled(48, 34, 32, 10, 1, 1);
+            print(58, 36, OLED_FONT_SMALL, 0, TXT[13]);
+        }
+        wipe_y = 20 + (((boot_ms - 1150) / 90) % 5) * 2;
+        line_oled(8, wipe_y, 14, wipe_y + 4, 1, 1);
+        line_oled(8, wipe_y + 8, 14, wipe_y + 4, 1, 1);
+// discord.gg/orla
+        line_oled(120, wipe_y, 114, wipe_y + 4, 1, 1);
+        line_oled(120, wipe_y + 8, 114, wipe_y + 4, 1, 1);
+        return;
+    }
+
+    if(boot_ms < 3200) {
+        DrawBootCorners(16);
+        print(49, 8, OLED_FONT_SMALL, 1, TXT[0]);
+        rect_oled(50, 20, 28, 10, 1, 1);
+        print(58, 22, OLED_FONT_SMALL, 0, TXT[13]);
+        line_oled(22, 34, 106, 34, 1, 1);
+        print(8, 38, OLED_FONT_SMALL, 1, TXT[1]);
+        rect_oled(14, 50, 100, 8, 0, 1);
+        bar_fill = ((boot_ms - 1950) * 96) / 1250;
+        if(bar_fill > 96) { bar_fill = 96; }
+        if(bar_fill > 0) { rect_oled(16, 52, bar_fill, 4, 1, 1); }
+        if((boot_frame % 8) < 4) {
+            pixel_oled(16 + bar_fill, 51, 1);
+            pixel_oled(16 + bar_fill, 56, 1);
+        }
+// build auyfrdnu19fu.815c949c07
+        return;
+    }
+
+    DrawBootCorners(18);
+    rect_oled(10, 6, 108, 14, 1, 1);
+    print(49, 9, OLED_FONT_SMALL, 0, TXT[0]);
+    rect_oled(48, 24, 32, 11, 1, 1);
+    print(56, 26, OLED_FONT_SMALL, 0, TXT[13]);
+// discord.gg/orla
+    line_oled(20, 40, 108, 40, 1, 1);
+    print(8, 44, OLED_FONT_SMALL, 1, TXT[1]);
+    if(boot_ms > 3800) {
+        if((boot_frame / 6) % 2 == 0) {
+            print(22, 54, OLED_FONT_SMALL, 1, TXT[12]);
+        } else {
+            print(44, 54, OLED_FONT_SMALL, 1, TXT[8]);
+        }
+    } else {
+        print(44, 54, OLED_FONT_SMALL, 1, TXT[9]);
+    }
+    if((boot_frame % 10) < 5) {
+        pixel_oled(4, 10, 1); pixel_oled(123, 10, 1);
+        pixel_oled(4, 54, 1); pixel_oled(123, 54, 1);
+        rect_oled(2, 30, 3, 3, 1, 1);
+// discord.gg/orla
+        rect_oled(123, 30, 3, 3, 1, 1);
+    }
+}
+
+function MenuLoop() {
+    if(Tab == 0) { max_rows = 11; }
+    if(Tab == 1) { max_rows = 12; }
+    if(Tab == 2) { max_rows = 9; }
+    if(Tab == 3) { max_rows = 8; }
+    if(Tab == 4) { max_rows = 9; }
+
+    if(event_press(PS4_DOWN)) { Row = Row + 1; if(Row > max_rows) { Row = 0; } Refresh = 1; }
+    if(event_press(PS4_UP)) { Row = Row - 1; if(Row < 0) { Row = max_rows; } Refresh = 1; }
+
+    if(get_ival(PS4_RIGHT)) {
+        hold_tmr = hold_tmr + get_rtime();
+        if(hold_tmr > 1600 && event_press(PS4_RIGHT) == 0) {
+            ResetRow(); DirtySave = 1; Refresh = 1; hold_tmr = 400;
+        }
+        else if(event_press(PS4_RIGHT) || hold_tmr > 300) {
+            if(hold_tmr > 800) { d_val = 5; } else { d_val = 1; }
+            ModLogic(); Refresh = 1;
+            if(hold_tmr > 300) { hold_tmr = 250; }
+// discord.gg/orla
+        }
+    }
+    else if(get_ival(PS4_LEFT)) {
+        hold_tmr = hold_tmr + get_rtime();
+        if(hold_tmr > 1600) {
+            ResetRow(); DirtySave = 1; Refresh = 1; hold_tmr = 400;
+        }
+        else if(event_press(PS4_LEFT) || hold_tmr > 300) {
+            if(hold_tmr > 800) { d_val = 0 - 5; } else { d_val = 0 - 1; }
+            ModLogic(); Refresh = 1;
+            if(hold_tmr > 300) { hold_tmr = 250; }
+        }
+    }
+    else { hold_tmr = 0; }
+
+    if(event_press(PS4_R1)) { Tab = Cycle(Tab + 1, 0, 4); Row = 0; Refresh = 1; }
+    if(event_press(PS4_L1)) { Tab = Cycle(Tab - 1, 0, 4); Row = 0; Refresh = 1; }
+    if(event_press(PS4_TOUCH)) { SaveConfig(); DirtySave = 0; save_flash = 1000; Refresh = 1; }
+
+    if(save_flash > 0) {
+        save_flash = save_flash - get_rtime();
+// discord.gg/orla
+        if(save_flash < 0) { save_flash = 0; }
+        Refresh = 1;
+    }
+
+    draw_tmr = draw_tmr + get_rtime();
+    if(Refresh == 1 && draw_tmr > 24) { DrawMenu(); Refresh = 0; draw_tmr = 0; }
+}
+
+function SetBind(which, delta) {
+    Layout = 5;
+    Layout_Changed = 1;
+    if(which == 0) { b_fire = Cycle(b_fire + delta, 0, 13); }
+    if(which == 1) { b_ads = Cycle(b_ads + delta, 0, 13); }
+    if(which == 2) { b_jump = Cycle(b_jump + delta, 0, 13); }
+    if(which == 3) { b_crouch = Cycle(b_crouch + delta, 0, 13); }
+    if(which == 4) { b_sprint = Cycle(b_sprint + delta, 0, 13); }
+    if(which == 5) { b_build = Cycle(b_build + delta, 0, 13); }
+    if(which == 6) { b_edit = Cycle(b_edit + delta, 0, 13); }
+    if(which == 7) { b_reset = Cycle(b_reset + delta, 0, 13); }
+    if(which == 8) { b_confirm = Cycle(b_confirm + delta, 0, 13); }
+    if(which == 9) { b_interact = Cycle(b_interact + delta, 0, 13); }
+}
+
+// discord.gg/orla
+function SwitchProfile(next) {
+    SaveAimSlot(CurrentProfile);
+    CurrentProfile = next;
+    if(CurrentProfile < 0) { CurrentProfile = 2; }
+    if(CurrentProfile > 2) { CurrentProfile = 0; }
+    LoadAimSlot(CurrentProfile);
+}
+
+function FactoryAim() {
+    AA_On = 1; AA_Shape = 1;
+    AA_Power_X = 24; AA_Power_Y = 22; AA_Bias = 100; AA_Str = 100;
+    AA_Speed = 13; AdsSettle = 12; FireBst = 6; SoftFollow = 10;
+    AntiShake = 3; AS_Power = 14; Hip_Power = 0; Hip_Speed = 12;
+    JumpBst = 0; MoveBst = 0; Quiet = 0; AS_YOnly = 0;
+}
+
+function ResetRow() {
+    if(Tab == 0) {
+        if(Row == 0) { AA_On = 1; }
+        if(Row == 1) { AA_Shape = 1; }
+        if(Row == 2) { AA_Power_X = 24; }
+        if(Row == 3) { AA_Power_Y = 22; }
+        if(Row == 4) { AA_Bias = 100; }
+        if(Row == 5) { AA_Speed = 13; }
+        if(Row == 6) { AA_Str = 100; }
+        if(Row == 7) { AdsSettle = 12; }
+        if(Row == 8) { FireBst = 6; }
+        if(Row == 9) { SoftFollow = 10; }
+        if(Row == 10) { AntiShake = 3; }
+// discord.gg/orla
+        if(Row == 11) { AS_Power = 14; }
+    }
+    if(Tab == 1) {
+        if(Row == 0) { Hip_Power = 0; }
+        if(Row == 1) { Hip_Speed = 12; }
+        if(Row == 2) { JumpBst = 0; }
+        if(Row == 3) { MoveBst = 0; }
+        if(Row == 4) { BloomOn = 1; }
+        if(Row == 5) { BloomVert = 14; }
+        if(Row == 6) { BloomHorz = 0; }
+        if(Row == 7) { RapidFire = 0; }
+        if(Row == 8) { RF_Speed = 28; }
+        if(Row == 9) { RF_Mode = 1; }
+        if(Row == 10) { RF_Hip = 32; }
+        if(Row == 11) { Quiet = 0; }
+        if(Row == 12) { HairTrig = 0; }
+    }
+    if(Tab == 3 && Row == 6) { FactoryAim(); }
+}
+
+function ModLogic() {
+    if(d_val > 0) { d_one = 1; } else { d_one = 0 - 1; }
+    DirtySave = 1;
+
+    if(Tab == 0) {
+// discord.gg/orla
+        if(Row == 0) { AA_On = Limit(AA_On + d_val, 0, 1); }
+        if(Row == 1) { AA_Shape = Cycle(AA_Shape + d_one, 1, 4); }
+        if(Row == 2) { AA_Power_X = Limit(AA_Power_X + d_val, 1, 50); }
+        if(Row == 3) { AA_Power_Y = Limit(AA_Power_Y + d_val, 1, 50); }
+        if(Row == 4) { AA_Bias = Limit(AA_Bias + d_val, 70, 130); }
+        if(Row == 5) { AA_Speed = Limit(AA_Speed + d_val, 1, 34); }
+        if(Row == 6) { AA_Str = Limit(AA_Str + d_val, 50, 150); }
+        if(Row == 7) { AdsSettle = Limit(AdsSettle + d_val, 0, 28); }
+        if(Row == 8) { FireBst = Limit(FireBst + d_val, 0, 22); }
+        if(Row == 9) { SoftFollow = Limit(SoftFollow + d_val, 0, 20); }
+        if(Row == 10) { AntiShake = Cycle(AntiShake + d_one, 0, 3); }
+        if(Row == 11) { AS_Power = Limit(AS_Power + d_val, 0, 50); }
+    }
+    if(Tab == 1) {
+        if(Row == 0) { Hip_Power = Limit(Hip_Power + d_val, 0, 36); }
+        if(Row == 1) { Hip_Speed = Limit(Hip_Speed + d_val, 1, 28); }
+        if(Row == 2) { JumpBst = Limit(JumpBst + d_val, 0, 20); }
+        if(Row == 3) { MoveBst = Limit(MoveBst + d_val, 0, 16); }
+        if(Row == 4) { BloomOn = Limit(BloomOn + d_val, 0, 1); }
+        if(Row == 5) { BloomVert = Limit(BloomVert + d_val, 0, 60); }
+        if(Row == 6) { BloomHorz = Limit(BloomHorz + d_val, 0 - 30, 30); }
+        if(Row == 7) { RapidFire = Limit(RapidFire + d_val, 0, 1); }
+        if(Row == 8) { RF_Speed = Limit(RF_Speed + d_val, 8, 80); }
+        if(Row == 9) { RF_Mode = Cycle(RF_Mode + d_one, 0, 2); }
+        if(Row == 10) { RF_Hip = Limit(RF_Hip + d_val, 8, 80); }
+        if(Row == 11) { Quiet = Limit(Quiet + d_val, 0, 1); }
+        if(Row == 12) { HairTrig = Limit(HairTrig + d_val, 0, 1); }
+    }
+    if(Tab == 2) {
+        if(Row == 0) { TurboEdit = Limit(TurboEdit + d_val, 0, 1); }
+// discord.gg/orla
+        if(Row == 1) { EditMs = Limit(EditMs + (d_val * 5), 18, 100); }
+        if(Row == 2) { InstaReset = Cycle(InstaReset + d_one, 0, 2); }
+        if(Row == 3) { PickupMacro = Limit(PickupMacro + d_val, 0, 1); }
+        if(Row == 4) { PickupMs = Limit(PickupMs + (d_val * 5), 25, 120); }
+        if(Row == 5) { TurboBuild = Limit(TurboBuild + d_val, 0, 1); }
+        if(Row == 6) { BuildMs = Limit(BuildMs + (d_val * 5), 20, 110); }
+        if(Row == 7) { CrouchSpam = Limit(CrouchSpam + d_val, 0, 1); }
+        if(Row == 8) { AutoSprint = Limit(AutoSprint + d_val, 0, 1); }
+        if(Row == 9) { NoRumble = Limit(NoRumble + d_val, 0, 1); }
+    }
+    if(Tab == 3) {
+        if(Row == 0) {
+            Layout = Cycle(Layout + d_one, 0, 5);
+            Layout_Changed = 1;
+        }
+        if(Row == 1) { Flipped = Limit(Flipped + d_val, 0, 1); Layout_Changed = 1; }
+        if(Row == 2) { DZ_R = Limit(DZ_R + d_val, 0, 12); }
+        if(Row == 3) { DZ_L = Limit(DZ_L + d_val, 0, 12); }
+        if(Row == 4) { VM_Lat = Limit(VM_Lat + d_val, 0 - 9, 0); }
+        if(Row == 5) { SwitchProfile(Cycle(CurrentProfile + d_one, 0, 2)); }
+        if(Row == 6) { FactoryAim(); }
+        if(Row == 7) { AS_YOnly = Limit(AS_YOnly + d_val, 0, 1); }
+        if(Row == 8) { NoRumble = Limit(NoRumble + d_val, 0, 1); }
+    }
+// discord.gg/orla
+    if(Tab == 4) {
+        SetBind(Row, d_one);
+    }
+}
+
+function PrintNum(x, y, val, col) {
+    nb = 1;
+    if(val < 0) { putc_oled(nb, 45); nb = nb + 1; val = abs(val); }
+    if(val >= 100) {
+        putc_oled(nb, (val / 100) + 48); nb = nb + 1; val = val % 100;
+        putc_oled(nb, (val / 10) + 48); nb = nb + 1;
+        putc_oled(nb, (val % 10) + 48); nb = nb + 1;
+    }
+    else if(val >= 10) {
+        putc_oled(nb, (val / 10) + 48); nb = nb + 1;
+        putc_oled(nb, (val % 10) + 48); nb = nb + 1;
+    }
+    else { putc_oled(nb, val + 48); nb = nb + 1; }
+    puts_oled(x, y, OLED_FONT_SMALL, nb - 1, col);
+}
+
+function DrawRow(y, col, lbl, type, val) {
+// discord.gg/orla
+    if(y < 14 || y > 50) { return; }
+
+    if(col == 0) {
+        rect_oled(0, y, 2, 10, 1, 1);
+        rect_oled(4, y, 120, 10, 1, 1);
+        print(8, y + 1, OLED_FONT_SMALL, 0, ModStrs[lbl]);
+    }
+    else {
+        print(8, y + 1, OLED_FONT_SMALL, 1, ModStrs[lbl]);
+    }
+
+    if(type == 0) {
+        if(val) { print(104, y + 1, OLED_FONT_SMALL, col, OnOff[1]); }
+        else { print(104, y + 1, OLED_FONT_SMALL, col, OnOff[0]); }
+    }
+    if(type == 1) { PrintNum(108, y + 1, val, col); }
+    if(type == 2) {
+        if(val >= 1 && val <= 4) { print(88, y + 1, OLED_FONT_SMALL, col, ShapeStrs[val - 1]); }
+    }
+    if(type == 3) {
+        if(val >= 0 && val <= 5) { print(76, y + 1, OLED_FONT_SMALL, col, LayStrs[val]); }
+    }
+    if(type == 4) {
+        if(val >= 0 && val <= 3) { print(100, y + 1, OLED_FONT_SMALL, col, ASMode[val]); }
+    }
+    if(type == 5) {
+        if(val >= 0 && val <= 2) { print(100, y + 1, OLED_FONT_SMALL, col, RFModes[val]); }
+    }
+    if(type == 6) {
+        if(val >= 0 && val <= 13) { print(84, y + 1, OLED_FONT_SMALL, col, BtnStrs[val]); }
+// discord.gg/orla
+    }
+    if(type == 7) {
+        if(val >= 0 && val <= 2) { print(84, y + 1, OLED_FONT_SMALL, col, ProfStrs[val]); }
+    }
+    if(type == 8) {
+        if(val >= 0 && val <= 1) { print(88, y + 1, OLED_FONT_SMALL, col, AxisStrs[val]); }
+    }
+    if(type == 9) {
+        if(val >= 0 && val <= 2) { print(76, y + 1, OLED_FONT_SMALL, col, RstStrs[val]); }
+    }
+}
+
+function DrawMenu() {
+    cls_oled(0);
+
+    rect_oled(0, 0, 128, 12, 1, 1);
+    print(4, 2, OLED_FONT_SMALL, 0, TXT[0]);
+    if(Tab == 0) { print(100, 2, OLED_FONT_SMALL, 0, TXT[3]); }
+    if(Tab == 1) { print(88, 2, OLED_FONT_SMALL, 0, TXT[4]); }
+    if(Tab == 2) { print(94, 2, OLED_FONT_SMALL, 0, TXT[5]); }
+    if(Tab == 3) { print(88, 2, OLED_FONT_SMALL, 0, TXT[6]); }
+// discord.gg/orla
+    if(Tab == 4) { print(94, 2, OLED_FONT_SMALL, 0, TXT[7]); }
+    if(DirtySave) {
+        print(72, 2, OLED_FONT_SMALL, 0, TXT[14]);
+    }
+
+    line_oled(0, 13, 127, 13, 1, 1);
+
+    if(Row == 0) { tc_0 = 0; } else { tc_0 = 1; }
+    if(Row == 1) { tc_1 = 0; } else { tc_1 = 1; }
+    if(Row == 2) { tc_2 = 0; } else { tc_2 = 1; }
+    if(Row == 3) { tc_3 = 0; } else { tc_3 = 1; }
+    if(Row == 4) { tc_4 = 0; } else { tc_4 = 1; }
+    if(Row == 5) { tc_5 = 0; } else { tc_5 = 1; }
+    if(Row == 6) { tc_6 = 0; } else { tc_6 = 1; }
+    if(Row == 7) { tc_7 = 0; } else { tc_7 = 1; }
+    if(Row == 8) { tc_8 = 0; } else { tc_8 = 1; }
+    if(Row == 9) { tc_9 = 0; } else { tc_9 = 1; }
+    if(Row == 10) { tc_10 = 0; } else { tc_10 = 1; }
+    if(Row == 11) { tc_11 = 0; } else { tc_11 = 1; }
+    if(Row == 12) { tc_12 = 0; } else { tc_12 = 1; }
+
+    if(Row > 3) { r_mod = Row - 3; } else { r_mod = 0; }
+    y0 = 15 - (r_mod * 11);
+    y1 = 26 - (r_mod * 11);
+    y2 = 37 - (r_mod * 11);
+    y3 = 48 - (r_mod * 11);
+    y4 = 59 - (r_mod * 11);
+    y5 = 70 - (r_mod * 11);
+// discord.gg/orla
+    y6 = 81 - (r_mod * 11);
+    y7 = 92 - (r_mod * 11);
+    y8 = 103 - (r_mod * 11);
+    y9 = 114 - (r_mod * 11);
+    y10 = 125 - (r_mod * 11);
+    y11 = 136 - (r_mod * 11);
+    y12 = 147 - (r_mod * 11);
+
+    if(Tab == 0) {
+        DrawRow(y0, tc_0, 0, 0, AA_On);
+        DrawRow(y1, tc_1, 1, 2, AA_Shape);
+        DrawRow(y2, tc_2, 2, 1, AA_Power_X);
+        DrawRow(y3, tc_3, 3, 1, AA_Power_Y);
+        DrawRow(y4, tc_4, 4, 1, AA_Bias);
+        DrawRow(y5, tc_5, 5, 1, AA_Speed);
+        DrawRow(y6, tc_6, 6, 1, AA_Str);
+        DrawRow(y7, tc_7, 7, 1, AdsSettle);
+        DrawRow(y8, tc_8, 8, 1, FireBst);
+        DrawRow(y9, tc_9, 9, 1, SoftFollow);
+        DrawRow(y10, tc_10, 10, 4, AntiShake);
+        DrawRow(y11, tc_11, 11, 1, AS_Power);
+    }
+// discord.gg/orla
+    if(Tab == 1) {
+        DrawRow(y0, tc_0, 12, 1, Hip_Power);
+        DrawRow(y1, tc_1, 13, 1, Hip_Speed);
+        DrawRow(y2, tc_2, 14, 1, JumpBst);
+        DrawRow(y3, tc_3, 15, 1, MoveBst);
+        DrawRow(y4, tc_4, 16, 0, BloomOn);
+        DrawRow(y5, tc_5, 17, 1, BloomVert);
+        DrawRow(y6, tc_6, 18, 1, BloomHorz);
+        DrawRow(y7, tc_7, 19, 0, RapidFire);
+        DrawRow(y8, tc_8, 20, 1, RF_Speed);
+        DrawRow(y9, tc_9, 21, 5, RF_Mode);
+        DrawRow(y10, tc_10, 22, 1, RF_Hip);
+        DrawRow(y11, tc_11, 23, 0, Quiet);
+        DrawRow(y12, tc_12, 24, 0, HairTrig);
+    }
+    if(Tab == 2) {
+        DrawRow(y0, tc_0, 25, 0, TurboEdit);
+        DrawRow(y1, tc_1, 26, 1, EditMs);
+// discord.gg/orla
+        DrawRow(y2, tc_2, 27, 9, InstaReset);
+        DrawRow(y3, tc_3, 28, 0, PickupMacro);
+        DrawRow(y4, tc_4, 29, 1, PickupMs);
+        DrawRow(y5, tc_5, 30, 0, TurboBuild);
+        DrawRow(y6, tc_6, 31, 1, BuildMs);
+        DrawRow(y7, tc_7, 32, 0, CrouchSpam);
+        DrawRow(y8, tc_8, 33, 0, AutoSprint);
+        DrawRow(y9, tc_9, 42, 0, NoRumble);
+    }
+    if(Tab == 3) {
+        DrawRow(y0, tc_0, 34, 3, Layout);
+        DrawRow(y1, tc_1, 35, 0, Flipped);
+        DrawRow(y2, tc_2, 36, 1, DZ_R);
+        DrawRow(y3, tc_3, 37, 1, DZ_L);
+        DrawRow(y4, tc_4, 38, 1, VM_Lat);
+        DrawRow(y5, tc_5, 39, 7, CurrentProfile);
+        DrawRow(y6, tc_6, 40, 0, 0);
+        DrawRow(y7, tc_7, 41, 8, AS_YOnly);
+        DrawRow(y8, tc_8, 42, 0, NoRumble);
+    }
+// discord.gg/orla
+    if(Tab == 4) {
+        DrawRow(y0, tc_0, 43, 6, b_fire);
+        DrawRow(y1, tc_1, 44, 6, b_ads);
+        DrawRow(y2, tc_2, 45, 6, b_jump);
+        DrawRow(y3, tc_3, 46, 6, b_crouch);
+        DrawRow(y4, tc_4, 47, 6, b_sprint);
+        DrawRow(y5, tc_5, 48, 6, b_build);
+        DrawRow(y6, tc_6, 49, 6, b_edit);
+        DrawRow(y7, tc_7, 50, 6, b_reset);
+        DrawRow(y8, tc_8, 51, 6, b_confirm);
+        DrawRow(y9, tc_9, 52, 6, b_interact);
+    }
+
+    line_oled(0, 55, 127, 55, 1, 1);
+
+    if(max_rows > 0) {
+        hop = (Row * 28) / max_rows;
+        if(hop > 28) { hop = 28; }
+        line_oled(126, 15, 126, 52, 1, 1);
+        rect_oled(125, 15 + hop, 3, 6, 1, 1);
+// discord.gg/orla
+    }
+
+    if(Tab == 0) { rect_oled(39, 58, 6, 3, 1, 1); } else { rect_oled(40, 59, 4, 1, 1, 1); }
+    if(Tab == 1) { rect_oled(51, 58, 6, 3, 1, 1); } else { rect_oled(52, 59, 4, 1, 1, 1); }
+    if(Tab == 2) { rect_oled(63, 58, 6, 3, 1, 1); } else { rect_oled(64, 59, 4, 1, 1, 1); }
+    if(Tab == 3) { rect_oled(75, 58, 6, 3, 1, 1); } else { rect_oled(76, 59, 4, 1, 1, 1); }
+    if(Tab == 4) { rect_oled(87, 58, 6, 3, 1, 1); } else { rect_oled(88, 59, 4, 1, 1, 1); }
+
+    if(save_flash > 0) {
+        rect_oled(36, 26, 56, 14, 1, 1);
+        print(48, 29, OLED_FONT_SMALL, 0, TXT[2]);
+    }
+}
+
+function DrawIdle() {
+    menu_tmr = menu_tmr + get_rtime();
+    pulse_ms = pulse_ms + get_rtime();
+    if(pulse_ms >= 2800) { pulse_ms = pulse_ms - 2800; }
+    if(menu_tmr < 160) { return; }
+    menu_tmr = 0;
+    cls_oled(0);
+
+    line_oled(0, 0, 16, 0, 1, 1); line_oled(0, 0, 0, 12, 1, 1);
+    line_oled(127, 0, 111, 0, 1, 1); line_oled(127, 0, 127, 12, 1, 1);
+    line_oled(0, 63, 16, 63, 1, 1); line_oled(0, 63, 0, 51, 1, 1);
+    line_oled(127, 63, 111, 63, 1, 1); line_oled(127, 63, 127, 51, 1, 1);
+
+    rect_oled(18, 4, 92, 14, 1, 1);
+// discord.gg/orla
+    print(49, 7, OLED_FONT_SMALL, 0, TXT[0]);
+
+    line_oled(22, 22, 106, 22, 1, 1);
+
+    if(AA_On) {
+        rect_oled(8, 26, 52, 12, 1, 1);
+        if(AA_Shape >= 1 && AA_Shape <= 4) {
+            print(12, 28, OLED_FONT_SMALL, 0, ShapeStrs[AA_Shape - 1]);
+        }
+        print(64, 28, OLED_FONT_SMALL, 1, TXT[10]);
+        PrintNum(88, 28, AA_Power_X, 1);
+        PrintNum(108, 28, AA_Power_Y, 1);
+    } else {
+        rect_oled(28, 26, 72, 12, 0, 1);
+        print(44, 28, OLED_FONT_SMALL, 1, TXT[9]);
+    }
+
+    if(CurrentProfile >= 0 && CurrentProfile <= 2) {
+        print(8, 42, OLED_FONT_SMALL, 1, ProfStrs[CurrentProfile]);
+    }
+    if(Quiet) { print(72, 42, OLED_FONT_SMALL, 1, ModStrs[23]); }
+
+    if(InstaReset) { rect_oled(10, 56, 4, 4, 1, 1); } else { rect_oled(10, 56, 4, 4, 0, 1); }
+    if(TurboEdit) { rect_oled(18, 56, 4, 4, 1, 1); } else { rect_oled(18, 56, 4, 4, 0, 1); }
+    if(TurboBuild) { rect_oled(26, 56, 4, 4, 1, 1); } else { rect_oled(26, 56, 4, 4, 0, 1); }
+    if(PickupMacro) { rect_oled(34, 56, 4, 4, 1, 1); } else { rect_oled(34, 56, 4, 4, 0, 1); }
+    if(RapidFire) { rect_oled(42, 56, 4, 4, 1, 1); } else { rect_oled(42, 56, 4, 4, 0, 1); }
+    if(AA_On) { rect_oled(50, 56, 4, 4, 1, 1); } else { rect_oled(50, 56, 4, 4, 0, 1); }
+// discord.gg/orla
+    if(DirtySave) { rect_oled(58, 56, 4, 4, 1, 1); } else { rect_oled(58, 56, 4, 4, 0, 1); }
+
+    bar_w = 8 + ((pulse_ms * 112) / 2800);
+    line_oled(8, 52, 120, 52, 1, 1);
+    line_oled(bar_w, 50, bar_w, 54, 1, 1);
+    if(bar_w > 12) { pixel_oled(bar_w - 3, 51, 1); }
+    if(bar_w > 16) { pixel_oled(bar_w - 6, 52, 1); }
+    if(bar_w > 20) { pixel_oled(bar_w - 9, 51, 1); }
+
+    if((pulse_ms / 350) % 2 == 0) {
+        pixel_oled(4, 20, 1); pixel_oled(123, 20, 1);
+        pixel_oled(4, 44, 1); pixel_oled(123, 44, 1);
+    }
+
+    if(save_flash > 0) {
+        save_flash = save_flash - 160;
+// discord.gg/orla
+        if(save_flash < 0) { save_flash = 0; }
+        rect_oled(34, 28, 60, 14, 1, 1);
+        print(46, 31, OLED_FONT_SMALL, 0, TXT[2]);
+    }
+}
+
+function BlockAll() {
+    set_val(PS4_UP, 0); set_val(PS4_DOWN, 0); set_val(PS4_LEFT, 0); set_val(PS4_RIGHT, 0);
+    set_val(PS4_L1, 0); set_val(PS4_R1, 0); set_val(PS4_L2, 0); set_val(PS4_R2, 0);
+    set_val(PS4_L3, 0); set_val(PS4_R3, 0);
+    set_val(PS4_CROSS, 0); set_val(PS4_CIRCLE, 0);
+    set_val(PS4_TRIANGLE, 0); set_val(PS4_SQUARE, 0);
+    set_val(PS4_OPTIONS, 0); set_val(PS4_TOUCH, 0); set_val(PS4_SHARE, 0);
+    set_val(PS4_LX, 0); set_val(PS4_LY, 0); set_val(PS4_RX, 0); set_val(PS4_RY, 0);
+}
+
+// discord.gg/orla
+function Limit(v, l, h) { if(v < l) { return l; } if(v > h) { return h; } return v; }
+function Cycle(v, lo, hi) { if(v > hi) { return lo; } if(v < lo) { return hi; } return v; }
+
+function PackSlot(p) {
+    if(p < 0) { p = 0; }
+    if(p > 2) { p = 2; }
+    set_pvar(SPVAR_45 + (p * 4), AA_On + (AA_Shape * 2) + (AntiShake * 16) + (AA_Speed * 64));
+    set_pvar(SPVAR_46 + (p * 4), AA_Power_X + (AA_Power_Y * 64));
+    set_pvar(SPVAR_47 + (p * 4), AdsSettle + (FireBst * 32) + (SoftFollow * 1024));
+    set_pvar(SPVAR_48 + (p * 4), Hip_Power + (Hip_Speed * 64));
+}
+
+function UnpackSlot(p) {
+    if(p < 0) { p = 0; }
+    if(p > 2) { p = 2; }
+// discord.gg/orla
+    pk = get_pvar(SPVAR_45 + (p * 4), 0, 32767, 0);
+    if(pk == 0) { return; }
+    AA_On = pk % 2;
+    AA_Shape = (pk / 2) % 8;
+    if(AA_Shape < 1 || AA_Shape > 4) { AA_Shape = 1; }
+    AntiShake = (pk / 16) % 4;
+    AA_Speed = (pk / 64) % 64;
+    if(AA_Speed < 1) { AA_Speed = 13; }
+    if(AA_Speed > 34) { AA_Speed = 34; }
+    pk = get_pvar(SPVAR_46 + (p * 4), 0, 32767, 24 + (22 * 64));
+    AA_Power_X = pk % 64;
+    AA_Power_Y = (pk / 64) % 64;
+    if(AA_Power_X < 1 || AA_Power_X > 50) { AA_Power_X = 24; }
+    if(AA_Power_Y < 1 || AA_Power_Y > 50) { AA_Power_Y = 22; }
+    pk = get_pvar(SPVAR_47 + (p * 4), 0, 32767, 12 + (6 * 32) + (10 * 1024));
+    AdsSettle = pk % 32;
+// discord.gg/orla
+    FireBst = (pk / 32) % 32;
+    SoftFollow = (pk / 1024) % 32;
+    if(SoftFollow > 20) { SoftFollow = 20; }
+    pk = get_pvar(SPVAR_48 + (p * 4), 0, 32767, 12 * 64);
+    Hip_Power = pk % 64;
+    Hip_Speed = (pk / 64) % 32;
+    if(Hip_Speed < 1) { Hip_Speed = 12; }
+    if(Hip_Power > 36) { Hip_Power = 36; }
+}
+
+function LoadAimSlot(p) { UnpackSlot(p); }
+function SaveAimSlot(p) { PackSlot(p); }
+
+function LoadConfig() {
+    AA_On = get_pvar(SPVAR_1, 0, 1, 1);
+    AA_Shape = get_pvar(SPVAR_2, 1, 4, 1);
+// discord.gg/orla
+    if(AA_Shape < 1) { AA_Shape = 1; }
+    if(AA_Shape > 4) { AA_Shape = 1; }
+    AA_Power_X = get_pvar(SPVAR_3, 1, 50, 24);
+    AA_Speed = get_pvar(SPVAR_4, 1, 34, 13);
+    AdsSettle = get_pvar(SPVAR_5, 0, 28, 12);
+    FireBst = get_pvar(SPVAR_6, 0, 22, 6);
+    SoftFollow = get_pvar(SPVAR_7, 0, 20, 10);
+    AntiShake = get_pvar(SPVAR_8, 0, 3, 3);
+    AS_Power = get_pvar(SPVAR_9, 0, 50, 14);
+    Hip_Power = get_pvar(SPVAR_10, 0, 36, 0);
+    Hip_Speed = get_pvar(SPVAR_11, 1, 28, 12);
+    BloomOn = get_pvar(SPVAR_12, 0, 1, 1);
+    BloomVert = get_pvar(SPVAR_13, 0, 60, 14);
+    BloomHorz = get_pvar(SPVAR_14, 0 - 30, 30, 0);
+    RapidFire = get_pvar(SPVAR_15, 0, 1, 0);
+    RF_Speed = get_pvar(SPVAR_16, 8, 80, 28);
+    RF_Mode = get_pvar(SPVAR_17, 0, 2, 1);
+    TurboEdit = get_pvar(SPVAR_18, 0, 1, 1);
+    EditMs = get_pvar(SPVAR_19, 18, 100, 38);
+    InstaReset = get_pvar(SPVAR_20, 0, 2, 1);
+    PickupMacro = get_pvar(SPVAR_21, 0, 1, 1);
+    PickupMs = get_pvar(SPVAR_22, 25, 120, 45);
+    TurboBuild = get_pvar(SPVAR_23, 0, 1, 1);
+    BuildMs = get_pvar(SPVAR_24, 20, 110, 42);
+
+    pk = get_pvar(SPVAR_25, 0, 32767, 0);
+    CrouchSpam = pk % 2;
+    AutoSprint = (pk / 2) % 2;
+    HairTrig = (pk / 4) % 2;
+// discord.gg/orla
+    Flipped = (pk / 8) % 2;
+    NoRumble = (pk / 16) % 2;
+    Quiet = (pk / 32) % 2;
+    AS_YOnly = (pk / 64) % 2;
+
+    Layout = get_pvar(SPVAR_26, 0, 5, 1);
+    DZ_R = get_pvar(SPVAR_27, 0, 12, 2);
+    DZ_L = get_pvar(SPVAR_28, 0, 12, 2);
+    VM_Lat = get_pvar(SPVAR_29, 0 - 9, 0, 0 - 5);
+
+    b_fire = get_pvar(SPVAR_30, 0, 13, 7);
+    b_ads = get_pvar(SPVAR_31, 0, 13, 6);
+    b_jump = get_pvar(SPVAR_32, 0, 13, 0);
+    b_crouch = get_pvar(SPVAR_33, 0, 13, 9);
+    b_sprint = get_pvar(SPVAR_34, 0, 13, 8);
+// discord.gg/orla
+    b_build = get_pvar(SPVAR_35, 0, 13, 4);
+    b_edit = get_pvar(SPVAR_36, 0, 13, 8);
+    b_reset = get_pvar(SPVAR_37, 0, 13, 6);
+    b_confirm = get_pvar(SPVAR_38, 0, 13, 1);
+    b_interact = get_pvar(SPVAR_39, 0, 13, 2);
+
+    AA_Power_Y = get_pvar(SPVAR_41, 1, 50, 22);
+    if(AA_Power_Y < 1) { AA_Power_Y = AA_Power_X; }
+    AA_Bias = get_pvar(SPVAR_42, 70, 130, 100);
+    AA_Str = get_pvar(SPVAR_40, 50, 150, 100);
+    RF_Hip = get_pvar(SPVAR_43, 8, 80, 32);
+    CurrentProfile = get_pvar(SPVAR_44, 0, 2, 0);
+    JumpBst = get_pvar(SPVAR_57, 0, 20, 0);
+    MoveBst = get_pvar(SPVAR_58, 0, 16, 0);
+
+    UnpackSlot(CurrentProfile);
+}
+
+function SaveConfig() {
+    PackSlot(CurrentProfile);
+    set_pvar(SPVAR_1, AA_On);
+    set_pvar(SPVAR_2, AA_Shape);
+    set_pvar(SPVAR_3, AA_Power_X);
+    set_pvar(SPVAR_4, AA_Speed);
+    set_pvar(SPVAR_5, AdsSettle);
+    set_pvar(SPVAR_6, FireBst);
+    set_pvar(SPVAR_7, SoftFollow);
+    set_pvar(SPVAR_8, AntiShake);
+// discord.gg/orla
+    set_pvar(SPVAR_9, AS_Power);
+    set_pvar(SPVAR_10, Hip_Power);
+    set_pvar(SPVAR_11, Hip_Speed);
+    set_pvar(SPVAR_12, BloomOn);
+    set_pvar(SPVAR_13, BloomVert);
+    set_pvar(SPVAR_14, BloomHorz);
+    set_pvar(SPVAR_15, RapidFire);
+    set_pvar(SPVAR_16, RF_Speed);
+    set_pvar(SPVAR_17, RF_Mode);
+    set_pvar(SPVAR_18, TurboEdit);
+    set_pvar(SPVAR_19, EditMs);
+    set_pvar(SPVAR_20, InstaReset);
+    set_pvar(SPVAR_21, PickupMacro);
+    set_pvar(SPVAR_22, PickupMs);
+    set_pvar(SPVAR_23, TurboBuild);
+    set_pvar(SPVAR_24, BuildMs);
+    set_pvar(SPVAR_25, CrouchSpam + (AutoSprint * 2) + (HairTrig * 4) + (Flipped * 8) + (NoRumble * 16) + (Quiet * 32) + (AS_YOnly * 64));
+    set_pvar(SPVAR_26, Layout);
+    set_pvar(SPVAR_27, DZ_R);
+    set_pvar(SPVAR_28, DZ_L);
+    set_pvar(SPVAR_29, VM_Lat);
+    set_pvar(SPVAR_30, b_fire);
+    set_pvar(SPVAR_31, b_ads);
+    set_pvar(SPVAR_32, b_jump);
+    set_pvar(SPVAR_33, b_crouch);
+    set_pvar(SPVAR_34, b_sprint);
+    set_pvar(SPVAR_35, b_build);
+    set_pvar(SPVAR_36, b_edit);
+// discord.gg/orla
+    set_pvar(SPVAR_37, b_reset);
+    set_pvar(SPVAR_38, b_confirm);
+    set_pvar(SPVAR_39, b_interact);
+    set_pvar(SPVAR_40, AA_Str);
+    set_pvar(SPVAR_41, AA_Power_Y);
+    set_pvar(SPVAR_42, AA_Bias);
+    set_pvar(SPVAR_43, RF_Hip);
+    set_pvar(SPVAR_44, CurrentProfile);
+    set_pvar(SPVAR_57, JumpBst);
+    set_pvar(SPVAR_58, MoveBst);
+}
+// build auyfrdnu19fu.815c949c07

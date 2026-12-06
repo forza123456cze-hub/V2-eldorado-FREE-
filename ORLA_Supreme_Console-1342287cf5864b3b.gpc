@@ -1,0 +1,386 @@
+// =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+//  - The code below was created and distributed by the Orla Helper v3 bot
+//  - Everything below is 100% original work
+//  - This is part of the "Free" section of Orla
+//  - If you'd like to get the BEST scripts at the best price,
+//  - check out https://whop.com/checkout/plan_s2Kg7X4YsqUzR?d2c=true today! 
+// =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+                                                                                                                                                                                                                                                                                                                                                          /*
+
+LEVIATHAN SCRIPT: CONSOLE VERSION = A2.0 (EXCLUSIVE ZERAXX PS5)
+
+ 
+ ââââââ âââââââ   ââââ âââââââ âââââââ  ââââââ 
+ââââââââââââââââ ââââââââââââââââââââââââââââââ
+âââââââââââââââââââââââââ   âââââââââââââââââââ
+âââââââââââââââââââââââââ   âââââââââââââââââââ
+âââ  âââââââââ âââ âââââââââââââââ  ââââââ  âââ
+âââ  âââââââââ     âââ âââââââ âââ  ââââââ  âââ
+                                                 
+                                                                      
+Introuducing the new way of aim with AIMORA a new aim featurew with 420+ Aim enhancers.
+Privatly coded by PirateAim Team.
+
+âââââââ ââââââââââ  ââââââ âââââââââââââââââ
+ââââââââââââââââââââââââââââââââââââââââââââ
+âââââââââââââââââââââââââââ   âââ   ââââââ  
+âââââââ âââââââââââââââââââ   âââ   ââââââ  
+âââ     ââââââ  ââââââ  âââ   âââ   ââââââââ
+âââ     ââââââ  ââââââ  âââ   âââ   ââââââââ
+
+                                 
+Leviathan Script is packed with newly coded features made
+by professionals with insane aim boosters customized to 
+all compatible users separately to ensure success 
+with everyone's own unique settings and binds.                                 
+
+
+âââ   ââââââââââââââââââ âââââââââââ âââââââ ââââ   âââ    âââââââ     âââââââ 
+âââ   ââââââââââââââââââââââââââââââââââââââââââââ  âââ    ââââââââ   âââââââââ
+âââ   âââââââââ  ââââââââââââââââââââââ   âââââââââ âââ     âââââââ   âââââââââ
+ââââ ââââââââââ  ââââââââââââââââââââââ   âââââââââââââ    âââââââ    âââââââââ
+ âââââââ âââââââââââ  ââââââââââââââââââââââââââ ââââââ    ââââââââââââââââââââ
+  âââââ  âââââââââââ  ââââââââââââââ âââââââ âââ  âââââ    âââââââââââ âââââââ 
+                                                                                
+                                                                           
+
+
+
+âââââââââââââââââââââââââââââââââââââââââ   âââ âââââââ ââââââââ
+ââââââââââââââââââââââââââââââââââââââââââ  âââââââââââ ââââââââ
+ââââââââââââââ     âââ      âââ   âââââââââ ââââââ  ââââââââââââ
+ââââââââââââââ     âââ      âââ   ââââââââââââââââ   âââââââââââ
+ââââââââââââââââ   âââ      âââ   ââââââ âââââââââââââââââââââââ
+ââââââââââââââââ   âââ      âââ   ââââââ  âââââ âââââââ ââââââââ
+
+The best part about our script is that it supports your needs so
+there's no need to worry about having to change your controls for 
+the script to be on its peak performance, this is simply because 
+it will be manually assigned to your choice of settings with a 
+built-in menu guide so you can run the script perfectly 
+fine with no flaws or errors.
+
+
+RECOMMENDED SETTINGS FOR LEVIATHAN SCRIPT.
+â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦â¦
+         â§                         â§
+   â§        DeadZone = 10   
+                          â§
+    â§
+      Input Curve = Exponential    â§
+                    â§
+         â§                            â§
+ Horizontal & Vertical Speed = 38,38
+   â§                               â§         
+                     â§
+VAR_5LK Hor & Vert Speed = 5,7 (No Boost)
+â§                                    â§
+           â§
+      Aim Assist Strength = 100          
+                       â§         â§
+â§              â§ 
+       Tracking Strength = 100
+                                 â§
+       â§          â§                  
+
+â§                     â§            â§
+
+
+âââââââ  âââââââ ââââ   ââââââââââââ    âââââââââ âââââââ âââ   âââ ââââââââââ  âââ
+ââââââââââââââââââââââ  ââââââââââââ    âââââââââââââââââââââ   ââââââââââââââ  âââ
+âââ  ââââââ   âââââââââ âââ   âââ          âââ   âââ   ââââââ   ââââââ     ââââââââ
+âââ  ââââââ   âââââââââââââ   âââ          âââ   âââ   ââââââ   ââââââ     ââââââââ
+ââââââââââââââââââââ ââââââ   âââ          âââ   âââââââââââââââââââââââââââââ  âââ
+âââââââ  âââââââ âââ  âââââ   âââ          âââ    âââââââ  âââââââ  ââââââââââ  âââ
+                                                                                                                                                                                                                                                                                                                                                          */
+define VAR_53LK = PS4_R2;
+define VAR_5LK = PS4_L2;
+define var_868 = PS4_R1;
+define var_873 = PS4_L1;
+define var_865 = PS4_TRIANGLE;
+define VAR_34F = PS4_SQUARE;
+define var_573 = PS4_CROSS;
+define VAR_37NF = PS4_R3;
+define var_895 = PS4_DOWN;
+define VAR_3F7J = PS4_RIGHT;
+define VAR_H64 = PS4_R1;
+define VAR_IR32 = PS4_R2;
+define VAR_T89 = PS4_L1;
+define VAR_Y5G = PS4_CIRCLE;
+define VAR_H67 = PS4_CIRCLE;
+define VAR_K67 = PS4_R2;
+define VAR_6FG = PS4_R1;
+define var_772 = PS4_L2;
+define VAR_G4X = PS4_L1;        
+define VAR_G4I = PS4_DOWN;
+define VAR_FD4 = PS4_LEFT;
+define VAR_1J4 = PS4_RIGHT;
+define VAR_HG = PS4_RX; 
+define VAR_3D = PS4_RY;
+define VAR_86B = PS4_LX;
+define VAR_86D = PS4_LY;
+define VAR_6DY = TRUE;
+define VAR_6RF = FALSE;
+define var_821 = TRUE;
+define VAR_G53 = TRUE;
+define VAR_5RT = FALSE;
+int VAR_5GHJ = TRUE;
+int A3RO = TRUE;
+int VAR_713 = 9;
+int VAR_5H5 = 8;
+int VAR_56D = 12;
+int VAR_JH5 = 30;
+int Aimifier  = 20;
+int VAR_HGK = FALSE;
+int VAR_67K = 2000;
+int VAR_67I,VAR_668;
+int VAR_145,VAR_684,VAR_943,VAR_652,VAR_934[2],VAR_510[2];
+int var_O6P = 8;
+int var_O6I = 8;
+int var_O62 = 8;
+int var_O64 = 8;
+int VAR_HJ7 = 15;
+int VAR_JKL = 0;
+int VAR_6O8 = 4;
+int VAR_BVX = 0;
+int VAR_BFR = PS4_RX;
+int VAR_708 = 16.00,VAR_702 = 0;
+int VAR_B7U = PS4_RY;
+int VAR_Y64 = PS4_RX; 
+int var_O9P = PS4_RY;
+int var_Q64 = 8;
+int var_A64 = 8;
+int VAR_BIP = 8;
+int VAR_NGR = 8;
+int var_X64 = 10;
+int VAR_031 = TRUE;  
+int VAR_NGT = 8;
+int VAR_0GT = 1;
+function VAR_892(int VAR_711,int VAR_719){
+if(abs(get_ival(VAR_711)) < VAR_713 + inv(-1) && abs(get_ival(VAR_719)) < VAR_713 + inv(-1) + get_val(VAR_713) + 100 - 100 + 1 - 1)
+return VAR_719  return get_val(VAR_711)}  
+ 
+ combo var_464 {
+ VAR_702 = get_ival(PS4_RY) +  VAR_708;
+ if(VAR_702>  100 )VAR_708 = 100;
+set_val(PS4_RY,VAR_702)}
+main{
+ if(VAR_5GHJ)
+ if(get_val (XB1_B))VAR_127();
+  if(event_press(XB1_Y ))VAR_37();}
+ 
+ function VAR_127(){
+VAR_031 = FALSE;}
+ 
+ function VAR_37(){
+VAR_031 = TRUE; }
+
+main{
+combo_run(VAR_22)combo_run(VAR_21)if(abs(get_val(PS4_RY)) + abs(get_val(PS4_RX)) > 15  + 100 - 100  )combo_stop(VAR_21)
+}
+ 
+ combo VAR_21 {
+ set_val(PS4_RX,VAR_NGT) 
+ set_val(PS4_RY,-VAR_NGT)wait(VAR_0GT)
+ set_val(PS4_RX,-VAR_NGT) 
+ set_val(PS4_RY,VAR_NGT)wait(VAR_0GT)}
+ 
+ function  VAR__1(int VAR_711,int VAR_719){
+if(abs(get_ival(VAR_711)) < VAR_713 + inv(-1) && abs(get_ival(VAR_719)) < VAR_713 + inv(-1) + get_val(VAR_713) + 100 - 100 + 1 - 1)
+return VAR_719  return get_val(VAR_711)  
+ 
+} 
+
+	main {
+if(VAR_031)
+if(get_val(PS4_L2) && get_val(PS4_R2))combo_run(var_464)if(abs(get_val(VAR_BFR)) + abs(get_val(VAR_B7U)) > VAR_HJ7 + -100 + 100) 
+combo_stop(var_464)
+combo_run(var_425)
+combo_run(var_121)
+combo_run(var_697)
+combo_run(var_647)
+combo_run(var_201)
+combo_run(var_203)
+combo_run(var_241)
+if(get_val(PS4_R2))combo_run(VAR_964)}
+
+main {
+	vm_tctrl(-9);
+
+	if (VAR_5RT) {
+		deadzone(PS4_L2,PS4_R2,100,100);
+			}
+	if (VAR_HGK) {
+		if (event_press(VAR_Y5G)) {
+			VAR_67I = !VAR_67I;
+					}
+		if (VAR_67I) {
+			VAR_668 += get_rtime();
+			if (event_press(var_865) || VAR_668 == VAR_67K) {
+				VAR_67I = VAR_6RF;
+				VAR_668 = VAR_6RF;
+							}
+			if (get_ival(VAR_G4X) || get_ival(VAR_6FG) || get_ival(var_772) || get_ival(VAR_K67))                     VAR_668 = VAR_6RF;
+					}
+			}
+	if (!VAR_67I) {
+		if (A3RO) {
+			if ((get_ival(VAR_5LK)) || (get_ival(VAR_53LK) && var_821)) {
+				if (abs(get_ival(VAR_HG)) <= Aimifier && abs(get_ival(VAR_3D)) <= Aimifier) {
+					VAR_652 = (VAR_652 + VAR_JH5) % 360;
+					Var_32y(POLAR_RS,VAR_652,VAR_5H5,VAR_56D);
+									}
+							}
+					}
+			}
+	}
+         function                    Var_8ed(Axis,Offset_Val) {
+	return clamp(Offset_Val * (100 - abs(get_ival(Axis))) / 100 + get_ival(Axis),-100,100);
+	}
+         function                    Sin(Var_32f) {
+	return (Cos(Var_32f - 90));
+	}
+         function                    Cos(Var_32f) {
+	if (Var_32f < 0)   Var_32f = (Var_32f % 360) + 360;
+	Var_32f = (Var_32f % 360);
+	VAR_145 = 100;
+	VAR_684 = 100;
+	VAR_943 = Var_32f % 45;
+	if (Var_32f < 45) {
+		VAR_684 = (100 * VAR_943) / 45;
+			}
+	else if (Var_32f < 90)  {
+		VAR_145 = (100 * (45 - VAR_943)) / 45;
+			}
+	else if (Var_32f < 135) {
+		VAR_145 = (-100 * VAR_943) / 45;
+			}
+	else if (Var_32f < 180) {
+		VAR_684 = (100 * (45 - VAR_943)) / 45;
+		VAR_145 = -100;
+			}
+	else if (Var_32f < 225) {
+		VAR_684 = (100 * VAR_943) / 45;
+		VAR_145 = -100;
+			}
+	else if (Var_32f < 270) {
+		VAR_145 = (-100 * (45 - VAR_943)) / 45;
+		VAR_684 = -100;
+			}
+	else if (Var_32f < 315) {
+		VAR_145 = (100 * VAR_943) / 45;
+		VAR_684 = -100;
+			}
+	else {
+		VAR_684 = ( 100 * (45 - VAR_943)) / 45;
+			}
+	VAR_943 = abs(VAR_684);
+	if (abs(VAR_145) > VAR_943) VAR_943 = abs(VAR_145);
+	return (VAR_145 * VAR_943 / isqrt((pow(VAR_145, 2) + pow(VAR_684, 2))));
+	}
+         function                    Var_32e (Stick,Var_32f,RadiusO) {
+	set_val(7 + Stick,(Cos(Var_32f) * RadiusO) / 100);
+	set_val(8 + Stick,(Sin(Var_32f) * RadiusO) / 100);
+	return;
+	}         function                    Var_32y (Stick,Var_32f,Width,Height) {
+	Var_32e(Stick,Var_32f,Width);
+	VAR_934[Stick/4] = get_val(Stick + 7);
+	Var_32e(Stick, Var_32f,Height);
+	VAR_510[Stick/4] = get_val(Stick + 8);
+	set_val(Stick + 7,Var_8ed(Stick + 7,VAR_934[Stick/4]));
+	set_val(Stick + 8,Var_8ed(Stick + 8,VAR_510[Stick/4]));
+	}
+combo var_425 {
+set_val(VAR_Y64,VAR_892(VAR_Y64,var_O6P)) 
+set_val(var_O9P,VAR_892(var_O9P,var_O6P))wait(VAR_BVX)
+set_val(VAR_BFR,VAR_892(VAR_Y64,-var_O6P)) 
+set_val(VAR_B7U,VAR_892(var_O9P,-var_O6P))wait(VAR_BVX)}
+combo var_121 {
+set_val(VAR_Y64,VAR_892(VAR_Y64,var_O6I)) 
+set_val(var_O9P,VAR_892(var_O9P,var_O6I))wait(VAR_BVX)
+set_val(VAR_BFR,VAR_892(VAR_Y64,-var_O6I* 1)) 
+set_val(VAR_B7U,VAR_892(var_O9P,-var_O6I * 1))wait(VAR_BVX)} 
+combo var_697 {
+set_val(VAR_Y64,VAR_892(VAR_Y64,var_O62)) 
+set_val(var_O9P,VAR_892(var_O9P,var_O62))wait(VAR_BVX)
+set_val(VAR_BFR,VAR_892(VAR_Y64,-var_O62* -1)) 
+set_val(VAR_B7U,VAR_892(var_O9P,-var_O62* -1))wait(VAR_BVX)} 
+combo var_647 {
+set_val(VAR_Y64,VAR_892(VAR_Y64,var_O64)) 
+set_val(var_O9P,VAR_892(var_O9P,var_O64))wait(VAR_BVX)
+set_val(VAR_BFR,VAR_892(VAR_Y64,-var_O64)) 
+set_val(VAR_B7U,VAR_892(var_O9P,-var_O64))wait(VAR_BVX)} 
+ 
+combo var_201 {
+set_val(VAR_Y64,VAR_892(VAR_Y64,var_Q64)) wait(VAR_BVX)
+set_val(var_O9P,VAR_892(var_O9P,var_Q64))wait(VAR_BVX)
+set_val(VAR_BFR,VAR_892(VAR_Y64,-var_Q64))wait(VAR_BVX) 
+set_val(VAR_B7U,VAR_892(var_O9P,-var_Q64))wait(VAR_BVX)} 
+combo var_203 {
+set_val(VAR_Y64,VAR_892(VAR_Y64,var_A64)) 
+set_val(var_O9P,VAR_892(var_O9P,var_A64))wait(VAR_BVX)
+set_val(VAR_BFR,VAR_892(VAR_Y64,-var_A64)) 
+set_val(VAR_B7U,VAR_892(var_O9P,-var_A64))wait(VAR_BVX)} 
+combo var_209 {
+set_val(VAR_Y64,VAR_892(VAR_Y64,var_A64)) 
+set_val(var_O9P,VAR_892(var_O9P,var_A64))wait(VAR_BVX)
+set_val(VAR_BFR,VAR_892(VAR_Y64,-var_A64)) 
+set_val(VAR_B7U,VAR_892(var_O9P,-var_A64))wait(VAR_BVX)} 
+combo var_241 {
+set_val(VAR_Y64,VAR_892(VAR_Y64,VAR_NGR)) 
+set_val(var_O9P,VAR_892(var_O9P,VAR_NGR))wait(VAR_BVX)
+set_val(VAR_BFR,VAR_892(VAR_Y64,-VAR_NGR))wait(VAR_BVX) 
+set_val(VAR_B7U,VAR_892(var_O9P,-VAR_NGR))wait(VAR_BVX)} 
+combo VAR_964 {
+set_val(VAR_Y64,VAR_892(VAR_Y64,var_X64)) 
+set_val(var_O9P,VAR_892(var_O9P,var_X64))wait(VAR_BVX)
+set_val(VAR_BFR,VAR_892(VAR_Y64,-var_X64)) 
+set_val(VAR_B7U,VAR_892(var_O9P,-var_X64))wait(VAR_BVX)
+set_val(VAR_B7U,VAR_892(var_O9P,-var_X64)) } 
+combo VAR_22 {
+set_val(PS4_RX,VAR__1(PS4_RX,VAR_NGT)) 
+set_val(PS4_RY,VAR__1(PS4_RY,VAR_NGT))wait(VAR_0GT)
+set_val(PS4_RX,VAR__1(PS4_RX,VAR_NGT * inv(1))) 
+set_val(PS4_RY,VAR__1(PS4_RY,VAR_NGT * inv(1)))wait(VAR_0GT)}
+
+int A3RO_23 = TRUE;
+
+init {
+    if(A3RO_23){    
+        cls_oled(OLED_BLACK);
+        print(3, 25, OLED_FONT_MEDIUM, OLED_WHITE, Aero[0]);
+        print(3, 50, OLED_FONT_SMALL, OLED_WHITE, Script[0]);
+        print(3, 10, OLED_FONT_SMALL, OLED_WHITE, AutoOn[0]);
+        set_rgb(55, 55, 25);
+    }
+    else {
+        cls_oled(OLED_BLACK);
+        print(20, 25, OLED_FONT_MEDIUM, OLED_WHITE, Aero[0]);
+        print(38, 45, OLED_FONT_SMALL, OLED_WHITE, Script[0]);
+        set_rgb(55, 55, 25);
+    }
+}
+function A3RO_80(state){ 
+    if(state){   
+        cls_oled(OLED_BLACK);   
+        print(3,25,OLED_FONT_MEDIUM,OLED_WHITE,Aero[0]);
+        print(3,50,OLED_FONT_SMALL,OLED_WHITE,Script[0]);
+        print(3,10,OLED_FONT_SMALL,OLED_WHITE,AutoOn[0]);
+        set_rgb(25,55,155);
+        combo_run(vibon);
+    }
+    else {    
+        cls_oled(OLED_BLACK);
+        print(3,25,OLED_FONT_MEDIUM,OLED_WHITE,A3RO[0]);
+        print(3,50,OLED_FONT_SMALL,OLED_WHITE,Script[0]);
+        print(3,10,OLED_FONT_SMALL,OLED_WHITE,AutoOff[0]);
+        set_rgb(255, 100, 80);
+        combo_run(viboff);
+    }
+}
+
+const string Pirate = "SUPREME";
+const string Script = "Aero         A2.0"; 
+const string AutoOn = "Aimora";
+const string AutoOff = "Aimology"; ú¹µ¹¼»°±³
